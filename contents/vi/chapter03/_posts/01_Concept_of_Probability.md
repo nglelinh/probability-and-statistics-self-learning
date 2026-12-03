@@ -117,6 +117,14 @@ $$P(A) = \frac{\text{Số kết quả thuận lợi cho } A}{\text{Tổng số k
 
 ### 2. Xác suất tần suất (Frequentist Probability)
 
+#### Video ngắn: Hội tụ tần suất 400 lần tung xu & Bẫy chọn mẫu 1936
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0301-probability-lln-bias.mp4"></video>
+</div>
+
+Video dài khoảng 12 giây (có nhạc nền nhẹ): tần suất mặt ngửa hội tụ dần về 0.5 khi số lần tung tăng đến 400, đối chiếu với thảm họa thiên kiến chọn mẫu 2.4 triệu phiếu năm 1936.
+
 $$P(A) = \lim_{n \to \infty} \frac{\text{Số lần } A \text{ xảy ra}}{n}$$
 
 Theo cách tiếp cận thực nghiệm này, xác suất là giới hạn của tần suất xuất hiện biến cố khi số lần lặp phép thử tiến tới vô cùng.

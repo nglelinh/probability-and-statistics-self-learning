@@ -33,6 +33,14 @@ Gadre, Ilharco, Fang và cộng sự (*DataComp*, [NeurIPS 2023 Datasets and Ben
 
 ## Lỗi nhãn và các đặc trưng tóm tắt vững
 
+### Video ngắn: MAD vs Z-Score — Bắt điểm ngoại lai bị che khuất
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0204-mad-vs-zscore.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (có nhạc nền nhẹ): hiệu ứng che khuất khiến Z-score cổ điển bị kẹt ở 2.27 (bỏ sót điểm 100), trong khi Modified Z-score dùng MAD phát hiện ngay lập tức.
+
 Nhãn lớp định danh cũng là một thang đo. Nếu 5% nhãn trong ImageNet bị gán sai, trung bình mẫu của "độ chính xác" trở thành một ước lượng vị trí bị nhiễu — cùng hiện tượng nhạy cảm với ngoại lai đã thấy khi so sánh trung bình cộng và trung vị ở bài đặc trưng số. Northcutt, Jiang và Chuang (*Confident Learning*, [JAIR 2021](https://doi.org/10.1613/jair.1.12125)) ước lượng phân phối đồng thời giữa nhãn nhiễu $$\tilde{Y}$$ và nhãn sạch ẩn $$Y$$ từ xác suất dự đoán ngoài mẫu, qua đó phát hiện các mẫu có khả năng sai nhãn. Thư viện mã nguồn mở [cleanlab](https://docs.cleanlab.ai/) triển khai phương pháp này cho ứng dụng thực tế. Với biến liên tục, `RobustScaler` trong scikit-learn (dùng trung vị và IQR thay cho trung bình và độ lệch chuẩn) thể hiện cùng nguyên tắc: chọn đại lượng tóm tắt phù hợp với thang đo và mức độ nhiễu thực tế của dữ liệu.
 
 ```python

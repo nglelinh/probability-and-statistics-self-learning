@@ -120,6 +120,14 @@ plt.show()
 
 ## 7. Các lỗi thường gặp và biểu đồ gây hiểu lầm (Misleading Graphs)
 
+### Video ngắn: Cạm bẫy cắt trục tung & Hệ số nói dối (Lie Factor)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0203-lie-factor-chart.mp4"></video>
+</div>
+
+Video dài khoảng 14 giây (có nhạc nền nhẹ): cắt trục tung từ 0 lên 90 biến mức chênh thực +5.3% giữa 95 và 100 thành chênh lệch thị giác +100% (Lie Factor = 19×).
+
 1. **Cắt trục tung (trục Y không bắt đầu từ 0)**:
    - Việc cắt bớt gốc 0 trên biểu đồ cột dễ phóng đại một chênh lệch nhỏ thành sự khác biệt lớn. Cần luôn kiểm tra phạm vi trục tung khi đọc biểu đồ.
 

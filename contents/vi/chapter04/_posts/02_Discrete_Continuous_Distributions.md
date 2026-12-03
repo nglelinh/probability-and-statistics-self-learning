@@ -331,6 +331,14 @@ def visualize_continuous_distributions():
 
 ## Mối Quan Hệ Giữa Các Phân Phối
 
+### Video ngắn: Xấp xỉ Nhị thức Binomial(n, λ/n) hội tụ về Poisson(λ)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0403-binomial-to-poisson.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (có nhạc nền nhẹ): giữ cố định λ = np = 4 và tăng n từ 5 đến 100, các cột PMF Nhị thức khớp khít vào các chấm hồng của phân phối Poisson(4).
+
 ```python
 def demonstrate_distribution_relationships():
     """

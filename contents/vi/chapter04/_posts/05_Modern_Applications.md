@@ -30,6 +30,14 @@ Với người đã tốt nghiệp đại học, giá trị lớn nhất của v
 
 ## Mô Hình Đếm: Khi Kỳ Vọng Chưa Đủ
 
+### Video ngắn: Quá phân tán — Poisson vs Negative Binomial & Rủi ro ngày 0 đơn
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0404-poisson-vs-negbin.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (có nhạc nền nhẹ): cùng kỳ vọng μ = 4 nhưng khi phương sai tăng mạnh (overdispersion), xác suất ngày 0 đơn của Negative Binomial vọt lên 33.3% so với chỉ 1.8% của Poisson.
+
 Lượt nhấp chuột (click), phiếu hỗ trợ (ticket) và số lượng hàng bán ra đều là các số nguyên không âm. Với biến ngẫu nhiên Poisson $$N\sim\mathrm{Poisson}(\lambda)$$, ta có:
 
 $$

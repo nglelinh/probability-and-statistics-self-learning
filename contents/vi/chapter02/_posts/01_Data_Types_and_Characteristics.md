@@ -62,6 +62,14 @@ Dữ liệu thống kê thường được chia thành hai nhóm chính:
 
 ### 4.2 Thang đo dữ liệu (Levels of Measurement)
 
+#### Video ngắn: Thang đo NOIR & Vì sao 40°C không nóng gấp đôi 20°C
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0201-noir-temperature-trap.mp4"></video>
+</div>
+
+Video dài khoảng 14 giây (có nhạc nền nhẹ): 4 bậc thang đo NOIR và phép đổi trực tiếp từ °C sang Kelvin cho thấy 40°C (313.15 K) chỉ nóng hơn 20°C (293.15 K) đúng 6.8%.
+
 Xác định đúng thang đo giúp biết phép toán và thước đo thống kê nào hợp lệ:
 
 | Thang đo (Level) | Đặc điểm | Ví dụ | Phép toán hợp lệ |
