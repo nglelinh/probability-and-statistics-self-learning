@@ -198,6 +198,14 @@ def create_features(X):
 
 ## Bước 4: Chia tập dữ liệu (Train/Validation/Test Split)
 
+### Video ngắn: Bẫy Rò rỉ Dữ liệu (Data Leakage) khi chuẩn hóa
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0105-ml-workflow-leakage.mp4"></video>
+</div>
+
+Video dài khoảng 17 giây (có nhạc nền nhẹ): so sánh trực tiếp việc fit StandardScaler trên toàn bộ dữ liệu (làm z-score ngoại lệ tụt xuống +1.70) với quy trình chuẩn chia trước rồi chỉ fit trên tập Train (z = +9.80).
+
 ```python
 def split_data(X, y, test_size=0.2, val_size=0.2, random_state=42):
     """

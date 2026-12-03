@@ -126,6 +126,14 @@ def model_selection_with_aic():
 
 ## Tiêu chí thông tin Bayes (BIC)
 
+### Video ngắn: AIC vs BIC — Phạt độ phức tạp khi cỡ mẫu n tăng
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0107-model-selection-aic-bic.mp4"></video>
+</div>
+
+Video dài khoảng 14 giây (có nhạc nền nhẹ): so sánh trực tiếp mức phạt cố định 2 của AIC với mức phạt tăng theo ln(n) của BIC khi n chạy từ 3 đến 500, cho thấy thời điểm BIC đảo chiều sang chọn mô hình gọn hơn.
+
 BIC (Bayesian Information Criterion) có cấu trúc tương tự AIC nhưng áp dụng mức phạt độ phức tạp phụ thuộc vào cỡ mẫu $$n$$:
 
 $$\text{BIC} = -2\log L(\hat{\theta}) + k\log(n)$$

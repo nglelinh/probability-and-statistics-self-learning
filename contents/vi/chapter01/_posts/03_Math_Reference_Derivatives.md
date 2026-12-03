@@ -76,6 +76,14 @@ $$\frac{\partial f}{\partial x_i} = \lim_{h \to 0} \frac{f(x_1, \ldots, x_i + h,
 
 ### Vector Gradient
 
+#### Video ngắn: Đường mức, Gradient và Hạ độ dốc trên f(x, y) = x² + 3y²
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0103-gradient-hessian-gd.mp4"></video>
+</div>
+
+Video dài khoảng 17 giây (có nhạc nền nhẹ): vector −∇f vuông góc với các đường mức elip kéo điểm tối ưu hội tụ về (0, 0) đồng thời thanh hàm mất mát giảm dần về 0.
+
 **Gradient** là vector tập hợp toàn bộ các đạo hàm riêng bậc nhất của hàm số:
 
 $$\nabla f(\mathbf{x}) = \begin{pmatrix} \frac{\partial f}{\partial x_1} \\ \frac{\partial f}{\partial x_2} \\ \vdots \\ \frac{\partial f}{\partial x_n} \end{pmatrix}$$

@@ -81,6 +81,14 @@ Hằng số $$L$$ nhỏ nhất thỏa mãn bất đẳng thức trên được g
 
 ### Sự khác biệt chính và quan hệ bao hàm
 
+#### Video ngắn: Vì sao f(x) = x² không liên tục đều, còn sin(x) là Lipschitz
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0102-continuity-lipschitz.mp4"></video>
+</div>
+
+Video dài khoảng 22 giây (có nhạc nền nhẹ): dải δ bị ép nhỏ dần khi x₀ chạy dọc theo f(x) = x², đối lập với f(x) = sin(x) có δ = ε cố định mọi nơi (Lipschitz với L = 1).
+
 Ba lớp hàm tương ứng với ba điều kiện trên tạo thành một quan hệ bao hàm theo mức độ chặt giảm dần:
 
 **Tính liên tục Lipschitz ⊆ Tính liên tục đều ⊆ Tính liên tục**
