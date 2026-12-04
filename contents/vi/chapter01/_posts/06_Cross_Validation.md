@@ -97,7 +97,7 @@ def demonstrate_train_test_split():
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0106-kfold-bootstrap.mp4"></video>
 </div>
 
-Video dài khoảng 17 giây (có nhạc nền nhẹ): lưới 5-Fold xoay vòng tập kiểm định và đường cong (1 − 1/n)ⁿ hội tụ trực tiếp về tiệm cận 1/e ≈ 36.8% mẫu bị bỏ sót trong Bootstrap.
+Video dài khoảng 3 phút 06 giây (có nhạc nền nhẹ): lưới 5-Fold xoay vòng tập kiểm định và đường cong (1 − 1/n)ⁿ hội tụ trực tiếp về tiệm cận 1/e ≈ 36.8% mẫu bị bỏ sót trong Bootstrap.
 
 Thay vì chỉ chia dữ liệu một lần, phương pháp K-Fold chia tập dữ liệu thành $$K$$ phần (fold) có kích thước xấp xỉ bằng nhau (thường chọn $$K=5$$ hoặc $$K=10$$) và thực hiện theo quy trình:
 

@@ -34,7 +34,7 @@ Phần lớn các công thức khoảng tin cậy cổ điển đều bắt đ�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0108-conformal-prediction.mp4"></video>
 </div>
 
-Video dài khoảng 15 giây (có nhạc nền nhẹ): sắp xếp 9 sai số hiệu chuẩn, chọn phân vị bậc k = 8 (q̂ = 1.9) và mở rộng dải dự đoán [ŷ − q̂, ŷ + q̂] có bảo chứng độ phủ hữu hạn mẫu không cần giả định phân phối chuẩn.
+Video dài khoảng 3 phút 07 giây (có nhạc nền nhẹ): sắp xếp 9 sai số hiệu chuẩn, chọn phân vị bậc k = 8 (q̂ = 1.9) và mở rộng dải dự đoán [ŷ − q̂, ŷ + q̂] có bảo chứng độ phủ hữu hạn mẫu không cần giả định phân phối chuẩn.
 
 Một mô hình phân loại hoặc hồi quy $$f$$ thông thường chỉ trả về một giá trị dự đoán điểm $$\hat{y}$$. Trong các bài toán đòi hỏi kiểm soát rủi ro cao (chẩn đoán y khoa, xếp hạng, kiểm duyệt nội dung), người dùng cần một *tập dự đoán* $$C(x)$$ chứa nhãn thật với mức xác suất đảm bảo cho trước. **Split conformal prediction** thực hiện điều này bằng chính nguyên lý của tập kiểm định tách riêng (hold-out): ta khớp mô hình $$f$$ trên tập huấn luyện; trên tập hiệu chỉnh (calibration fold) độc lập kích thước $$n$$, tính điểm không phù hợp (nonconformity score) $$s_i = s(x_i, y_i)$$ (ví dụ phần dư tuyệt đối); rồi lấy phân vị thực nghiệm
 
