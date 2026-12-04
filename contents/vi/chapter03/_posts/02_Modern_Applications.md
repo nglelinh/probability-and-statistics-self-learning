@@ -35,7 +35,7 @@ Bài học này cho thấy những khái niệm sơ cấp của Chương 3 — x
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0302-calibration-ece-causal.mp4"></video>
 </div>
 
-Video dài khoảng 13 giây (có nhạc nền nhẹ): biểu đồ tin cậy kéo đường dự báo tự tin thái quá về đường chéo y = x (giảm ECE xuống 0.015) cùng phân biệt quan sát và can thiệp nhân quả.
+Video dài khoảng 3 phút 03 giây (có nhạc nền nhẹ): biểu đồ tin cậy kéo đường dự báo tự tin thái quá về đường chéo y = x (giảm ECE xuống 0.015) cùng phân biệt quan sát và can thiệp nhân quả.
 
 Một mô hình được gọi là **hiệu chỉnh tốt (calibrated)** nếu trong số các quan sát $$x$$ được mô hình dự đoán xác suất dương bằng $$p$$, tỷ lệ thực sự thuộc lớp dương xấp xỉ đúng bằng $$p$$:
 

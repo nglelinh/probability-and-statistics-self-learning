@@ -123,7 +123,7 @@ $$P(A) = \frac{\text{Số kết quả thuận lợi cho } A}{\text{Tổng số k
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0301-probability-lln-bias.mp4"></video>
 </div>
 
-Video dài khoảng 12 giây (có nhạc nền nhẹ): tần suất mặt ngửa hội tụ dần về 0.5 khi số lần tung tăng đến 400, đối chiếu với thảm họa thiên kiến chọn mẫu 2.4 triệu phiếu năm 1936.
+Video dài khoảng 3 phút 08 giây (có nhạc nền nhẹ): tần suất mặt ngửa hội tụ dần về 0.5 khi số lần tung tăng đến 400, đối chiếu với thảm họa thiên kiến chọn mẫu 2.4 triệu phiếu năm 1936.
 
 $$P(A) = \lim_{n \to \infty} \frac{\text{Số lần } A \text{ xảy ra}}{n}$$
 

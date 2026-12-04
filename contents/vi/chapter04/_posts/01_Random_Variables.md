@@ -318,7 +318,7 @@ def verify_pdf_properties():
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0401-pdf-cdf-density.mp4"></video>
 </div>
 
-Video dài khoảng 14 giây (có nhạc nền nhẹ): phân phối chuẩn hẹp N(0, 0.25) có đỉnh mật độ f(0) = 1.60 > 1 nhưng diện tích quét phía dưới tích lũy mượt mà thành hàm CDF F(x) ∈ [0, 1].
+Video dài khoảng 3 phút 03 giây (có nhạc nền nhẹ): phân phối chuẩn hẹp N(0, 0.25) có đỉnh mật độ f(0) = 1.60 > 1 nhưng diện tích quét phía dưới tích lũy mượt mà thành hàm CDF F(x) ∈ [0, 1].
 
 Hàm phân phối tích lũy (CDF) được định nghĩa chung cho cả biến ngẫu nhiên rời rạc và biến ngẫu nhiên liên tục:
 

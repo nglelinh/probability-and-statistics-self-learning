@@ -333,7 +333,7 @@ def demonstrate_lotus():
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0402-expectation-variance-fulcrum.mp4"></video>
 </div>
 
-Video dài khoảng 13 giây (có nhạc nền nhẹ): đòn bẩy cân bằng tại E[X] = 0 giữ nguyên trọng tâm trong khi các khối lượng tỏa rộng làm Var(X) tăng theo bình phương khoảng cách.
+Video dài khoảng 3 phút 03 giây (có nhạc nền nhẹ): đòn bẩy cân bằng tại E[X] = 0 giữ nguyên trọng tâm trong khi các khối lượng tỏa rộng làm Var(X) tăng theo bình phương khoảng cách.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa:** Phương sai đo lường mức độ phân tán của biến ngẫu nhiên xung quanh kỳ vọng của nó:
