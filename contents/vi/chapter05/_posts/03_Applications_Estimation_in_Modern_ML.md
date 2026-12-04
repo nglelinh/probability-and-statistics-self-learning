@@ -111,7 +111,7 @@ Trong triển khai thực tế, ước lượng moment thường được dùng 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0503-empirical-bayes-ranking.mp4"></video>
 </div>
 
-Video dài khoảng 12 giây (có nhạc nền nhẹ): co ước lượng thô (1/1 = 100% vs 45/50 = 90%) về tiên nghiệm Beta(8, 2) giúp Shop B (88.3%) vượt qua Shop A (81.8%) một cách hợp lý.
+Video dài khoảng 3 phút 02 giây (có nhạc nền nhẹ): co ước lượng thô (1/1 = 100% vs 45/50 = 90%) về tiên nghiệm Beta(8, 2) giúp Shop B (88.3%) vượt qua Shop A (81.8%) một cách hợp lý.
 
 Empirical Bayes ước lượng phân phối tiên nghiệm (prior) trực tiếp từ chính tập dữ liệu sẽ được cập nhật bằng prior đó. Với bài toán ước lượng tỷ lệ nhấp chuột (CTR), mô hình Beta–Binomial là lựa chọn quen thuộc. Nếu mục $$i$$ có $$c_i$$ lượt nhấp trên $$n_i$$ lượt hiển thị và phân phối tiên nghiệm là $$\mathrm{Beta}(\alpha,\beta)$$, kỳ vọng hậu nghiệm là:
 
