@@ -60,7 +60,7 @@ Trong môi trường lập trình, $$n$$ tương ứng với số vòng lặp m�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0101-birthday-montecarlo.mp4"></video>
 </div>
 
-Video dài khoảng 25 giây (có nhạc nền nhẹ): đường cong xác suất trùng sinh nhật vượt mốc 50.7% chỉ với 23 người và mô phỏng thả điểm Monte Carlo ước lượng số π theo Luật số lớn.
+Video dài khoảng 3 phút 09 giây (có nhạc nền nhẹ): đường cong xác suất trùng sinh nhật vượt mốc 50.7% chỉ với 23 người và mô phỏng thả điểm Monte Carlo ước lượng số π theo Luật số lớn.
 
 Một ví dụ kinh điển minh họa cho mô phỏng Monte Carlo là Bài toán Sinh nhật: *Trong một phòng có k người, xác suất để có ít nhất hai người trùng ngày sinh là bao nhiêu?*
 

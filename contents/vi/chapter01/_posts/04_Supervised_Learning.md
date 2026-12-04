@@ -200,7 +200,7 @@ def demonstrate_overfitting(degree_max=15):
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0104-supervised-bias-variance.mp4"></video>
 </div>
 
-Video dài khoảng 20 giây (có nhạc nền nhẹ): đa thức bậc d = 1 → 3 → 9 biến đổi trực tiếp trên dữ liệu nhiễu đồng bộ với điểm chạy trên đường cong tổng sai số MSE = Bias² + Var + σ².
+Video dài khoảng 3 phút 09 giây (có nhạc nền nhẹ): đa thức bậc d = 1 → 3 → 9 biến đổi trực tiếp trên dữ liệu nhiễu đồng bộ với điểm chạy trên đường cong tổng sai số MSE = Bias² + Var + σ².
 
 Với sai số bình phương, sai số kiểm tra kỳ vọng có thể được phân tách thành ba thành phần:
 

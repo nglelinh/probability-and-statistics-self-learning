@@ -82,7 +82,7 @@ $$\frac{\partial f}{\partial x_i} = \lim_{h \to 0} \frac{f(x_1, \ldots, x_i + h,
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0103-gradient-hessian-gd.mp4"></video>
 </div>
 
-Video dài khoảng 17 giây (có nhạc nền nhẹ): vector −∇f vuông góc với các đường mức elip kéo điểm tối ưu hội tụ về (0, 0) đồng thời thanh hàm mất mát giảm dần về 0.
+Video dài khoảng 3 phút 08 giây (có nhạc nền nhẹ): vector −∇f vuông góc với các đường mức elip kéo điểm tối ưu hội tụ về (0, 0) đồng thời thanh hàm mất mát giảm dần về 0.
 
 **Gradient** là vector tập hợp toàn bộ các đạo hàm riêng bậc nhất của hàm số:
 
