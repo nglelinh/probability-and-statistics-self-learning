@@ -235,6 +235,14 @@ def pearson_vs_spearman():
 
 ## Hồi Quy Tuyến Tính Đơn Giản (Simple Linear Regression)
 
+### Video ngắn: Bình phương tối thiểu (OLS) — Xoay đường thẳng thu nhỏ các ô vuông sai số
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0701-ols-minimizing-squares.mp4"></video>
+</div>
+
+Video dài khoảng 12 giây (có nhạc nền nhẹ): xoay độ dốc β₁ qua trọng tâm (x̄, ȳ) để thấy tổng diện tích các ô vuông phần dư SSE đạt cực tiểu tại β̂₁ = Cov(X, Y)/Var(X).
+
 **Mô hình:**
 
 $$Y_i = \beta_0 + \beta_1 X_i + \epsilon_i$$

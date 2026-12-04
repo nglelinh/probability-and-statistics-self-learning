@@ -72,6 +72,14 @@ Trong đó:
 
 ### 4.3 Phân Tích Hậu Kiểm (Post-hoc Analysis)
 
+#### Video ngắn: Kiểm định F một phía & Hậu kiểm Tukey HSD tìm cặp khác biệt
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0802-anova-f-dist-tukey.mp4"></video>
+</div>
+
+Video dài khoảng 11 giây (có nhạc nền nhẹ): F_obs trượt vào miền bác bỏ trên phân phối F và các khoảng tin cậy 95% của Tukey HSD chỉ rõ đúng cặp (C − B) và (C − A) khác biệt có ý nghĩa.
+
 Khi bác bỏ $H_0$, ta mới biết có sự khác biệt giữa các nhóm nhưng chưa biết cụ thể cặp nhóm nào khác nhau. Các kiểm định hậu kiểm phổ biến gồm:
 -   **Tukey's HSD (Honest Significant Difference):** Kiểm định phổ biến nhất cho so sánh mọi cặp (pairwise comparisons), kiểm soát tốt xác suất sai lầm loại I tổng thể.
 -   **Hiệu chỉnh Bonferroni (Bonferroni Correction):** Cách tính đơn giản nhưng mang tính bảo thủ cao, nên lực kiểm định thấp hơn (khó phát hiện khác biệt thực sự hơn).

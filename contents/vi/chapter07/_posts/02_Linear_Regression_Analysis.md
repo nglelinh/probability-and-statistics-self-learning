@@ -107,6 +107,14 @@ print(f"Estimated beta: {beta_est}")
 
 ## 3. Ý Nghĩa Hình Học (Geometric Interpretation)
 
+### Video ngắn: OLS là phép chiếu trực giao xuống không gian cột Col(X)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0702-ols-orthogonal-projection.mp4"></video>
+</div>
+
+Video dài khoảng 12 giây (có nhạc nền nhẹ): trượt vector Xβ trên mặt phẳng Col(X) cho tới khi vector phần dư e vuông góc hoàn toàn với Col(X), dẫn ra phương trình chuẩn Xᵀ(y − Xβ̂) = 0.
+
 Góc nhìn hình học giúp làm rõ bản chất của phương pháp bình phương tối thiểu:
 *   Ta xét không gian $\mathbb{R}^N$ (không gian của các quan sát), trong đó chứa vector $\mathbf{Y}$.
 *   Các cột của ma trận $\mathbf{X}$ sinh ra một không gian con (column space) có số chiều tối đa là $p+1$.

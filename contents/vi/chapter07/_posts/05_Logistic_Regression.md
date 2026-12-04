@@ -110,6 +110,14 @@ def why_not_linear_for_classification():
 
 ## Mô Hình Hồi Quy Logistic
 
+### Video ngắn: Hàm Sigmoid σ(z) & Tỷ lệ cược (Odds)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0705-logistic-sigmoid-odds.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (có nhạc nền nhẹ): đường cong chữ S nén mọi điểm số z ∈ (−∞, +∞) về xác suất (0, 1) khắc phục lỗi tràn biên của hồi quy tuyến tính và liên hệ trực tiếp với Odds = eᶻ.
+
 Hồi quy logistic mô hình hóa **log-odds** (logit) dưới dạng một hàm tuyến tính của các đặc trưng:
 
 $$\log\left(\frac{P(Y=1|X)}{1-P(Y=1|X)}\right) = \beta_0 + \beta_1 X_1 + \cdots + \beta_p X_p$$

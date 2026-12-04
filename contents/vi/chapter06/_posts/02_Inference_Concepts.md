@@ -154,6 +154,14 @@ def f_test(X, y):
 
 ## Khoảng Dự Báo (Prediction Intervals)
 
+### Video ngắn: Khoảng Tin Cậy (CI) vs Khoảng Dự Báo (PI) trong Hồi quy
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0602-regression-ci-vs-pi.mp4"></video>
+</div>
+
+Video dài khoảng 14 giây (có nhạc nền nhẹ): so sánh trực tiếp dải CI hẹp cho đường trung bình và dải PI rộng hơn nhiều cho một quan sát mới do phần nhiễu không khử được.
+
 Cần phân biệt hai loại khoảng bất định khi dự đoán tại điểm mới:
 - **Khoảng tin cậy cho E[Y|X]:** Đo lường độ bất định của giá trị dự đoán trung bình.
 - **Khoảng dự báo cho Y|X:** Đo lường độ bất định cho một quan sát cá lẻ mới, do đó luôn rộng hơn khoảng tin cậy vì phải tính thêm phương sai nhiễu $$\sigma^2$$ của quan sát mới.

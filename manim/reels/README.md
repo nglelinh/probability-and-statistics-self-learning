@@ -24,3 +24,17 @@
 | `prob_ch04_02_expectation_variance.py` | `ExpectationVarianceFulcrum` | `prob-0402-expectation-variance-fulcrum.mp4` | `04/01b_Expectation_and_Variance` |
 | `prob_ch04_03_binomial_poisson.py` | `BinomialToPoisson` | `prob-0403-binomial-to-poisson.mp4` | `04/02_Discrete_Continuous_Distributions` |
 | `prob_ch04_04_overdispersion_nb.py` | `PoissonVsNegBin` | `prob-0404-poisson-vs-negbin.mp4` | `04/05_Modern_Applications` |
+| `prob_ch05_02_ci_coverage.py` | `ConfidenceIntervalCoverage` | `prob-0502-confidence-interval.mp4` | `05/02_Interval_Estimation` |
+| `prob_ch05_03_empirical_bayes.py` | `EmpiricalBayesRanking` | `prob-0503-empirical-bayes-ranking.mp4` | `05/03_Applications_Estimation_in_Modern_ML` |
+| `prob_ch06_02_ci_vs_pi.py` | `RegressionCIvsPI` | `prob-0602-regression-ci-vs-pi.mp4` | `06/02_Inference_Concepts` |
+| `prob_ch06_03_bh_fdr.py` | `BenjaminiHochbergFDR` | `prob-0603-benjamini-hochberg-fdr.mp4` | `06/03_Applications_Testing_at_Scale` |
+| `prob_ch07_01_ols_squares.py` | `OLSMinimizingSquares` | `prob-0701-ols-minimizing-squares.mp4` | `07/01_Simple_Regression` |
+| `prob_ch07_02_ols_projection.py` | `OLSOrthogonalProjection` | `prob-0702-ols-orthogonal-projection.mp4` | `07/02_Linear_Regression_Analysis` |
+| `prob_ch07_03_r2_vs_adj_r2.py` | `R2vsAdjustedR2` | `prob-0703-r2-vs-adjusted-r2.mp4` | `07/03_Linear_Regression_Extended` |
+| `prob_ch07_05_sigmoid_logistic.py` | `LogisticSigmoidOdds` | `prob-0705-logistic-sigmoid-odds.mp4` | `07/05_Logistic_Regression` |
+| `prob_ch07_06_ridge_vs_lasso.py` | `RidgeL2vsLassoL1` | `prob-0706-ridge-l2-vs-lasso-l1.mp4` | `07/06_Regularization_More` |
+| `prob_ch07_07_decision_threshold.py` | `LogisticThresholdShift` | `prob-0707-logistic-threshold-shift.mp4` | `07/07_Logistic_Regression_More` |
+| `prob_ch07_08_cuped_variance.py` | `CUPEDVarianceReduction` | `prob-0708-cuped-variance-reduction.mp4` | `07/08_Applications_GLM_and_Causal_ML` |
+| `prob_ch08_01_anova_ss.py` | `ANOVABetweenWithin` | `prob-0801-anova-between-within.mp4` | `08/01_Introduction_to_ANOVA` |
+| `prob_ch08_02_anova_f_tukey.py` | `ANOVAFDistTukey` | `prob-0802-anova-f-dist-tukey.mp4` | `08/02_One_Way_ANOVA` |
+| `prob_ch08_03_factorial_interaction.py` | `FactorialInteraction2x2` | `prob-0803-factorial-interaction-2x2.mp4` | `08/03_Applications_Modern_ANOVA` |

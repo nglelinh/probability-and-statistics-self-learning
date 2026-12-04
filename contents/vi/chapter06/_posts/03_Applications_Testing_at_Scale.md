@@ -106,6 +106,14 @@ Khi chạy hàm trên với các tham số mặc định, tỷ lệ sai lầm lo
 
 ## Đa Kiểm Định: Hệ Gene, Quảng Cáo và Kiểm Soát FDR Trực Tuyến
 
+### Video ngắn: Đa kiểm định — Benjamini–Hochberg (FDR) vs Bonferroni
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0603-benjamini-hochberg-fdr.mp4"></video>
+</div>
+
+Video dài khoảng 11 giây (có nhạc nền nhẹ): trên 5 thí nghiệm A/B, đường ngưỡng tăng bậc (i/5)·0.05 của Benjamini–Hochberg phát hiện 3/5 hiệu ứng thực trong khi Bonferroni quá khắt khe chỉ chọn 1/5.
+
 Khi kiểm định một giả thuyết đơn lẻ ở mức $$\alpha$$, xác suất sai lầm loại I là $$\alpha$$. Tuy nhiên, khi kiểm định $$m$$ giả thuyết không độc lập (và đều đúng), xác suất mắc ít nhất một bác bỏ sai tăng lên $$1-(1-\alpha)^m$$ — kết quả đã được mô phỏng trong bài bắt buộc. Hai hướng hiệu chỉnh phổ biến nhất trong thực hành phục vụ những mục tiêu khác nhau và không thể thay thế cho nhau.
 
 **Kiểm soát sai lầm trên cả họ (FWER).** Phương pháp Bonferroni sử dụng ngưỡng $$\alpha/m$$. Trong các nghiên cứu tương quan toàn hệ gene (GWAS) — được Uffelmann và cộng sự (2021) tổng quan — ngưỡng bác bỏ tiêu chuẩn là $$5 \times 10^{-8}$$, tương ứng với hiệu chỉnh kiểu Bonferroni cho khoảng một triệu biến thể di truyền phổ biến độc lập. Lựa chọn nghiêm ngặt này ưu tiên khả năng tái lập hơn lực kiểm định, nên một phát hiện ("hit") trong GWAS được xem là sự kiện có độ tin cậy cao.

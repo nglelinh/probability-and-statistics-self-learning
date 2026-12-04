@@ -29,6 +29,14 @@ Giả sử hai công ty khảo sát độc lập cùng công bố một dòng ti
 
 ## Khoảng Tin Cậy (Confidence Interval) Là Gì?
 
+### Video ngắn: Khoảng tin cậy 95% thực sự nghĩa là gì?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0502-confidence-interval.mp4"></video>
+</div>
+
+Video dài khoảng 12 giây (có nhạc nền nhẹ): mô phỏng 18 lần lấy mẫu ngẫu nhiên dựng khoảng tin cậy 95% quanh μ = 50 cố định, cho thấy ~95% khoảng chứa tham số thật.
+
 <div class="textbook-definition" markdown="1">
 **Định nghĩa:** Khoảng tin cậy 95% cho tham số $$\theta$$ là một khoảng ngẫu nhiên $$[L, U]$$ (trong đó $$L$$ và $$U$$ được tính từ dữ liệu mẫu) thỏa mãn:
 

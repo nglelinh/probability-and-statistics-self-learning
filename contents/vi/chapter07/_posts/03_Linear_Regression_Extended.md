@@ -215,6 +215,14 @@ $$R^2 = 1 - \frac{\text{RSS}}{\text{TSS}} = 1 - \frac{\sum(y_i - \hat{y}_i)^2}{\
 
 ### $$R^2$$ Hiệu Chỉnh (Adjusted $$R^2$$)
 
+#### Video ngắn: Biến rác đánh lừa R² nhưng bị Adjusted R² vạch mặt
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0703-r2-vs-adjusted-r2.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (có nhạc nền nhẹ): thêm dần 10 biến nhiễu ngẫu nhiên vào mô hình 2 biến thật: R² tăng ảo liên tục trong khi Adjusted R² đạt đỉnh ở p = 2 rồi tụt dốc.
+
 $$R^2_{\text{adj}} = 1 - \frac{\text{RSS}/(n-p-1)}{\text{TSS}/(n-1)}$$
 
 Chỉ số này hiệu chỉnh theo số lượng tham số $$p$$, qua đó phạt mô hình khi thêm biến không mang lại cải thiện tương xứng.

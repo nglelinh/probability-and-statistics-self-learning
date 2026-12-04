@@ -61,6 +61,14 @@ Việc cộng thêm $\lambda \mathbf{I}$ vào đường chéo chính giúp ma tr
 
 ## 3. Hồi Quy Lasso (Điều Chuẩn $L_1$)
 
+### Video ngắn: Hình học Ridge (vòng tròn L2) vs Lasso (hình thoi L1 thưa)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0706-ridge-l2-vs-lasso-l1.mp4"></video>
+</div>
+
+Video dài khoảng 11 giây (có nhạc nền nhẹ): đường mức elip RSS nở dần chạm biên tròn L2 (co nhỏ đều) so với chạm đúng đỉnh nhọn hình thoi L1 ép hệ số β₁ = 0 để tự chọn lọc biến.
+
 Lasso (Least Absolute Shrinkage and Selection Operator) thay tổng bình phương bằng tổng giá trị tuyệt đối của các hệ số:
 
 $$ \hat{\boldsymbol{\beta}}^{lasso} = \arg\min_{\beta} \left\{ \sum_{i=1}^N (y_i - \hat{y}_i)^2 + \lambda \sum_{j=1}^p |\beta_j| \right\} $$
