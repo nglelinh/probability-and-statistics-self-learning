@@ -57,7 +57,7 @@ Các đặc trưng số (Numerical Measures) là công cụ cơ bản của Th�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0202-mean-median-outlier.mp4"></video>
 </div>
 
-Video dài khoảng 14 giây (có nhạc nền nhẹ): kéo một điểm ngoại lai từ 14 lên 99 khiến Mean và SD tăng vọt trong khi Median (= 11) và IQR vẫn đứng vững.
+Video dài khoảng 3 phút 05 giây (có nhạc nền nhẹ): kéo một điểm ngoại lai từ 14 lên 99 khiến Mean và SD tăng vọt trong khi Median (= 11) và IQR vẫn đứng vững.
 
 Các đại lượng này mô tả vị trí trung tâm của phân phối dữ liệu:
 
