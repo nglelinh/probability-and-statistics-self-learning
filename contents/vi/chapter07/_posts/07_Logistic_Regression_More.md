@@ -74,7 +74,7 @@ Hàm mục tiêu này là hàm lồi (convex), đảm bảo các thuật toán t
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0707-logistic-threshold-shift.mp4"></video>
 </div>
 
-Video dài khoảng 12 giây (có nhạc nền nhẹ): dịch ranh giới tuyến tính từ p = 0.50 xuống 0.20 làm Recall tăng mạnh (ít bỏ sót ca dương tính) đánh đổi bằng Precision giảm.
+Video dài khoảng 3 phút 04 giây (có nhạc nền nhẹ): dịch ranh giới tuyến tính từ p = 0.50 xuống 0.20 làm Recall tăng mạnh (ít bỏ sót ca dương tính) đánh đổi bằng Precision giảm.
 
 Dù hàm dự đoán xác suất là đường cong Sigmoid phi tuyến, hồi quy logistic vẫn là một **bộ phân loại tuyến tính (linear classifier)**. Lý do là với ngưỡng phân loại mặc định $P = 0.5$, ranh giới quyết định thỏa mãn:
 
