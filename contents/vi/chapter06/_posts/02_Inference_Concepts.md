@@ -108,7 +108,7 @@ def coefficient_inference(X, y, alpha=0.05):
 
 $$t = \frac{\hat{\beta}_j}{\text{SE}(\hat{\beta}_j)} \sim t_{n-p-1}$$
 
-**Quy tắc quyết định:** Bác bỏ $$H_0$$ nếu $$|t| > t_{\alpha/2, n-p-1}$$ hoặc p-value $$< \alpha$$.
+**Quy tắc quyết định:** Bác bỏ $$H_0$$ nếu $$\vert t\vert > t_{\alpha/2, n-p-1}$$ hoặc p-value $$< \alpha$$.
 
 ## Kiểm Định F Cho Ý Nghĩa Tổng Thể (Overall Significance)
 
@@ -219,5 +219,5 @@ Khoảng dự báo rộng tới **$$\pm 8{,}53$$ triệu** — gần gấp **5 l
 ## Góc nhìn Bayesian trong Thử nghiệm Lâm sàng: Credible Interval vs. p-value
 
 Theo *Giới thiệu phương pháp phân tích Bayes* (Hội Y Học TP.HCM) và John Kruschke (*Doing Bayesian Data Analysis*):
-- **Kiểm định Tần suất (p-value):** Trả lời câu hỏi đảo ngược $P(D \mid H_0)$ — giả sử giả thuyết vô hiệu $H_0$ đúng, xác suất thấy dữ liệu cực đoan như $D$ là bao nhiêu.
-- **Suy diễn Bayes:** Trả lời trực tiếp câu hỏi mà bác sĩ hoặc kỹ sư muốn biết: $P(H \mid D) \propto P(D \mid H) P(H)$. Từ phân phối hậu nghiệm, ta đọc được **Khoảng Tin cậy Bayes (Credible Interval / HDI 95%)** — tức khoảng giá trị thực sự chứa tham số với xác suất 95% dựa trên dữ liệu và tri thức tiền định.
+- **Kiểm định Tần suất (p-value):** Trả lời câu hỏi đảo ngược $$P(D \mid H_0)$$ — giả sử giả thuyết vô hiệu $$H_0$$ đúng, xác suất thấy dữ liệu cực đoan như $$D$$ là bao nhiêu.
+- **Suy diễn Bayes:** Trả lời trực tiếp câu hỏi mà bác sĩ hoặc kỹ sư muốn biết: $$P(H \mid D) \propto P(D \mid H) P(H)$$. Từ phân phối hậu nghiệm, ta đọc được **Khoảng Tin cậy Bayes (Credible Interval / HDI 95%)** — tức khoảng giá trị thực sự chứa tham số với xác suất 95% dựa trên dữ liệu và tri thức tiền định.

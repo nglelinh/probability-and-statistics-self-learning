@@ -147,7 +147,7 @@ Hồi quy Lasso tối thiểu hóa hàm mất mát:
 
 $$\text{Loss}_{\text{Lasso}} = \sum_{i=1}^n (y_i - \beta_0 - \sum_{j=1}^p \beta_j x_{ij})^2 + \lambda \sum_{j=1}^p |\beta_j|$$
 
-**Điểm khác biệt chính:** Lasso sử dụng chuẩn L1 ($$|\beta_j|$$) thay cho chuẩn L2 ($$\beta_j^2$$).
+**Điểm khác biệt chính:** Lasso sử dụng chuẩn L1 ($$\vert\beta_j\vert$$) thay cho chuẩn L2 ($$\beta_j^2$$).
 
 **Đặc điểm quan trọng:** Lasso có thể ép một số hệ số về **chính xác bằng 0**, tức là tự động loại bỏ các đặc trưng ít ảnh hưởng (feature selection).
 

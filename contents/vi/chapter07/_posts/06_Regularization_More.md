@@ -31,35 +31,35 @@ Bài học mở rộng này đào sâu vào cơ chế toán học đứng sau **
 
 ## 1. Hạn Chế Của OLS
 
-Giả sử bạn có $p = 100$ biến độc lập nhưng chỉ có $N = 50$ quan sát (hoặc các biến độc lập tương quan rất mạnh với nhau). Khi đó ma trận $\mathbf{X}^T\mathbf{X}$ bị suy biến hoặc gần suy biến (singular), khiến các hệ số $\hat{\beta}$ của OLS có độ lớn rất cao và dao động mạnh. Chỉ một thay đổi nhỏ trong tập huấn luyện cũng làm $\hat{\beta}$ biến động đáng kể, dẫn đến quá khớp.
+Giả sử bạn có $$p = 100$$ biến độc lập nhưng chỉ có $$N = 50$$ quan sát (hoặc các biến độc lập tương quan rất mạnh với nhau). Khi đó ma trận $$\mathbf{X}^T\mathbf{X}$$ bị suy biến hoặc gần suy biến (singular), khiến các hệ số $$\hat{\beta}$$ của OLS có độ lớn rất cao và dao động mạnh. Chỉ một thay đổi nhỏ trong tập huấn luyện cũng làm $$\hat{\beta}$$ biến động đáng kể, dẫn đến quá khớp.
 
-Giải pháp là kiểm soát độ lớn của các hệ số $\beta$ thông qua kỹ thuật co hệ số (shrinkage).
+Giải pháp là kiểm soát độ lớn của các hệ số $$\beta$$ thông qua kỹ thuật co hệ số (shrinkage).
 
 ---
 
-## 2. Hồi Quy Ridge (Điều Chuẩn $L_2$)
+## 2. Hồi Quy Ridge (Điều Chuẩn $$L_2$$)
 
 Hồi quy Ridge bổ sung tổng bình phương các hệ số vào hàm mục tiêu:
 
 $$ \hat{\boldsymbol{\beta}}^{ridge} = \arg\min_{\beta} \left\{ \sum_{i=1}^N (y_i - \hat{y}_i)^2 + \lambda \sum_{j=1}^p \beta_j^2 \right\} $$
 
 Trong đó:
-*   $\lambda \ge 0$ là siêu tham số điều chuẩn (tuning parameter / hyperparameter):
-    *   Khi $\lambda = 0$, mô hình quay về OLS thông thường.
-    *   Khi $\lambda \to \infty$, tất cả các hệ số $\beta_j \to 0$ (trừ hệ số chặn $\beta_0$).
-*   Số hạng phạt có dạng $\lambda ||\beta||_2^2$.
+*   $$\lambda \ge 0$$ là siêu tham số điều chuẩn (tuning parameter / hyperparameter):
+    *   Khi $$\lambda = 0$$, mô hình quay về OLS thông thường.
+    *   Khi $$\lambda \to \infty$$, tất cả các hệ số $$\beta_j \to 0$$ (trừ hệ số chặn $$\beta_0$$).
+*   Số hạng phạt có dạng $$\lambda \Vert\beta\Vert_2^2$$.
 
 ### Cơ Sở Toán Học Của Tính Ổn Định Trong Ridge
 
-Với dữ liệu đã căn giữa (không phạt hệ số chặn $\beta_0$), nghiệm dạng đóng của Ridge là:
+Với dữ liệu đã căn giữa (không phạt hệ số chặn $$\beta_0$$), nghiệm dạng đóng của Ridge là:
 
 $$ \hat{\boldsymbol{\beta}}^{ridge} = (\mathbf{X}^T \mathbf{X} + \lambda \mathbf{I})^{-1} \mathbf{X}^T \mathbf{Y} $$
 
-Việc cộng thêm $\lambda \mathbf{I}$ vào đường chéo chính giúp ma trận luôn khả nghịch và ổn định hơn về mặt số học (numerically stable).
+Việc cộng thêm $$\lambda \mathbf{I}$$ vào đường chéo chính giúp ma trận luôn khả nghịch và ổn định hơn về mặt số học (numerically stable).
 
 ---
 
-## 3. Hồi Quy Lasso (Điều Chuẩn $L_1$)
+## 3. Hồi Quy Lasso (Điều Chuẩn $$L_1$$)
 
 ### Video ngắn: Hình học Ridge (vòng tròn L2) vs Lasso (hình thoi L1 thưa)
 
@@ -75,9 +75,9 @@ $$ \hat{\boldsymbol{\beta}}^{lasso} = \arg\min_{\beta} \left\{ \sum_{i=1}^N (y_i
 
 ### Khả Năng Chọn Lọc Biến Của Lasso (Feature Selection)
 
-Khác với Ridge (chỉ co $\beta_j$ tiến gần về 0), Lasso có thể ép một số hệ số $\beta_j$ về **đúng bằng 0**. Nhờ đó, Lasso tự động thực hiện **lựa chọn biến (feature selection)** và tạo ra các mô hình thưa (sparse models), đặc biệt hữu ích khi số biến $p$ rất lớn.
+Khác với Ridge (chỉ co $$\beta_j$$ tiến gần về 0), Lasso có thể ép một số hệ số $$\beta_j$$ về **đúng bằng 0**. Nhờ đó, Lasso tự động thực hiện **lựa chọn biến (feature selection)** và tạo ra các mô hình thưa (sparse models), đặc biệt hữu ích khi số biến $$p$$ rất lớn.
 
-> **Trực giác hình học:** Trong không gian tham số 2 chiều, miền ràng buộc của Ridge là hình tròn (tổng quát là hình cầu), còn của Lasso là hình thoi (tổng quát là đa diện). Hình thoi có các đỉnh nhọn nằm trên các trục tọa độ; khi các đường elip đồng mức của RSS tiếp xúc với miền ràng buộc, điểm tiếp xúc dễ rơi vào các đỉnh này hơn, làm cho một số hệ số $\beta_j = 0$.
+> **Trực giác hình học:** Trong không gian tham số 2 chiều, miền ràng buộc của Ridge là hình tròn (tổng quát là hình cầu), còn của Lasso là hình thoi (tổng quát là đa diện). Hình thoi có các đỉnh nhọn nằm trên các trục tọa độ; khi các đường elip đồng mức của RSS tiếp xúc với miền ràng buộc, điểm tiếp xúc dễ rơi vào các đỉnh này hơn, làm cho một số hệ số $$\beta_j = 0$$.
 
 ---
 
@@ -91,9 +91,9 @@ Phương pháp này phù hợp khi ta muốn kết hợp ưu điểm của cả 
 
 ---
 
-## 5. Cách Chọn Tham Số $\lambda$
+## 5. Cách Chọn Tham Số $$\lambda$$
 
-Trong thực hành, ta không chọn $\lambda$ một cách tùy ý mà sử dụng **kiểm chứng chéo (Cross-Validation - CV)**. Với thư viện `scikit-learn`, các lớp `RidgeCV` và `LassoCV` tự động thử nghiệm một dải giá trị $\lambda$ (tham số `alpha`) và chọn giá trị cho sai số kiểm định thấp nhất.
+Trong thực hành, ta không chọn $$\lambda$$ một cách tùy ý mà sử dụng **kiểm chứng chéo (Cross-Validation - CV)**. Với thư viện `scikit-learn`, các lớp `RidgeCV` và `LassoCV` tự động thử nghiệm một dải giá trị $$\lambda$$ (tham số `alpha`) và chọn giá trị cho sai số kiểm định thấp nhất.
 
 ### Ví Dụ Minh Họa: So Sánh Ridge và Lasso
 
@@ -171,7 +171,7 @@ Nhìn nghiệm $$(1{,}2;\; 1{,}2)$$: Ridge không chỉ cứu bài toán khỏi 
 
 ### Bài Tập
 
-1. Sinh một tập dữ liệu có mức độ đa cộng tuyến cao (các cột của ma trận $X$ tương quan mạnh với nhau).
+1. Sinh một tập dữ liệu có mức độ đa cộng tuyến cao (các cột của ma trận $$X$$ tương quan mạnh với nhau).
 2. So sánh MSE của OLS, Ridge và Lasso trên tập kiểm tra (test set).
 3. Quan sát và nhận xét mức độ ổn định của các hệ số Ridge so với OLS.
 

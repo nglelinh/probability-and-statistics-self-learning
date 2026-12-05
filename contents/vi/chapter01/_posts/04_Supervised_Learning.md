@@ -87,7 +87,7 @@ def visualize_supervised_learning():
 
 **Bài toán hồi quy:**
 - **Sai số bình phương (Squared Error Loss — L2):** $$L(Y, f(X)) = (Y - f(X))^2$$
-- **Sai số tuyệt đối (Absolute Error Loss — L1):** $$L(Y, f(X)) = |Y - f(X)|$$
+- **Sai số tuyệt đối (Absolute Error Loss — L1):** $$L(Y, f(X)) = \vert Y - f(X)\vert$$
 
 **Bài toán phân loại:**
 - **Hàm mất mát 0–1 (0-1 Loss):** $$L(Y, f(X)) = \mathbb{1}_{Y \neq f(X)}$$

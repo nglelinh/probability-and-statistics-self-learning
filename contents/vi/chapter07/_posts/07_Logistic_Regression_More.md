@@ -31,11 +31,11 @@ Bài học củng cố này tập trung vào góc nhìn hình học và trực q
 
 ## 1. Hàm Sigmoid và Log-Odds
 
-Để ánh xạ đầu ra của mô hình tuyến tính $z = \beta_0 + \beta_1 X$ vào khoảng $(0, 1)$, ta sử dụng **hàm Sigmoid** (hay hàm Logistic):
+Để ánh xạ đầu ra của mô hình tuyến tính $$z = \beta_0 + \beta_1 X$$ vào khoảng $(0, 1)$, ta sử dụng **hàm Sigmoid** (hay hàm Logistic):
 
 $$ \sigma(z) = \frac{1}{1 + e^{-z}} $$
 
-Khi đó, mô hình hồi quy logistic dự đoán xác suất $P(Y=1|X)$ theo công thức:
+Khi đó, mô hình hồi quy logistic dự đoán xác suất $$P(Y=1\vert X)$$ theo công thức:
 
 $$ P(Y=1|X) = \frac{1}{1 + e^{-(\beta_0 + \beta_1 X)}} $$
 
@@ -45,9 +45,9 @@ Biến đổi ngược phương trình trên, ta thu được:
 
 $$ \ln \left( \frac{P}{1-P} \right) = \beta_0 + \beta_1 X $$
 
-Trong đó, tỷ số $\frac{P}{1-P}$ gọi là **Odds** (tỷ lệ chênh), còn $\ln(\text{Odds})$ gọi là **Log-odds** hay **Logit**.
+Trong đó, tỷ số $$\frac{P}{1-P}$$ gọi là **Odds** (tỷ lệ chênh), còn $$\ln(\text{Odds})$$ gọi là **Log-odds** hay **Logit**.
 
-> **Diễn giải hệ số $\beta$:** Nếu $\beta_1 = 0.5$, thì khi $X$ tăng thêm 1 đơn vị, log-odds của biến cố $Y=1$ tăng thêm 0.5 đơn vị (tương đương với Odds tăng $e^{0.5}$ lần).
+> **Diễn giải hệ số $$\beta$$:** Nếu $$\beta_1 = 0.5$$, thì khi $$X$$ tăng thêm 1 đơn vị, log-odds của biến cố $$Y=1$$ tăng thêm 0.5 đơn vị (tương đương với Odds tăng $$e^{0.5}$$ lần).
 
 ---
 
@@ -55,12 +55,12 @@ Trong đó, tỷ số $\frac{P}{1-P}$ gọi là **Odds** (tỷ lệ chênh), cò
 
 Ta không dùng hàm mất mát bình phương tối thiểu (OLS) kết hợp với đầu ra sigmoid vì hàm mục tiêu thu được không lồi (non-convex), dễ gặp khó khăn bởi cực trị địa phương khi tối ưu. Thay vào đó, hồi quy logistic sử dụng phương pháp **ước lượng hợp lý cực đại (Maximum Likelihood Estimation - MLE)**.
 
-Mục tiêu của MLE là tìm $\beta$ để cực đại hóa xác suất quan sát được tập dữ liệu huấn luyện. Trong thực hành, điều này tương đương với việc cực tiểu hóa hàm **Negative Log-Likelihood**, còn gọi là **Log Loss** (hay **Cross-Entropy Loss**):
+Mục tiêu của MLE là tìm $$\beta$$ để cực đại hóa xác suất quan sát được tập dữ liệu huấn luyện. Trong thực hành, điều này tương đương với việc cực tiểu hóa hàm **Negative Log-Likelihood**, còn gọi là **Log Loss** (hay **Cross-Entropy Loss**):
 
 $$ J(\beta) = - \sum_{i=1}^N \left[ y_i \log(\hat{y}_i) + (1-y_i) \log(1-\hat{y}_i) \right] $$
 
-*   Khi $y_i = 1$: Hàm mất mát nhỏ khi $\hat{y}_i$ tiến gần 1 (lúc đó $\log(\hat{y}_i) \to 0$).
-*   Khi $y_i = 0$: Hàm mất mát nhỏ khi $\hat{y}_i$ tiến gần 0 (lúc đó $\log(1-\hat{y}_i) \to 0$).
+*   Khi $$y_i = 1$$: Hàm mất mát nhỏ khi $$\hat{y}_i$$ tiến gần 1 (lúc đó $$\log(\hat{y}_i) \to 0$$).
+*   Khi $$y_i = 0$$: Hàm mất mát nhỏ khi $$\hat{y}_i$$ tiến gần 0 (lúc đó $$\log(1-\hat{y}_i) \to 0$$).
 
 Hàm mục tiêu này là hàm lồi (convex), đảm bảo các thuật toán tối ưu như Gradient Descent hội tụ về cực trị toàn cục.
 
@@ -76,7 +76,7 @@ Hàm mục tiêu này là hàm lồi (convex), đảm bảo các thuật toán t
 
 Video dài khoảng 3 phút 04 giây (có nhạc nền nhẹ): dịch ranh giới tuyến tính từ p = 0.50 xuống 0.20 làm Recall tăng mạnh (ít bỏ sót ca dương tính) đánh đổi bằng Precision giảm.
 
-Dù hàm dự đoán xác suất là đường cong Sigmoid phi tuyến, hồi quy logistic vẫn là một **bộ phân loại tuyến tính (linear classifier)**. Lý do là với ngưỡng phân loại mặc định $P = 0.5$, ranh giới quyết định thỏa mãn:
+Dù hàm dự đoán xác suất là đường cong Sigmoid phi tuyến, hồi quy logistic vẫn là một **bộ phân loại tuyến tính (linear classifier)**. Lý do là với ngưỡng phân loại mặc định $$P = 0.5$$, ranh giới quyết định thỏa mãn:
 
 $$ \sigma(z) = 0.5 \iff z = 0 $$
 $$ \iff \beta_0 + \beta_1 X_1 + ... + \beta_p X_p = 0 $$
@@ -172,7 +172,7 @@ $$z(x_1, x_2) = -4 + 2x_1 + x_2.$$
 ### Bài Tập
 
 1. Áp dụng hồi quy logistic cho dữ liệu không phân tách tuyến tính (chẳng hạn dữ liệu dạng vòng tròn đồng tâm từ `make_circles`) và quan sát kết quả.
-2. Làm thế nào để hồi quy logistic tạo ra ranh giới quyết định dạng đường cong? (Gợi ý: tạo thêm các đặc trưng phi tuyến như $x_1^2, x_2^2$).
+2. Làm thế nào để hồi quy logistic tạo ra ranh giới quyết định dạng đường cong? (Gợi ý: tạo thêm các đặc trưng phi tuyến như $$x_1^2, x_2^2$$).
 
 ---
 **Tổng kết các mô hình tuyến tính cơ bản:**

@@ -514,10 +514,10 @@ Sinh dữ liệu từ mô hình hỗn hợp: 0.6 × N(0, 1) + 0.4 × N(5, 1).
 ## So sánh Tần suất (Frequentist / MLE) và Bayesian (MAP & Điều chuẩn)
 
 Từ tài liệu suy diễn thống kê trong Học máy (*Deep AI KhanhBlog* & *Introduction to Bayesian Statistics*):
-- **Ước lượng Hợp lý Tối đa (MLE — Tần suất):** Tìm tham số $\hat{\mathbf{w}}_{\text{MLE}} = \arg\max_{\mathbf{w}} \sum_{i=1}^N \log P(\mathbf{x}_i \mid \mathbf{w})$ chỉ dựa vào dữ liệu quan sát $\mathcal{D}$. Khi cỡ mẫu $N$ nhỏ, MLE dễ bị quá khớp (*overfitting*).
-- **Ước lượng Hậu nghiệm Tối đa (MAP — Bayesian):** Bổ sung phân phối tiên nghiệm $P(\mathbf{w})$:
+- **Ước lượng Hợp lý Tối đa (MLE — Tần suất):** Tìm tham số $$\hat{\mathbf{w}}_{\text{MLE}} = \arg\max_{\mathbf{w}} \sum_{i=1}^N \log P(\mathbf{x}_i \mid \mathbf{w})$$ chỉ dựa vào dữ liệu quan sát $$\mathcal{D}$$. Khi cỡ mẫu $$N$$ nhỏ, MLE dễ bị quá khớp (*overfitting*).
+- **Ước lượng Hậu nghiệm Tối đa (MAP — Bayesian):** Bổ sung phân phối tiên nghiệm $$P(\mathbf{w})$$:
   $$\hat{\mathbf{w}}_{\text{MAP}} = \arg\max_{\mathbf{w}} \left[ \sum_{i=1}^N \log P(\mathbf{x}_i \mid \mathbf{w}) + \log P(\mathbf{w}) \right].$$
-  Thành phần $\log P(\mathbf{w})$ đóng vai trò chính xác như **số hạng điều chuẩn (regularization)** trong Học máy: tiên nghiệm chuẩn $\mathcal{N}(0, \tau^2 I)$ sinh ra **Ridge ($L_2$)**, còn tiên nghiệm Laplace sinh ra **Lasso ($L_1$)**!
+  Thành phần $$\log P(\mathbf{w})$$ đóng vai trò chính xác như **số hạng điều chuẩn (regularization)** trong Học máy: tiên nghiệm chuẩn $$\mathcal{N}(0, \tau^2 I)$$ sinh ra **Ridge ($$L_2$$)**, còn tiên nghiệm Laplace sinh ra **Lasso ($$L_1$$)**!
 
 ### Video ngắn: Frequentist MLE vs. Bayesian MAP
 

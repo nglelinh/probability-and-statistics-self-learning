@@ -97,9 +97,9 @@ Giá trị trung bình (Mean) là thước đo vị trí quan trọng, nhưng đ
 
 ### Ví Dụ: Mức Lương "Trung Bình"
 
-Giả sử người quản lý tuyên bố mức lương trung bình tại công ty là $5,000/tháng, trong khi hầu hết nhân viên chỉ nhận được $2,000/tháng. Xét cơ cấu lương thực tế:
-- Quản lý: $100,000 (1 người)
-- Nhân viên: $2,000 (30 người)
+Giả sử người quản lý tuyên bố mức lương trung bình tại công ty là 5,000 USD/tháng, trong khi hầu hết nhân viên chỉ nhận được 2,000 USD/tháng. Xét cơ cấu lương thực tế:
+- Quản lý: 100,000 USD (1 người)
+- Nhân viên: 2,000 USD (30 người)
 
 $$Mean = \frac{100,000 + 30 \times 2,000}{31} \approx 5,161$$
 

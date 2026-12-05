@@ -61,8 +61,8 @@ Video dài khoảng 3 phút 05 giây (có nhạc nền nhẹ): kéo một điể
 
 Các đại lượng này mô tả vị trí trung tâm của phân phối dữ liệu:
 
-1. **Trung bình cộng (Mean — $\bar{x}$ hoặc $\mu$)**:
-   - Công thức mẫu: $\bar{x} = \frac{\sum x_i}{n}$.
+1. **Trung bình cộng (Mean — $$\bar{x}$$ hoặc $$\mu$$)**:
+   - Công thức mẫu: $$\bar{x} = \frac{\sum x_i}{n}$$.
    - Nhạy cảm với giá trị ngoại lai (outliers). Chẳng hạn, nếu Elon Musk bước vào một quán bar, thu nhập trung bình của những người trong quán sẽ tăng vọt dù thu nhập thực tế của đa số mọi người không hề thay đổi.
 
 2. **Trung vị (Median)**:
@@ -77,29 +77,29 @@ Các đại lượng này mô tả vị trí trung tâm của phân phối dữ 
 
 Các đại lượng này đo lường mức độ trải rộng hay biến động của dữ liệu:
 
-1. **Khoảng biến thiên (Range)**: $Max - Min$.
-2. **Phương sai (Variance — $s^2$ hoặc $\sigma^2$)**:
+1. **Khoảng biến thiên (Range)**: $$Max - Min$$.
+2. **Phương sai (Variance — $$s^2$$ hoặc $$\sigma^2$$)**:
    - Đo trung bình bình phương độ lệch của các quan sát so với trung bình cộng.
-   - Công thức phương sai mẫu (với hiệu chỉnh Bessel): $s^2 = \frac{\sum (x_i - \bar{x})^2}{n - 1}$.
-3. **Độ lệch chuẩn (Standard Deviation — $s$ hoặc $\sigma$)**:
-   - Bằng căn bậc hai của phương sai: $s = \sqrt{s^2}$.
+   - Công thức phương sai mẫu (với hiệu chỉnh Bessel): $$s^2 = \frac{\sum (x_i - \bar{x})^2}{n - 1}$$.
+3. **Độ lệch chuẩn (Standard Deviation — $$s$$ hoặc $$\sigma$$)**:
+   - Bằng căn bậc hai của phương sai: $$s = \sqrt{s^2}$$.
    - Có cùng đơn vị đo với dữ liệu gốc nên dễ diễn giải trực tiếp hơn phương sai.
 4. **Tứ phân vị (Quartiles) và khoảng tứ phân vị (IQR — Interquartile Range)**:
-   - $Q_1$ (phân vị 25%), $Q_2$ (phân vị 50%, tức trung vị), $Q_3$ (phân vị 75%).
-   - $IQR = Q_3 - Q_1$: bao phủ 50% dữ liệu ở vùng giữa và ít chịu ảnh hưởng của giá trị ngoại lai.
+   - $$Q_1$$ (phân vị 25%), $$Q_2$$ (phân vị 50%, tức trung vị), $$Q_3$$ (phân vị 75%).
+   - $$IQR = Q_3 - Q_1$$: bao phủ 50% dữ liệu ở vùng giữa và ít chịu ảnh hưởng của giá trị ngoại lai.
 
 ### 4.3 Tổng thể và mẫu (Population vs. Sample)
 
-- **Tham số tổng thể (Parameter)**: Đại lượng mô tả toàn bộ tổng thể, thường chưa biết và ký hiệu bằng chữ cái Hy Lạp ($\mu, \sigma$).
-- **Thống kê mẫu (Statistic)**: Đại lượng tính từ một mẫu quan sát được, ký hiệu bằng chữ cái Latinh ($\bar{x}, s$).
-- *Lưu ý*: Khi tính phương sai mẫu, ta chia cho $n-1$ thay vì $n$ để thu được ước lượng không chệch (unbiased estimator) cho phương sai tổng thể $\sigma^2$.
+- **Tham số tổng thể (Parameter)**: Đại lượng mô tả toàn bộ tổng thể, thường chưa biết và ký hiệu bằng chữ cái Hy Lạp ($$\mu, \sigma$$).
+- **Thống kê mẫu (Statistic)**: Đại lượng tính từ một mẫu quan sát được, ký hiệu bằng chữ cái Latinh ($$\bar{x}, s$$).
+- *Lưu ý*: Khi tính phương sai mẫu, ta chia cho $$n-1$$ thay vì $$n$$ để thu được ước lượng không chệch (unbiased estimator) cho phương sai tổng thể $$\sigma^2$$.
 
 ## 5. Ví dụ minh họa
 
-Xét tập dữ liệu điểm thi của 5 sinh viên: $A = \{5, 7, 8, 9, 100\}$ (giả sử giá trị 100 là lỗi nhập liệu, tức một giá trị ngoại lai).
+Xét tập dữ liệu điểm thi của 5 sinh viên: $$A = \{5, 7, 8, 9, 100\}$$ (giả sử giá trị 100 là lỗi nhập liệu, tức một giá trị ngoại lai).
 
 - **Mean**: $(5+7+8+9+100)/5 = 129/5 = 25.8$, cao hơn nhiều so với mặt bằng chung của đa số sinh viên.
-- **Median**: Sắp xếp $\{5, 7, 8, 9, 100\}$, giá trị chính giữa là **8**, phản ánh sát thực tế hơn.
+- **Median**: Sắp xếp $$\{5, 7, 8, 9, 100\}$$, giá trị chính giữa là **8**, phản ánh sát thực tế hơn.
 
 ## 6. Triển khai trên Python
 
@@ -144,8 +144,8 @@ print(df.describe())
 Trong phân phối đối xứng (như phân phối chuẩn), trung bình cộng và trung vị trùng nhau. Tuy nhiên, với phân phối lệch (như thu nhập), trung vị đại diện cho mức điển hình tốt hơn. Vì vậy, nên xem xét cả hai chỉ số cùng lúc.
 
 ### Lỗi: Quên đặt `ddof=1` trong NumPy
-- `numpy.std()` mặc định `ddof=0` (chia cho $n$, tương ứng độ lệch chuẩn tổng thể).
-- `pandas.std()` mặc định `ddof=1` (chia cho $n-1$, tương ứng độ lệch chuẩn mẫu).
+- `numpy.std()` mặc định `ddof=0` (chia cho $$n$$, tương ứng độ lệch chuẩn tổng thể).
+- `pandas.std()` mặc định `ddof=1` (chia cho $$n-1$$, tương ứng độ lệch chuẩn mẫu).
 - Khi tính trên dữ liệu mẫu bằng NumPy, cần truyền rõ tham số `ddof=1` (bậc tự do điều chỉnh).
 
 ### Giải thích: tự tay tính Mean, Median, SD và IQR trước và sau khi có 1 ngoại lai
@@ -176,12 +176,12 @@ Hãy tự kiểm tra sức tàn phá của một điểm ngoại lai duy nhất 
 ## Video tham khảo
 
 - [Calculating the Mean, Variance and Standard Deviation, Clearly Explained!!!](https://www.youtube.com/watch?v=SzZ6GpcfoQY) — StatQuest with Josh Starmer, tiếng Anh. **Xem trước.** Giải thích cách tính trung bình, phương sai và độ lệch chuẩn mẫu, khớp với các đại lượng được tính trong bài.
-- [Review and intuition why we divide by n-1 for the unbiased sample | Khan Academy](https://www.youtube.com/watch?v=KkaU2ur3Ymw) — Khan Academy, tiếng Anh. Lý giải trực quan vì sao phương sai mẫu chia cho $n-1$, tương ứng tham số `ddof=1` trong NumPy.
+- [Review and intuition why we divide by n-1 for the unbiased sample | Khan Academy](https://www.youtube.com/watch?v=KkaU2ur3Ymw) — Khan Academy, tiếng Anh. Lý giải trực quan vì sao phương sai mẫu chia cho $$n-1$$, tương ứng tham số `ddof=1` trong NumPy.
 - [Population and Estimated Parameters, Clearly Explained!!!](https://www.youtube.com/watch?v=vikkiwjQqfU) — StatQuest with Josh Starmer, tiếng Anh. Phân biệt tham số tổng thể với ước lượng từ mẫu, làm rõ bản chất của trung bình và độ lệch chuẩn mẫu.
 
 ## 8. Bài tập
 
-1. Cho tập dữ liệu: $X = \{12, 15, 12, 89, 14, 12, 16\}$.
+1. Cho tập dữ liệu: $$X = \{12, 15, 12, 89, 14, 12, 16\}$$.
    - Tính Mean, Median và Mode.
    - Đại lượng nào phản ánh trung tâm dữ liệu tốt nhất? Vì sao?
    - Tính Range và Standard Deviation (mẫu).

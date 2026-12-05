@@ -10,7 +10,7 @@ categories:
 lesson_type: optional
 ---
 
-A growth team designs four new checkout buttons—Control, Green, Large, and Express—and runs all $$\binom{4}{2} = 6$$ pairwise $$t$$-tests at $$\alpha = 0.05$. One pair flashes $$p = 0.03$$, so they celebrate and ship it—unaware that under a completely true null hypothesis, six unadjusted comparisons carry roughly a **26% false-alarm rate**! Meanwhile, down the hall, another team launches a new ranking model *and* a new snippet UI in two separate A/B tests—completely missing the fact that the new ranking model only lifts clicks *when paired* with the new snippet layout!
+A growth team designs four new checkout buttons—Control, Green, Large, and Express—and runs all $$\binom{4}{2} = 6$$ pairwise $$t$$-tests at $$\alpha = 0.05$$. One pair flashes $$p = 0.03$$, so they celebrate and ship it—unaware that under a completely true null hypothesis, six unadjusted comparisons carry roughly a **26% false-alarm rate**! Meanwhile, down the hall, another team launches a new ranking model *and* a new snippet UI in two separate A/B tests—completely missing the fact that the new ranking model only lifts clicks *when paired* with the new snippet layout!
 
 This optional lesson takes classical Chapter 08 **one-way ANOVA**, **two-way factorial layouts**, and **Tukey’s HSD** directly into modern multi-variant product experiments, showing how the classical variance decomposition $$SS_{\mathrm{Total}} = SS_{\mathrm{Between}} + SS_{\mathrm{Within}}$$ evolves naturally into **variance-component mixed models** when users or queries are clustered (Gelman, 2005; Yu et al., 2022).
 
@@ -53,7 +53,7 @@ Pairwise $$t$$-tests without family correction inflate Type I error across all $
 
 ### Worked Example 1: Computing a Complete One-Way ANOVA $$F$$-Test by Hand
 
-Suppose three checkout variants each have $$n = 3$$ users with order values ($):
+Suppose three checkout variants each have $$n = 3$$ users with order values (\$):
 - **Variant A:** $$\{4,\; 5,\; 6\}$$ (mean $$\bar{y}_A = 5$$)
 - **Variant B:** $$\{6,\; 7,\; 8\}$$ (mean $$\bar{y}_B = 7$$)
 - **Variant C:** $$\{8,\; 9,\; 10\}$$ (mean $$\bar{y}_C = 9$$)

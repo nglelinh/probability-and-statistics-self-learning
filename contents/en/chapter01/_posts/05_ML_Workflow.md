@@ -340,15 +340,15 @@ def model_selection_pipeline(X_train, y_train, X_val, y_val):
 
 ### Worked Example 2: Computing MSE, RMSE, MAE, and $$R^2$$ by Hand on 4 Houses
 
-Suppose your final model evaluates 4 unseen test houses (prices in $100k):
+Suppose your final model evaluates 4 unseen test houses (prices in \$100k):
 - Actual values: $$y = (2.0,\; 3.0,\; 4.0,\; 5.0)$$ (mean $$\bar{y} = 3.5$$)
 - Predictions: $$\hat{y} = (2.2,\; 2.8,\; 4.1,\; 4.5)$$
 - Residuals $$e_i = y_i - \hat{y}_i$$: $$(-0.2,\; +0.2,\; -0.1,\; +0.5)$$
 
 Compute all four metrics directly:
 1. **MSE:** $$\frac{(-0.2)^2 + 0.2^2 + (-0.1)^2 + 0.5^2}{4} = \frac{0.04 + 0.04 + 0.01 + 0.25}{4} = \frac{0.34}{4} = 0.085$$.
-2. **RMSE:** $$\sqrt{0.085} \approx 0.2915$$ (roughly **$29,150** typical error in original units).
-3. **MAE:** $$\frac{0.2 + 0.2 + 0.1 + 0.5}{4} = \frac{1.0}{4} = 0.25$$ (**$25,000** average absolute error). Notice $$\text{RMSE} > \text{MAE}$$ because squaring amplifies the single larger miss ($$+0.5$$) more heavily!
+2. **RMSE:** $$\sqrt{0.085} \approx 0.2915$$ (roughly **\$29,150** typical error in original units).
+3. **MAE:** $$\frac{0.2 + 0.2 + 0.1 + 0.5}{4} = \frac{1.0}{4} = 0.25$$ (**\$25,000** average absolute error). Notice $$\text{RMSE} > \text{MAE}$$ because squaring amplifies the single larger miss ($$+0.5$$) more heavily!
 4. **$$R^2$$:** Total sum of squares $$\text{SST} = (-1.5)^2 + (-0.5)^2 + 0.5^2 + 1.5^2 = 5.0$$; residual sum of squares $$\text{SSR} = 0.34$$; so
    $$R^2 = 1 - \frac{0.34}{5.0} = 0.932 \quad (93.2\% \text{ of variance explained relative to the mean baseline!}).$$
 

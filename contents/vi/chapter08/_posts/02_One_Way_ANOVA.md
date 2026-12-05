@@ -33,7 +33,7 @@ Một quy trình phân tích ANOVA hoàn chỉnh trên thực tế luôn đi qua
 
 Sau khi hoàn thành bài học này, sinh viên có thể:
 - Thực hiện đầy đủ các bước **kiểm định giả thuyết ANOVA một yếu tố (One-Way ANOVA)**.
-- Tính toán và diễn giải **bảng ANOVA** gồm bậc tự do (Degrees of Freedom), trung bình bình phương (Mean Squares), thống kê $F$ và giá trị $p$.
+- Tính toán và diễn giải **bảng ANOVA** gồm bậc tự do (Degrees of Freedom), trung bình bình phương (Mean Squares), thống kê $$F$$ và giá trị $$p$$.
 - Thực hiện **phân tích hậu kiểm (Post-hoc Analysis)** bằng kiểm định **Tukey's HSD** để xác định cụ thể các cặp nhóm khác biệt.
 - Sử dụng thư viện `scipy.stats` và `statsmodels` cho quy trình phân tích hoàn chỉnh.
 
@@ -44,7 +44,7 @@ Sau khi hoàn thành bài học này, sinh viên có thể:
 
 ## 3. Động Lực và Giới Thiệu
 
-Ở bài trước, ta đã biết ANOVA sử dụng thống kê $F$ (tỷ số giữa biến động tín hiệu và biến động nhiễu) để kiểm tra xem có sự khác biệt giữa các nhóm hay không. Trong bài này, ta sẽ đi vào chi tiết **cách tính toán** bảng ANOVA và câu hỏi quan trọng tiếp theo: **cần làm gì sau khi phát hiện có sự khác biệt?**
+Ở bài trước, ta đã biết ANOVA sử dụng thống kê $$F$$ (tỷ số giữa biến động tín hiệu và biến động nhiễu) để kiểm tra xem có sự khác biệt giữa các nhóm hay không. Trong bài này, ta sẽ đi vào chi tiết **cách tính toán** bảng ANOVA và câu hỏi quan trọng tiếp theo: **cần làm gì sau khi phát hiện có sự khác biệt?**
 
 Chẳng hạn, khi cần trả lời câu hỏi chiến dịch marketing nào hiệu quả hơn giữa Email, Facebook và TikTok, kết luận dừng ở mức "có sự khác biệt giữa các kênh" (kết quả ANOVA tổng quát) là chưa đủ để ra quyết định. Ta cần kết luận cụ thể hơn, ví dụ "Facebook hiệu quả hơn Email nhưng không khác biệt đáng kể so với TikTok" — và đó là vai trò của phân tích hậu kiểm (post-hoc).
 
@@ -52,8 +52,8 @@ Chẳng hạn, khi cần trả lời câu hỏi chiến dịch marketing nào hi
 
 ### 4.1 Giả Thuyết Của ANOVA Một Yếu Tố
 
--   $H_0$: $\mu_1 = \mu_2 = ... = \mu_k$ (trung bình tổng thể của tất cả các nhóm bằng nhau).
--   $H_a$: Có ít nhất một cặp trung bình ($\mu_i, \mu_j$) khác nhau.
+-   $$H_0$$: $$\mu_1 = \mu_2 = ... = \mu_k$$ (trung bình tổng thể của tất cả các nhóm bằng nhau).
+-   $$H_a$$: Có ít nhất một cặp trung bình ($$\mu_i, \mu_j$$) khác nhau.
 
 ### 4.2 Bảng ANOVA (The ANOVA Table)
 
@@ -61,14 +61,14 @@ Kết quả ANOVA thường được trình bày theo bảng chuẩn sau:
 
 | Nguồn Biến Động (Source) | Bậc Tự Do (DF) | Tổng Bình Phương (SS) | Trung Bình Bình Phương (MS) | F-statistic | p-value |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Between Groups** | $k - 1$ | $SS_{Between}$ | $MS_{B} = SS_{B} / DF_{B}$ | $F = MS_{B} / MS_{W}$ | Prob(>F) |
-| **Within Groups (Error)** | $N - k$ | $SS_{Within}$ | $MS_{W} = SS_{W} / DF_{W}$ | | |
-| **Total** | $N - 1$ | $SS_{Total}$ | | | |
+| **Between Groups** | $$k - 1$$ | $$SS_{Between}$$ | $$MS_{B} = SS_{B} / DF_{B}$$ | $$F = MS_{B} / MS_{W}$$ | Prob(>F) |
+| **Within Groups (Error)** | $$N - k$$ | $$SS_{Within}$$ | $$MS_{W} = SS_{W} / DF_{W}$$ | | |
+| **Total** | $$N - 1$$ | $$SS_{Total}$$ | | | |
 
 Trong đó:
--   $k$: Số lượng nhóm.
--   $N$: Tổng số quan sát.
--   Nếu $p\_value < \alpha$ (thường chọn $\alpha = 0.05$), ta bác bỏ $H_0$.
+-   $$k$$: Số lượng nhóm.
+-   $$N$$: Tổng số quan sát.
+-   Nếu $$p\_value < \alpha$$ (thường chọn $$\alpha = 0.05$$), ta bác bỏ $$H_0$$.
 
 ### 4.3 Phân Tích Hậu Kiểm (Post-hoc Analysis)
 
@@ -80,16 +80,16 @@ Trong đó:
 
 Video dài khoảng 3 phút 05 giây (có nhạc nền nhẹ): F_obs trượt vào miền bác bỏ trên phân phối F và các khoảng tin cậy 95% của Tukey HSD chỉ rõ đúng cặp (C − B) và (C − A) khác biệt có ý nghĩa.
 
-Khi bác bỏ $H_0$, ta mới biết có sự khác biệt giữa các nhóm nhưng chưa biết cụ thể cặp nhóm nào khác nhau. Các kiểm định hậu kiểm phổ biến gồm:
+Khi bác bỏ $$H_0$$, ta mới biết có sự khác biệt giữa các nhóm nhưng chưa biết cụ thể cặp nhóm nào khác nhau. Các kiểm định hậu kiểm phổ biến gồm:
 -   **Tukey's HSD (Honest Significant Difference):** Kiểm định phổ biến nhất cho so sánh mọi cặp (pairwise comparisons), kiểm soát tốt xác suất sai lầm loại I tổng thể.
 -   **Hiệu chỉnh Bonferroni (Bonferroni Correction):** Cách tính đơn giản nhưng mang tính bảo thủ cao, nên lực kiểm định thấp hơn (khó phát hiện khác biệt thực sự hơn).
 
 ## 5. Ví Dụ Minh Họa
 
-Quay lại ví dụ so sánh 3 loại phân bón A, B và C. Giả sử kết quả ANOVA cho $F = 5.2$ và $p\_value = 0.01 < 0.05$, nên ta bác bỏ $H_0$ và kết luận hiệu quả của các loại phân bón có sự khác biệt. Tiếp theo, ta chạy kiểm định Tukey's HSD:
--   A với B: $p = 0.5$ (không có khác biệt có ý nghĩa thống kê).
--   B với C: $p = 0.04$ (có khác biệt có ý nghĩa thống kê).
--   A với C: $p = 0.02$ (có khác biệt có ý nghĩa thống kê).
+Quay lại ví dụ so sánh 3 loại phân bón A, B và C. Giả sử kết quả ANOVA cho $$F = 5.2$$ và $$p\_value = 0.01 < 0.05$$, nên ta bác bỏ $$H_0$$ và kết luận hiệu quả của các loại phân bón có sự khác biệt. Tiếp theo, ta chạy kiểm định Tukey's HSD:
+-   A với B: $$p = 0.5$$ (không có khác biệt có ý nghĩa thống kê).
+-   B với C: $$p = 0.04$$ (có khác biệt có ý nghĩa thống kê).
+-   A với C: $$p = 0.02$$ (có khác biệt có ý nghĩa thống kê).
 
 Nếu trung bình của nhóm C cao hơn A và B, kết luận cuối cùng là phân bón C cho hiệu quả tốt hơn A và B, trong khi A và B không khác biệt đáng kể.
 
@@ -147,7 +147,7 @@ else:
 
 ## 7. Giải Thích và Các Lỗi Thường Gặp
 
--   **Dùng kiểm định $t$ lặp lại thay cho hậu kiểm:** Như đã phân tích, việc chạy nhiều kiểm định $t$ không hiệu chỉnh sẽ làm tăng xác suất sai lầm loại I tổng thể. Tukey's HSD tự động hiệu chỉnh giá trị $p$ để giữ mức sai lầm loại I tổng thể (family-wise error rate) ở ngưỡng $\alpha$ (thường là 5%).
+-   **Dùng kiểm định $$t$$ lặp lại thay cho hậu kiểm:** Như đã phân tích, việc chạy nhiều kiểm định $$t$$ không hiệu chỉnh sẽ làm tăng xác suất sai lầm loại I tổng thể. Tukey's HSD tự động hiệu chỉnh giá trị $$p$$ để giữ mức sai lầm loại I tổng thể (family-wise error rate) ở ngưỡng $$\alpha$$ (thường là 5%).
 -   **Đọc nhầm bảng kết quả Tukey:**
     -   Cột `reject` (`True`/`False`) cho biết có bác bỏ giả thuyết hai nhóm bằng nhau hay không (`True` nghĩa là có khác biệt có ý nghĩa thống kê).
     -   Cột `meandiff` thể hiện hiệu trung bình giữa hai nhóm đang so sánh.
@@ -194,8 +194,8 @@ Thấy ngay giá trị của Tukey HSD: mặc dù điểm trung bình xếp đ�
 ## Video tham khảo
 
 - [Phân tích phương sai một yếu tố (One-Way ANOVA) | Phân Tích Thống Kê 23 | Learn to do SCIENCE](https://www.youtube.com/watch?v=JWiznZZEjBw) — Learn to do SCIENCE, tiếng Việt. **Xem trước.** Hướng dẫn tính ANOVA một yếu tố bằng tiếng Việt, tương ứng với bảng kết quả `statsmodels` trong bài.
-- [Using Linear Models for t-tests and ANOVA, Clearly Explained!!!](https://www.youtube.com/watch?v=NF5_btOaCig) — StatQuest with Josh Starmer, tiếng Anh. Diễn giải kiểm định $F$ như một trường hợp của mô hình tuyến tính với ma trận thiết kế, kết nối ANOVA với hồi quy.
-- [Analysis of Variance (ANOVA) and F statistics .... MADE EASY!!!](https://www.youtube.com/watch?v=YllG5Cy6OFw) — Stats with Brian, tiếng Anh. Trình bày thống kê $F$ dưới dạng tỷ số giữa phương sai giữa nhóm và phương sai trong nhóm.
+- [Using Linear Models for t-tests and ANOVA, Clearly Explained!!!](https://www.youtube.com/watch?v=NF5_btOaCig) — StatQuest with Josh Starmer, tiếng Anh. Diễn giải kiểm định $$F$$ như một trường hợp của mô hình tuyến tính với ma trận thiết kế, kết nối ANOVA với hồi quy.
+- [Analysis of Variance (ANOVA) and F statistics .... MADE EASY!!!](https://www.youtube.com/watch?v=YllG5Cy6OFw) — Stats with Brian, tiếng Anh. Trình bày thống kê $$F$$ dưới dạng tỷ số giữa phương sai giữa nhóm và phương sai trong nhóm.
 
 ## 8. Bài Tập
 

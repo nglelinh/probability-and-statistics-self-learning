@@ -58,7 +58,7 @@ Trực quan hóa giúp ta quan sát trực tiếp hình dạng dữ liệu, phá
 ### 4.2 Biểu đồ so sánh và phát hiện ngoại lai
 
 1. **Biểu đồ hộp (Boxplot)**:
-   - Tóm tắt phân phối qua các mốc chính: giá trị nhỏ nhất (trong phạm vi râu), $Q_1$, trung vị (Median), $Q_3$ và giá trị lớn nhất (trong phạm vi râu).
+   - Tóm tắt phân phối qua các mốc chính: giá trị nhỏ nhất (trong phạm vi râu), $$Q_1$$, trung vị (Median), $$Q_3$$ và giá trị lớn nhất (trong phạm vi râu).
    - Hữu ích để phát hiện **giá trị ngoại lai (outliers)** — các điểm nằm ngoài hai "râu" (whiskers) của hộp — và so sánh nhanh phân phối giữa các nhóm (chẳng hạn thu nhập theo giới tính).
 
 ### 4.3 Biểu đồ mối quan hệ (Relationship)
@@ -135,7 +135,7 @@ Video dài khoảng 3 phút 02 giây (có nhạc nền nhẹ): cắt trục tung
    - Mắt người khó so sánh chính xác góc và diện tích, đặc biệt khi có nhiều nhóm có tỷ lệ gần nhau. Trong hầu hết trường hợp, biểu đồ cột (Bar Chart) truyền tải thông tin rõ ràng hơn.
 
 3. **Tương quan giả (Spurious Correlations)**:
-   - Hai đại lượng biến thiên cùng chiều trên biểu đồ không đồng nghĩa với quan hệ nhân quả (Correlation $\neq$ Causation). Ví dụ: doanh số bán kem và số vụ đuối nước cùng tăng vào mùa hè do cùng chịu tác động của biến ẩn là nhiệt độ.
+   - Hai đại lượng biến thiên cùng chiều trên biểu đồ không đồng nghĩa với quan hệ nhân quả (Correlation $$\neq$$ Causation). Ví dụ: doanh số bán kem và số vụ đuối nước cùng tăng vào mùa hè do cùng chịu tác động của biến ẩn là nhiệt độ.
 
 ### Giải thích: tự tay tính Hệ số nói dối (Lie Factor) khi biểu đồ cắt trục tung
 

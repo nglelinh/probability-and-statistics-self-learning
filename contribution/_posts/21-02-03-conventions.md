@@ -54,7 +54,7 @@ owner: "Kyeongmin Woo"
 ### 2.2. Latex
 
 - 수식은 Latex 문법에 따라 표기합니다.
-- $$ 와 같이 double dollar sign을 사용하여 수식임을 나타냅니다.
+- `$$` 와 같이 double dollar sign을 사용하여 수식임을 나타냅니다.
 
 ```
 $$\theta x_1 + (1-\theta)x_2 \in C$$

@@ -404,8 +404,8 @@ $$P(A|B) = \frac{P(B|A) \cdot P(A)}{P(B|A) \cdot P(A) + P(B|A^c) \cdot P(A^c)}$$
 
 **Các thuật ngữ chính:**
 - $$P(A)$$: **Xác suất tiên nghiệm (Prior probability)** — xác suất ban đầu trước khi quan sát $$B$$.
-- $$P(B|A)$$: **Hàm hợp lý (Likelihood)** — xác suất quan sát được $$B$$ khi $$A$$ xảy ra.
-- $$P(A|B)$$: **Xác suất hậu nghiệm (Posterior probability)** — xác suất của $$A$$ sau khi đã quan sát $$B$$.
+- $$P(B\vert A)$$: **Hàm hợp lý (Likelihood)** — xác suất quan sát được $$B$$ khi $$A$$ xảy ra.
+- $$P(A\vert B)$$: **Xác suất hậu nghiệm (Posterior probability)** — xác suất của $$A$$ sau khi đã quan sát $$B$$.
 
 ### Ví dụ: Bộ lọc thư rác (Spam Filter)
 
@@ -583,5 +583,5 @@ Bài tùy chọn tiếp theo, [03-02-00 Ứng dụng và phát triển gần đ�
 
 ## Góc nhìn Blitzstein–Hwang & Duda–Hart–Stork: Story Proofs và Quyết định Bayes
 
-- **Chứng minh bằng Câu chuyện (*Story Proofs* — Blitzstein & Hwang):** Thay vì khai triển đại số cồng kềnh, ta diễn giải một đẳng thức tổ hợp bằng hai cách đếm cùng một câu chuyện thực tế (chẳng hạn đồng nhất thức Vandermonde $\binom{m+n}{k} = \sum_{j=0}^k \binom{m}{j}\binom{n}{k-j}$ chính là số cách chọn đội gồm $k$ người từ nhóm $m$ nam và $n$ nữ).
-- **Lý thuyết Quyết định Bayes (*Pattern Classification*, Duda–Hart–Stork Chương 2):** Khi phân loại giữa các lớp trạng thái $\omega_i$ từ véc-tơ đặc trưng $x$, quy tắc Bayes chọn lớp cực đại hóa xác suất hậu nghiệm $P(\omega_i \mid x) \propto p(x \mid \omega_i) P(\omega_i)$ — và khi tổng quát hóa bằng ma trận tổn thất $\lambda(\alpha_i \mid \omega_j)$, nó tối thiểu hóa rủi ro kỳ vọng có điều kiện.
+- **Chứng minh bằng Câu chuyện (*Story Proofs* — Blitzstein & Hwang):** Thay vì khai triển đại số cồng kềnh, ta diễn giải một đẳng thức tổ hợp bằng hai cách đếm cùng một câu chuyện thực tế (chẳng hạn đồng nhất thức Vandermonde $$\binom{m+n}{k} = \sum_{j=0}^k \binom{m}{j}\binom{n}{k-j}$$ chính là số cách chọn đội gồm $$k$$ người từ nhóm $$m$$ nam và $$n$$ nữ).
+- **Lý thuyết Quyết định Bayes (*Pattern Classification*, Duda–Hart–Stork Chương 2):** Khi phân loại giữa các lớp trạng thái $$\omega_i$$ từ véc-tơ đặc trưng $$x$$, quy tắc Bayes chọn lớp cực đại hóa xác suất hậu nghiệm $$P(\omega_i \mid x) \propto p(x \mid \omega_i) P(\omega_i)$$ — và khi tổng quát hóa bằng ma trận tổn thất $$\lambda(\alpha_i \mid \omega_j)$$, nó tối thiểu hóa rủi ro kỳ vọng có điều kiện.

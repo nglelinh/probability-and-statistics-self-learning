@@ -122,7 +122,7 @@ Hồi quy logistic mô hình hóa **log-odds** (logit) dưới dạng một hàm
 
 $$\log\left(\frac{P(Y=1|X)}{1-P(Y=1|X)}\right) = \beta_0 + \beta_1 X_1 + \cdots + \beta_p X_p$$
 
-Giải phương trình trên theo $$P(Y=1|X)$$, ta thu được:
+Giải phương trình trên theo $$P(Y=1\vert X)$$, ta thu được:
 
 $$P(Y=1|X) = \frac{1}{1 + e^{-(\beta_0 + \beta_1 X_1 + \cdots + \beta_p X_p)}} = \frac{1}{1 + e^{-\mathbf{x}^T\boldsymbol{\beta}}}$$
 
@@ -179,7 +179,7 @@ Giả sử có $$n$$ quan sát độc lập, hàm hợp lý (likelihood function
 
 $$L(\boldsymbol{\beta}) = \prod_{i=1}^n P(Y=y_i|X=\mathbf{x}_i) = \prod_{i=1}^n p_i^{y_i}(1-p_i)^{1-y_i}$$
 
-trong đó $$p_i = P(Y=1|\mathbf{x}_i) = \sigma(\mathbf{x}_i^T\boldsymbol{\beta})$$.
+trong đó $$p_i = P(Y=1\vert\mathbf{x}_i) = \sigma(\mathbf{x}_i^T\boldsymbol{\beta})$$.
 
 **Hàm log-likelihood:**
 

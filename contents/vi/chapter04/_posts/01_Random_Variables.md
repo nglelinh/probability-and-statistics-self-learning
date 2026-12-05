@@ -23,7 +23,7 @@ Toàn bộ Chương 4 xoay quanh **bốn khái niệm trụ cột** giúp ta là
 1. **Biến ngẫu nhiên $$X(\omega)$$:** Cầu nối chuyển biến cố trừu tượng thành số thực để có thể cộng, nhân, tính trung bình và vẽ đồ thị.
 2. **Biến rời rạc & Hàm khối xác suất (PMF — $$p(x) = P(X=x)$$):** Nhận các giá trị đếm được (0, 1, 2, …); tổng mọi xác suất $$\sum p(x) = 1$$.
 3. **Biến liên tục & Hàm mật độ xác suất (PDF — $$f(x)$$):** Nhận giá trị trên cả một khoảng thực; xác suất tại *đúng một điểm đơn lẻ* luôn bằng $$0$$ ($$P(X=c)=0$$), còn xác suất rơi vào một khoảng là **diện tích** dưới đường cong $$\int_a^b f(x)\,dx$$.
-4. **Hàm phân phối tích lũy (CDF — $$F(x) = P(X \le x)$$):** Ngôn ngữ thống nhất hoạt động cho *mọi* biến ngẫu nhiên (rời rạc, liên tục, hay hỗn hợp), luôn đơn điệu tăng từ $$0$$ lên $$1$.
+4. **Hàm phân phối tích lũy (CDF — $$F(x) = P(X \le x)$$):** Ngôn ngữ thống nhất hoạt động cho *mọi* biến ngẫu nhiên (rời rạc, liên tục, hay hỗn hợp), luôn đơn điệu tăng từ $$0$$ lên $$1$$.
 
 ---
 

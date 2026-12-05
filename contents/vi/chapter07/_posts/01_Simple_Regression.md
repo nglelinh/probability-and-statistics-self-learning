@@ -549,8 +549,8 @@ def check_assumptions():
 
 ## Khoảng Dự Báo (Prediction Intervals)
 
-- **Khoảng tin cậy (Confidence Interval) cho $$E[Y|X=x_0]$$:** Phản ánh độ bất định của giá trị kỳ vọng (trung bình) của $$Y$$ tại $$X = x_0$$.
-- **Khoảng dự báo (Prediction Interval) cho $$Y|X=x_0$$:** Phản ánh độ bất định của một quan sát riêng lẻ mới tại $$X = x_0$$. Khoảng dự báo luôn rộng hơn khoảng tin cậy vì phải tính thêm cả độ biến thiên ngẫu nhiên của từng quan sát cá biệt.
+- **Khoảng tin cậy (Confidence Interval) cho $$E[Y\vert X=x_0]$$:** Phản ánh độ bất định của giá trị kỳ vọng (trung bình) của $$Y$$ tại $$X = x_0$$.
+- **Khoảng dự báo (Prediction Interval) cho $$Y\vert X=x_0$$:** Phản ánh độ bất định của một quan sát riêng lẻ mới tại $$X = x_0$$. Khoảng dự báo luôn rộng hơn khoảng tin cậy vì phải tính thêm cả độ biến thiên ngẫu nhiên của từng quan sát cá biệt.
 
 ```python
 def prediction_intervals():
