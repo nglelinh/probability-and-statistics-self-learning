@@ -241,7 +241,7 @@ def pearson_vs_spearman():
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0701-ols-minimizing-squares.mp4"></video>
 </div>
 
-Video dài khoảng 12 giây (có nhạc nền nhẹ): xoay độ dốc β₁ qua trọng tâm (x̄, ȳ) để thấy tổng diện tích các ô vuông phần dư SSE đạt cực tiểu tại β̂₁ = Cov(X, Y)/Var(X).
+Video dài khoảng 3 phút 01 giây (có nhạc nền nhẹ): xoay độ dốc β₁ qua trọng tâm (x̄, ȳ) để thấy tổng diện tích các ô vuông phần dư SSE đạt cực tiểu tại β̂₁ = Cov(X, Y)/Var(X).
 
 **Mô hình:**
 

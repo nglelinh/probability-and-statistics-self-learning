@@ -113,7 +113,7 @@ print(f"Estimated beta: {beta_est}")
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0702-ols-orthogonal-projection.mp4"></video>
 </div>
 
-Video dài khoảng 12 giây (có nhạc nền nhẹ): trượt vector Xβ trên mặt phẳng Col(X) cho tới khi vector phần dư e vuông góc hoàn toàn với Col(X), dẫn ra phương trình chuẩn Xᵀ(y − Xβ̂) = 0.
+Video dài khoảng 3 phút 02 giây (có nhạc nền nhẹ): trượt vector Xβ trên mặt phẳng Col(X) cho tới khi vector phần dư e vuông góc hoàn toàn với Col(X), dẫn ra phương trình chuẩn Xᵀ(y − Xβ̂) = 0.
 
 Góc nhìn hình học giúp làm rõ bản chất của phương pháp bình phương tối thiểu:
 *   Ta xét không gian $\mathbb{R}^N$ (không gian của các quan sát), trong đó chứa vector $\mathbf{Y}$.
