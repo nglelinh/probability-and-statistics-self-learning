@@ -84,4 +84,4 @@ A self-paced introduction to **probability and computational statistics** for da
 ## Additional resources
 
 - Course repository: [github.com/nglelinh/probability-and-statistics-self-learning](https://github.com/nglelinh/probability-and-statistics-self-learning)
-- Live site: [nglelinh.github.io/probability-and-statistics-self-learning](https://nglelinh.github.io/probability-and-statistics-self-learning/)
+- Live site: [probability-and-statistics-self-learning.pages.dev](https://probability-and-statistics-self-learning.pages.dev/)
