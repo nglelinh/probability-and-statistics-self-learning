@@ -82,7 +82,7 @@ Trên các nền tảng thí nghiệm, quy tắc thực hành rõ ràng là: n�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0708-cuped-variance-reduction.mp4"></video>
 </div>
 
-Video dài khoảng 12 giây (có nhạc nền nhẹ): khi tương quan trước thí nghiệm ρ tăng từ 0 lên 0.85, phương sai giảm còn (1 − ρ²) = 28% giúp rút ngắn thử nghiệm A/B từ 28 ngày xuống dưới 8 ngày.
+Video dài khoảng 3 phút 04 giây (có nhạc nền nhẹ): khi tương quan trước thí nghiệm ρ tăng từ 0 lên 0.85, phương sai giảm còn (1 − ρ²) = 28% giúp rút ngắn thử nghiệm A/B từ 28 ngày xuống dưới 8 ngày.
 
 Trong thí nghiệm ngẫu nhiên, chính quá trình ngẫu nhiên hóa đã đảm bảo nhận diện đúng hiệu ứng xử lý trung bình (ATE). Hồi quy trong bối cảnh này được dùng để *giảm phương sai*, chứ không phải để khử nhiễu gây nhiễu (confounding). Deng, Xu, Kohavi và Walker (2013) đề xuất phương pháp CUPED (*Controlled-experiment Using Pre-Experiment Data*), thay thế biến kết cục $$Y$$ bằng biến đã hiệu chỉnh:
 

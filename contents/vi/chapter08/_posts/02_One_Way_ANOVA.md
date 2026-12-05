@@ -78,7 +78,7 @@ Trong đó:
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0802-anova-f-dist-tukey.mp4"></video>
 </div>
 
-Video dài khoảng 11 giây (có nhạc nền nhẹ): F_obs trượt vào miền bác bỏ trên phân phối F và các khoảng tin cậy 95% của Tukey HSD chỉ rõ đúng cặp (C − B) và (C − A) khác biệt có ý nghĩa.
+Video dài khoảng 3 phút 05 giây (có nhạc nền nhẹ): F_obs trượt vào miền bác bỏ trên phân phối F và các khoảng tin cậy 95% của Tukey HSD chỉ rõ đúng cặp (C − B) và (C − A) khác biệt có ý nghĩa.
 
 Khi bác bỏ $H_0$, ta mới biết có sự khác biệt giữa các nhóm nhưng chưa biết cụ thể cặp nhóm nào khác nhau. Các kiểm định hậu kiểm phổ biến gồm:
 -   **Tukey's HSD (Honest Significant Difference):** Kiểm định phổ biến nhất cho so sánh mọi cặp (pairwise comparisons), kiểm soát tốt xác suất sai lầm loại I tổng thể.

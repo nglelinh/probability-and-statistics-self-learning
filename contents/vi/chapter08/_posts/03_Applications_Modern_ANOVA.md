@@ -74,7 +74,7 @@ Kiểm định Tukey HSD (đã tính trong bài bắt buộc thứ hai) vẫn l�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0803-factorial-interaction-2x2.mp4"></video>
 </div>
 
-Video dài khoảng 12 giây (có nhạc nền nhẹ): hai đường biểu diễn biến đổi từ song song (cộng tính, không tương tác) sang cắt nhau (tương tác A×B mạnh), cho thấy vì sao thí nghiệm giai thừa 2×2 vượt trội thử đơn lẻ.
+Video dài khoảng 3 phút 04 giây (có nhạc nền nhẹ): hai đường biểu diễn biến đổi từ song song (cộng tính, không tương tác) sang cắt nhau (tương tác A×B mạnh), cho thấy vì sao thí nghiệm giai thừa 2×2 vượt trội thử đơn lẻ.
 
 Trong thực tế, các nhóm sản phẩm hiếm khi chỉ thay đổi một yếu tố duy nhất. Một đợt triển khai có thể kết hợp chéo giữa mô hình xếp hạng (cũ / mới) và bố cục hiển thị snippet (đối chứng / biến thể). Mô hình phù hợp là thiết kế ANOVA hai chiều (two-way ANOVA):
 

@@ -60,7 +60,7 @@ Tên gọi "Phân tích phương sai" nghe có vẻ đối lập với mục ti�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0801-anova-between-within.mp4"></video>
 </div>
 
-Video dài khoảng 12 giây (có nhạc nền nhẹ): khi 3 nhóm tách dần khỏi nhau trong lúc độ phân tán nội bộ MS_Within giữ nguyên, tỉ số F = MS_Between / MS_Within tăng vọt vượt ngưỡng bác bỏ H₀.
+Video dài khoảng 3 phút 05 giây (có nhạc nền nhẹ): khi 3 nhóm tách dần khỏi nhau trong lúc độ phân tán nội bộ MS_Within giữ nguyên, tỉ số F = MS_Between / MS_Within tăng vọt vượt ngưỡng bác bỏ H₀.
 
 Ý tưởng cốt lõi của ANOVA là đối chiếu **hai nguồn biến động**:
 1.  **Biến động GIỮA các nhóm (Between-Group Variability):** Phản ánh sự khác biệt giữa trung bình các loại phân bón (tín hiệu — Signal).
