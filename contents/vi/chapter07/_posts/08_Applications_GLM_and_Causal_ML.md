@@ -208,7 +208,7 @@ Giả sử trong một thử nghiệm A/B, doanh thu người dùng trong tuần
 
 ## Video tham khảo
 
-- [Explaining generalized linear models (GLMs) | VNT #15](https://www.youtube.com/watch?v=1fZeBafD1nw) — Very Normal, tiếng Anh. **Xem trước.** Giới thiệu mô hình tuyến tính tổng quát giữ nguyên bộ dự đoán tuyến tính nhưng mở rộng hàm liên kết và phân phối họ mũ, bao gồm hai trường hợp logistic và Poisson.
+- [Explaining generalized linear models (GLMs) &#124; VNT #15](https://www.youtube.com/watch?v=1fZeBafD1nw) — Very Normal, tiếng Anh. **Xem trước.** Giới thiệu mô hình tuyến tính tổng quát giữ nguyên bộ dự đoán tuyến tính nhưng mở rộng hàm liên kết và phân phối họ mũ, bao gồm hai trường hợp logistic và Poisson.
 - [Simple Explanation of Mixed Models (Hierarchical Linear Models, Multilevel Models)](https://www.youtube.com/watch?v=5tOifM51ZOk) — Simplistics (QuantPsych), tiếng Anh. Giải thích hiệu ứng ngẫu nhiên khi nhiều quan sát thuộc cùng một cá thể không độc lập với nhau.
 - [Double Machine Learning for Causal and Treatment Effects](https://www.youtube.com/watch?v=eHOjmyoPCFU) — Becker Friedman Institute University of Chicago, tiếng Anh. Bài giảng của Chernozhukov về double/debiased machine learning với điều kiện moment trực giao và cross-fitting.
 

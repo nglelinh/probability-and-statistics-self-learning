@@ -150,6 +150,6 @@ Nhiều sinh viên học thuộc câu *"$$f(x) = x^2$$ không liên tục đều
 
 ## Video tham khảo
 
-- [Limits, L'Hôpital's rule, and epsilon delta definitions | Chapter 7, Essence of calculus](https://www.youtube.com/watch?v=kfF40MiS7zA) — 3Blue1Brown, tiếng Anh. **Xem trước.** Trình bày trực quan định nghĩa $$\varepsilon\text{–}\delta$$ của giới hạn và tính liên tục trước khi chuyển sang điều kiện liên tục đều.
+- [Limits, L'Hôpital's rule, and epsilon delta definitions &#124; Chapter 7, Essence of calculus](https://www.youtube.com/watch?v=kfF40MiS7zA) — 3Blue1Brown, tiếng Anh. **Xem trước.** Trình bày trực quan định nghĩa $$\varepsilon\text{–}\delta$$ của giới hạn và tính liên tục trước khi chuyển sang điều kiện liên tục đều.
 - [Lecture 17: Uniform Continuity and the Definition of the Derivative](https://www.youtube.com/watch?v=f_sNWn7zujU) — MIT OpenCourseWare, tiếng Anh. Bài giảng giải tích của MIT đặt tính liên tục đều cạnh định nghĩa đạo hàm, làm rõ sự khác biệt giữa $$\delta$$ phụ thuộc điểm và $$\delta$$ dùng chung cho cả miền.
-- [Epsilon-Delta Continuity | This Is What Continuity Actually Means | Visually Explained](https://www.youtube.com/watch?v=2SYsl3SomQc) — Demathify, tiếng Anh. Minh họa trực quan lý do $$\delta$$ có thể phụ thuộc vào điểm $$c$$ — ranh giới phân biệt tính liên tục thường với tính liên tục đều.
+- [Epsilon-Delta Continuity &#124; This Is What Continuity Actually Means &#124; Visually Explained](https://www.youtube.com/watch?v=2SYsl3SomQc) — Demathify, tiếng Anh. Minh họa trực quan lý do $$\delta$$ có thể phụ thuộc vào điểm $$c$$ — ranh giới phân biệt tính liên tục thường với tính liên tục đều.

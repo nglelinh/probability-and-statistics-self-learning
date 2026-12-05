@@ -29,7 +29,7 @@ Bài học này cho thấy những khái niệm sơ cấp của Chương 3 — x
 
 ## Hiệu chỉnh xác suất (Calibration): khi $$P(Y=1\mid X=x)$$ là một tần suất
 
-### Video ngắn: Hiệu chỉnh xác suất (ECE) & Phân biệt P(Y|X) với P(Y|do(X))
+### Video ngắn: Hiệu chỉnh xác suất (ECE) & Phân biệt P(Y&#124;X) với P(Y&#124;do(X))
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0302-calibration-ece-causal.mp4"></video>

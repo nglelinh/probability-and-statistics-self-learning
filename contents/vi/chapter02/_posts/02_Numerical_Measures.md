@@ -176,7 +176,7 @@ Hãy tự kiểm tra sức tàn phá của một điểm ngoại lai duy nhất 
 ## Video tham khảo
 
 - [Calculating the Mean, Variance and Standard Deviation, Clearly Explained!!!](https://www.youtube.com/watch?v=SzZ6GpcfoQY) — StatQuest with Josh Starmer, tiếng Anh. **Xem trước.** Giải thích cách tính trung bình, phương sai và độ lệch chuẩn mẫu, khớp với các đại lượng được tính trong bài.
-- [Review and intuition why we divide by n-1 for the unbiased sample | Khan Academy](https://www.youtube.com/watch?v=KkaU2ur3Ymw) — Khan Academy, tiếng Anh. Lý giải trực quan vì sao phương sai mẫu chia cho $$n-1$$, tương ứng tham số `ddof=1` trong NumPy.
+- [Review and intuition why we divide by n-1 for the unbiased sample &#124; Khan Academy](https://www.youtube.com/watch?v=KkaU2ur3Ymw) — Khan Academy, tiếng Anh. Lý giải trực quan vì sao phương sai mẫu chia cho $$n-1$$, tương ứng tham số `ddof=1` trong NumPy.
 - [Population and Estimated Parameters, Clearly Explained!!!](https://www.youtube.com/watch?v=vikkiwjQqfU) — StatQuest with Josh Starmer, tiếng Anh. Phân biệt tham số tổng thể với ước lượng từ mẫu, làm rõ bản chất của trung bình và độ lệch chuẩn mẫu.
 
 ## 8. Bài tập

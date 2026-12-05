@@ -195,7 +195,7 @@ Kết quả tương phản cực rõ:
 
 ## Video Tham Khảo
 
-- [Trustworthy Online Controlled Experiments at Large Scale w/ Ronny Kohavi | DECISIONS/Replay by Split](https://www.youtube.com/watch?v=kTAFOCynWIg) — Split, tiếng Anh. **Nên xem trước.** Ronny Kohavi trình bày bản chất của thử nghiệm trực tuyến như kiểm định hai mẫu ở quy mô công nghiệp — tương ứng với phần A/B testing mở đầu bài.
+- [Trustworthy Online Controlled Experiments at Large Scale w/ Ronny Kohavi &#124; DECISIONS/Replay by Split](https://www.youtube.com/watch?v=kTAFOCynWIg) — Split, tiếng Anh. **Nên xem trước.** Ronny Kohavi trình bày bản chất của thử nghiệm trực tuyến như kiểm định hai mẫu ở quy mô công nghiệp — tương ứng với phần A/B testing mở đầu bài.
 - [Peeking at A/B Tests: Why it matters, and what to do about it](https://www.youtube.com/watch?v=6G8F22NSCxk) — KDD2017 video, tiếng Anh. Báo cáo tại hội nghị KDD về hiện tượng peeking: theo dõi p-value và dừng sớm làm tăng vọt sai lầm loại I — tương ứng với mục kiểm định tuần tự.
 - [False Discovery Rates, FDR, clearly explained](https://www.youtube.com/watch?v=K8LQSvtjcEo) — StatQuest with Josh Starmer, tiếng Anh. Giải thích trực quan về FDR và thủ tục Benjamini–Hochberg khi kiểm định hàng nghìn giả thuyết, đối chiếu với phương pháp Bonferroni.
 

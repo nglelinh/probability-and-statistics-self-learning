@@ -198,6 +198,6 @@ In maximum likelihood estimation, the negative Hessian of the log-likelihood at 
 
 ## Video tham khảo
 
-- [The paradox of the derivative | Chapter 2, Essence of calculus](https://www.youtube.com/watch?v=9vKqVkMQHKk) — 3Blue1Brown, English. **xem trước.** The derivative as an instantaneous rate of change, matching the limit definition that opens the note.
-- [Visualizing the chain rule and product rule | Chapter 4, Essence of calculus](https://www.youtube.com/watch?v=YG15m2VwSjA) — 3Blue1Brown, English. A visual chain rule for the multivariable composite-function section.
+- [The paradox of the derivative &#124; Chapter 2, Essence of calculus](https://www.youtube.com/watch?v=9vKqVkMQHKk) — 3Blue1Brown, English. **xem trước.** The derivative as an instantaneous rate of change, matching the limit definition that opens the note.
+- [Visualizing the chain rule and product rule &#124; Chapter 4, Essence of calculus](https://www.youtube.com/watch?v=YG15m2VwSjA) — 3Blue1Brown, English. A visual chain rule for the multivariable composite-function section.
 - [Partial Derivatives and the Gradient of a Function](https://www.youtube.com/watch?v=AXH9Xm6Rbfc) — Professor Dave Explains, English. Partial derivatives and the gradient — the tools the note uses for level curves and critical points.

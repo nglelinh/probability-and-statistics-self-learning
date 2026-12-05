@@ -163,8 +163,8 @@ def f_test(X, y):
 Video dài khoảng 3 phút 03 giây (có nhạc nền nhẹ): so sánh trực tiếp dải CI hẹp cho đường trung bình và dải PI rộng hơn nhiều cho một quan sát mới do phần nhiễu không khử được.
 
 Cần phân biệt hai loại khoảng bất định khi dự đoán tại điểm mới:
-- **Khoảng tin cậy cho E[Y|X]:** Đo lường độ bất định của giá trị dự đoán trung bình.
-- **Khoảng dự báo cho Y|X:** Đo lường độ bất định cho một quan sát cá lẻ mới, do đó luôn rộng hơn khoảng tin cậy vì phải tính thêm phương sai nhiễu $$\sigma^2$$ của quan sát mới.
+- **Khoảng tin cậy cho E[Y&#124;X]:** Đo lường độ bất định của giá trị dự đoán trung bình.
+- **Khoảng dự báo cho Y&#124;X:** Đo lường độ bất định cho một quan sát cá lẻ mới, do đó luôn rộng hơn khoảng tin cậy vì phải tính thêm phương sai nhiễu $$\sigma^2$$ của quan sát mới.
 
 $$\hat{y} \pm t_{\alpha/2, n-p-1} \cdot \hat{\sigma}\sqrt{1 + \mathbf{x}_0^T(X^TX)^{-1}\mathbf{x}_0}$$
 

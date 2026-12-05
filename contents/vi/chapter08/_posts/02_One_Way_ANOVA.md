@@ -193,7 +193,7 @@ Thấy ngay giá trị của Tukey HSD: mặc dù điểm trung bình xếp đ�
 
 ## Video tham khảo
 
-- [Phân tích phương sai một yếu tố (One-Way ANOVA) | Phân Tích Thống Kê 23 | Learn to do SCIENCE](https://www.youtube.com/watch?v=JWiznZZEjBw) — Learn to do SCIENCE, tiếng Việt. **Xem trước.** Hướng dẫn tính ANOVA một yếu tố bằng tiếng Việt, tương ứng với bảng kết quả `statsmodels` trong bài.
+- [Phân tích phương sai một yếu tố (One-Way ANOVA) &#124; Phân Tích Thống Kê 23 &#124; Learn to do SCIENCE](https://www.youtube.com/watch?v=JWiznZZEjBw) — Learn to do SCIENCE, tiếng Việt. **Xem trước.** Hướng dẫn tính ANOVA một yếu tố bằng tiếng Việt, tương ứng với bảng kết quả `statsmodels` trong bài.
 - [Using Linear Models for t-tests and ANOVA, Clearly Explained!!!](https://www.youtube.com/watch?v=NF5_btOaCig) — StatQuest with Josh Starmer, tiếng Anh. Diễn giải kiểm định $$F$$ như một trường hợp của mô hình tuyến tính với ma trận thiết kế, kết nối ANOVA với hồi quy.
 - [Analysis of Variance (ANOVA) and F statistics .... MADE EASY!!!](https://www.youtube.com/watch?v=YllG5Cy6OFw) — Stats with Brian, tiếng Anh. Trình bày thống kê $$F$$ dưới dạng tỷ số giữa phương sai giữa nhóm và phương sai trong nhóm.
 

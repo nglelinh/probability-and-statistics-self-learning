@@ -176,6 +176,6 @@ $$
 
 ## Video tham khảo
 
-- [The paradox of the derivative | Chapter 2, Essence of calculus](https://www.youtube.com/watch?v=9vKqVkMQHKk) — 3Blue1Brown, tiếng Anh. **Xem trước.** Giải thích đạo hàm như tốc độ thay đổi tức thời, tương ứng với định nghĩa giới hạn ở đầu bài.
-- [Visualizing the chain rule and product rule | Chapter 4, Essence of calculus](https://www.youtube.com/watch?v=YG15m2VwSjA) — 3Blue1Brown, tiếng Anh. Minh họa trực quan quy tắc dây chuyền cho phần đạo hàm của hàm hợp nhiều biến.
+- [The paradox of the derivative &#124; Chapter 2, Essence of calculus](https://www.youtube.com/watch?v=9vKqVkMQHKk) — 3Blue1Brown, tiếng Anh. **Xem trước.** Giải thích đạo hàm như tốc độ thay đổi tức thời, tương ứng với định nghĩa giới hạn ở đầu bài.
+- [Visualizing the chain rule and product rule &#124; Chapter 4, Essence of calculus](https://www.youtube.com/watch?v=YG15m2VwSjA) — 3Blue1Brown, tiếng Anh. Minh họa trực quan quy tắc dây chuyền cho phần đạo hàm của hàm hợp nhiều biến.
 - [Partial Derivatives and the Gradient of a Function](https://www.youtube.com/watch?v=AXH9Xm6Rbfc) — Professor Dave Explains, tiếng Anh. Giới thiệu đạo hàm riêng và vector gradient — các công cụ gắn với đường mức và điểm tới hạn trong bài.

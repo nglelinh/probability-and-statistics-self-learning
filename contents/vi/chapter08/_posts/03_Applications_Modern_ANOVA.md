@@ -185,7 +185,7 @@ Vì hai hiệu ứng ngược dấu nhau ($$+6\%$$ và $$-2\%$$ — gọi là **
 
 - [Full Factorial Design (DoE - Design of Experiments) Simply explained](https://www.youtube.com/watch?v=cHoYAyYHzB0) — numiqo, tiếng Anh. **Xem trước.** Giải thích thiết kế giai thừa hai yếu tố — mô hình phù hợp cho đợt triển khai nhiều yếu tố thay vì chạy hàng loạt kiểm định $$t$$.
 - [Follow Up ANOVA – Tukey’s HSD Post Hoc Test (12-5)](https://www.youtube.com/watch?v=P1j2CkOjWtM) — Research By Design, tiếng Anh. Trình bày hậu kiểm Tukey HSD sau khi kiểm định $$F$$ có ý nghĩa, một trong hai nhánh hậu kiểm được đối chiếu với FDR trong bài.
-- [The power of mixed-effects models | Longitudinal 3](https://www.youtube.com/watch?v=MOyjGnjAols) — Very Normal, tiếng Anh. Minh họa vai trò của thành phần phương sai ngẫu nhiên khi quan sát lồng trong người dùng hoặc truy vấn.
+- [The power of mixed-effects models &#124; Longitudinal 3](https://www.youtube.com/watch?v=MOyjGnjAols) — Very Normal, tiếng Anh. Minh họa vai trò của thành phần phương sai ngẫu nhiên khi quan sát lồng trong người dùng hoặc truy vấn.
 
 ## Bài tập
 

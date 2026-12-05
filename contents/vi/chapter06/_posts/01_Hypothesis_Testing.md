@@ -292,7 +292,7 @@ Hiện tượng này là một trong những nguyên nhân chính dẫn đến *
 
 **Sai lầm loại II (Type II Error — Âm tính giả / False Negative):** Không bác bỏ H₀ khi H₀ thực tế sai.
 - β = P(Sai lầm loại II).
-- Lực kiểm định (Power) = 1 − β = P(Bác bỏ H₀ | H₀ sai).
+- Lực kiểm định (Power) = 1 − β = P(Bác bỏ H₀ &#124; H₀ sai).
 
 ```python
 def type_i_ii_errors():
@@ -668,7 +668,7 @@ Nếu áp dụng hiệu chỉnh **Bonferroni**, ngưỡng mới cho từng dây 
 
 ## Video Tham Khảo
 
-- [929. Ý tưởng của kiểm định giả thuyết thống kê | Xác suất và thống kê | Khan Academy](https://www.youtube.com/watch?v=JwlCt6roH6c) — Khan Academy Vietnam, tiếng Việt. **Nên xem trước.** Giới thiệu tư duy kiểm định giả thuyết: giả sử H₀ đúng rồi đánh giá mức độ bất thường của dữ liệu quan sát.
+- [929. Ý tưởng của kiểm định giả thuyết thống kê &#124; Xác suất và thống kê &#124; Khan Academy](https://www.youtube.com/watch?v=JwlCt6roH6c) — Khan Academy Vietnam, tiếng Việt. **Nên xem trước.** Giới thiệu tư duy kiểm định giả thuyết: giả sử H₀ đúng rồi đánh giá mức độ bất thường của dữ liệu quan sát.
 - [p-values: What they are and how to interpret them](https://www.youtube.com/watch?v=vemZtEM63GY) — StatQuest with Josh Starmer, tiếng Anh. Làm rõ p-value là xác suất quan sát dữ liệu cực đoan dưới H₀, không phải xác suất H₀ đúng — khớp với phần cảnh báo trong bài.
 - [Type I Errors, Type II Errors, and the Power of the Test](https://www.youtube.com/watch?v=7mE-K_w1v90) — jbstatistics, tiếng Anh. Giải thích sai lầm loại I, sai lầm loại II và lực kiểm định — bổ trợ cho bảng tổng hợp trước các kiểm định t và chi-bình phương.
 
@@ -704,5 +704,5 @@ Cài đặt kiểm định hoán vị cho bài toán so sánh hai mẫu:
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/hypothesis-testing_vi.mp4"></video>
 </div>
 
-Video dài khoảng 23 giây (có thuyết minh tiếng Việt): trực giác p-value = 1/70 của Fisher và sự khác biệt với xác suất hậu nghiệm Bayes P(H|D).
+Video dài khoảng 23 giây (có thuyết minh tiếng Việt): trực giác p-value = 1/70 của Fisher và sự khác biệt với xác suất hậu nghiệm Bayes P(H&#124;D).
 

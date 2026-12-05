@@ -220,7 +220,7 @@ Extensions include targeted learning, policy learning from logged bandits, and t
 
 ## Video tham khảo
 
-- [Explaining generalized linear models (GLMs) | VNT #15](https://www.youtube.com/watch?v=1fZeBafD1nw) — Very Normal, English. **xem trước.** A GLM keeps a linear predictor and changes the link and the variance family — logistic and Poisson are the two cases this note names.
+- [Explaining generalized linear models (GLMs) &#124; VNT #15](https://www.youtube.com/watch?v=1fZeBafD1nw) — Very Normal, English. **xem trước.** A GLM keeps a linear predictor and changes the link and the variance family — logistic and Poisson are the two cases this note names.
 - [Simple Explanation of Mixed Models (Hierarchical Linear Models, Multilevel Models)](https://www.youtube.com/watch?v=5tOifM51ZOk) — Simplistics (QuantPsych), English. A random intercept when repeated observations on one user are not independent — the mixed-model section.
 - [Double Machine Learning for Causal and Treatment Effects](https://www.youtube.com/watch?v=eHOjmyoPCFU) — Becker Friedman Institute University of Chicago, English. Chernozhukov on double/debiased machine learning: orthogonal scores and cross-fitting — the causal section’s procedure.
 

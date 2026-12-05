@@ -463,7 +463,7 @@ Một kỹ sư hiệu năng đo thời gian tải trang trên $$n = 9$$ lượt 
 
 ## Video Tham Khảo
 
-- [Khoảng tin cậy (confidence interval) là gì? | Phân Tích Thống Kê 15 | Learn to do SCIENCE](https://www.youtube.com/watch?v=cr9QjU0yDt0) — Learn to do SCIENCE, tiếng Việt. **Nên xem trước.** Làm rõ bản chất khoảng tin cậy 95% là tính chất của quy trình lấy mẫu lặp lại, không phải xác suất tham số nằm trong một khoảng cụ thể đã tính.
+- [Khoảng tin cậy (confidence interval) là gì? &#124; Phân Tích Thống Kê 15 &#124; Learn to do SCIENCE](https://www.youtube.com/watch?v=cr9QjU0yDt0) — Learn to do SCIENCE, tiếng Việt. **Nên xem trước.** Làm rõ bản chất khoảng tin cậy 95% là tính chất của quy trình lấy mẫu lặp lại, không phải xác suất tham số nằm trong một khoảng cụ thể đã tính.
 - [Introduction to the t Distribution (non-technical)](https://www.youtube.com/watch?v=Uv6nGIgZMVw) — jbstatistics, tiếng Anh. Giới thiệu phân phối t khi chưa biết phương sai tổng thể — bổ trợ cho mục thay thế giá trị tới hạn z bằng phân vị t.
 - [Bootstrapping Main Ideas!!!](https://www.youtube.com/watch?v=Xz0x-8-cgaQ) — StatQuest with Josh Starmer, tiếng Anh. Giải thích phương pháp Bootstrap lấy phân vị của thống kê trên các mẫu tái chọn — tương ứng với mục khoảng tin cậy Bootstrap trong bài.
 

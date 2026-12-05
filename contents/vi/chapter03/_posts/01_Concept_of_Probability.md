@@ -567,8 +567,8 @@ So sánh kết quả mô phỏng với xác suất lý thuyết (1/3 và 2/3).
 
 **Bài 2: Định lý Bayes trong y học**
 Một căn bệnh có tỷ lệ mắc trong dân số là 0,5%. Xét nghiệm chẩn đoán có độ nhạy (sensitivity) 95% và độ đặc hiệu (specificity) 90%.
-- Tính xác suất P(Bệnh | Dương tính).
-- Tính xác suất P(Khỏe | Âm tính).
+- Tính xác suất P(Bệnh &#124; Dương tính).
+- Tính xác suất P(Khỏe &#124; Âm tính).
 - Mô phỏng trên 1 triệu người để kiểm chứng kết quả lý thuyết.
 
 **Bài 3: Kiểm tra tính độc lập**
