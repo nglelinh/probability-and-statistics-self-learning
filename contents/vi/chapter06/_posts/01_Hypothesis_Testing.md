@@ -164,7 +164,9 @@ def hypothesis_testing_framework():
 
 ## P-value: Ý Nghĩa và Những Hiểu Lầm Phổ Biến
 
+<div class="textbook-definition" markdown="1">
 **Định nghĩa đúng:** P-value là xác suất quan sát được một kết quả cực đoan như mẫu hiện tại (hoặc cực đoan hơn), **với giả định rằng H₀ đúng**.
+</div>
 
 **Các hiểu lầm phổ biến (sai):**
 - "P-value là xác suất để H₀ đúng."

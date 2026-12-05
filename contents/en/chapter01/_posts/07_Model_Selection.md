@@ -55,9 +55,11 @@ $$\text{AIC} = -2\log L(\hat{\theta}) + 2k$$
 
 where $$L(\hat{\theta})$$ is the maximized likelihood and $$k$$ is the number of estimated parameters.
 
+<div class="textbook-statement" markdown="1">
 **Rule:** prefer the **smaller** AIC. For Gaussian linear regression with unknown variance, this simplifies (up to an additive constant independent of the model) to:
 
 $$\text{AIC} = n\log\!\left(\frac{\text{RSS}}{n}\right) + 2k + \text{const}.$$
+</div>
 
 ```python
 import numpy as np

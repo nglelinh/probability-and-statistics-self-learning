@@ -178,7 +178,9 @@ Hãy tự thay số vào hai công thức (giá trị càng **nhỏ** càng tố
    - $$\mathrm{BIC}_2 = 4(4.605) - 2(-47.5) = 18.42 + 95 = 113.42$$.
    Vì $$109.21 < 113.42$$, **BIC lại chọn Mô hình 1** (với $$n=100$$, mỗi tham số mới bị BIC phạt tới $$4.605$$ thay vì $$2$$, nên 2 tham số mới bị phạt $$9.21 > 5$$)!
 
+<div class="textbook-statement" markdown="1">
 **Bài học thực hành:** Nếu mục tiêu của bạn là *dự đoán sát nhất*, hãy nghiêng về AIC (hoặc CV); nếu mục tiêu là *giải thích khoa học, chọn tập biến gọn gàng nhất*, hãy ưu tiên BIC.
+</div>
 
 ## Video tham khảo
 

@@ -152,7 +152,9 @@ Năm 1936, tạp chí *Literary Digest* gửi 10 triệu phiếu thăm dò qua �
 
 **Nguyên nhân sai lệch:** Tạp chí lấy danh sách địa chỉ từ danh bạ điện thoại và hồ sơ đăng ký ô tô. Giữa thời kỳ Đại Suy Thoái năm 1936, chủ yếu tầng lớp khá giả mới sở hữu điện thoại và ô tô. Do đó, dù rất lớn, mẫu khảo sát chỉ đại diện cho nhóm cử tri giàu (vốn có xu hướng ủng hộ Landon) và bỏ qua phần đông cử tri thu nhập thấp (đa số ủng hộ Roosevelt).
 
+<div class="textbook-statement" markdown="1">
 **Bài học:** *Một mẫu lớn nhưng thiên kiến còn tệ hơn một mẫu nhỏ nhưng ngẫu nhiên (A large biased sample is worse than a small random sample).*
+</div>
 
 ![Literary Digest 1936 Map]({{ site.baseurl }}/img/course/literary_digest_1936.svg)
 *Bản đồ kết quả bầu cử 1936: Roosevelt (xanh) thắng áp đảo Landon (đỏ), trái ngược với dự đoán của Literary Digest.*

@@ -188,10 +188,12 @@ $$f(x) = \frac{1}{\sigma\sqrt{2\pi}} \exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\righ
 
 **Phương sai:** $$\text{Var}(X) = \sigma^2$$
 
+<div class="textbook-statement" markdown="1">
 **Tính chất đặc biệt:**
 - Đối xứng quanh $$\mu$$.
 - Tuân theo quy tắc 68–95–99.7.
 - Tổng các biến ngẫu nhiên chuẩn độc lập vẫn tuân theo phân phối chuẩn.
+</div>
 
 **Ứng dụng:** Định lý Giới hạn Trung tâm (CLT), mô hình hóa sai số đo lường, hiện tượng tự nhiên, các giả định trong học máy.
 

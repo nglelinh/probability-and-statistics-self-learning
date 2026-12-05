@@ -144,7 +144,9 @@ Nhiều sinh viên học thuộc câu *"$$f(x) = x^2$$ không liên tục đều
    Dù ta ép hai điểm đầu vào gần sát nhau cỡ $$0.000001$$, độ chênh đầu ra vẫn vượt quá $$2$$ vì độ dốc $$f'(x) = 2x$$ tăng ra vô cực!
 3. **Đối chiếu với hàm 1-Lipschitz $$g(x) = \sin(x)$$:** Vì $$\lvert g'(x)\rvert = \lvert\cos(x)\rvert \le 1$$ tại mọi $$x \in \mathbb{R}$$, theo định lý giá trị trung bình ta luôn có $$\lvert \sin(y) - \sin(x)\rvert \le 1\cdot\lvert y - x\rvert$$ ở **mọi nơi trên $$\mathbb{R}$$** — chỉ cần chọn $$\delta = \varepsilon$$ là xong!
 
+<div class="textbook-statement" markdown="1">
 **Bài học thống kê:** Khi hàm mất mát của mô hình học máy có hằng số Lipschitz $$L$$ hữu hạn (như mất mát Huber hay logistic, thay vì bình phương không bị chặn), mô hình ít bị một vài điểm ngoại lai (outlier) ở xa gốc kéo lệch nghiêm trọng.
+</div>
 
 ## Video tham khảo
 

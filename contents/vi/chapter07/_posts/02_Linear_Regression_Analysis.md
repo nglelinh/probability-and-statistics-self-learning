@@ -31,29 +31,29 @@ Một người tốt nghiệp đại học nắm vững OLS khi nhìn thấy **b
 
 ## 1. Từ Đơn Biến đến Đa Biến (Simple to Multiple Regression)
 
-Trong bài trước, ta đã làm quen với hồi quy đơn biến: $Y = \beta_0 + \beta_1 X + \varepsilon$. Trong thực tế, biến mục tiêu $Y$ thường phụ thuộc đồng thời vào nhiều biến giải thích $X_1, X_2, ..., X_p$.
+Trong bài trước, ta đã làm quen với hồi quy đơn biến: $$Y = \beta_0 + \beta_1 X + \varepsilon$$. Trong thực tế, biến mục tiêu $$Y$$ thường phụ thuộc đồng thời vào nhiều biến giải thích $$X_1, X_2, ..., X_p$$.
 
 **Mô hình hồi quy tuyến tính đa biến:**
 
 $$Y = \beta_0 + \beta_1 X_1 + \beta_2 X_2 + ... + \beta_p X_p + \varepsilon$$
 
 Trong đó:
-*   $Y$: Biến phụ thuộc (target/response).
-*   $X_j$: Các biến độc lập (features/predictors).
-*   $\beta_j$: Các hệ số hồi quy (coefficients/weights).
-*   $\varepsilon$: Sai số ngẫu nhiên (error term), thường giả định $\varepsilon \sim N(0, \sigma^2)$.
+*   $$Y$$: Biến phụ thuộc (target/response).
+*   $$X_j$$: Các biến độc lập (features/predictors).
+*   $$\beta_j$$: Các hệ số hồi quy (coefficients/weights).
+*   $$\varepsilon$$: Sai số ngẫu nhiên (error term), thường giả định $$\varepsilon \sim N(0, \sigma^2)$$.
 
 ### Dạng Ma Trận (Matrix Notation)
 
-Để biểu diễn và tính toán gọn hơn với $N$ quan sát và $p$ biến độc lập (bổ sung thêm một cột hằng số $x_0 = 1$ cho hệ số chặn), ta viết mô hình dưới dạng ma trận:
+Để biểu diễn và tính toán gọn hơn với $$N$$ quan sát và $$p$$ biến độc lập (bổ sung thêm một cột hằng số $$x_0 = 1$$ cho hệ số chặn), ta viết mô hình dưới dạng ma trận:
 
 $$ \mathbf{Y} = \mathbf{X}\boldsymbol{\beta} + \boldsymbol{\varepsilon} $$
 
 Trong đó:
-*   $\mathbf{Y}$ là vector cột kích thước $N \times 1$.
-*   $\mathbf{X}$ là ma trận thiết kế kích thước $N \times (p+1)$.
-*   $\boldsymbol{\beta}$ là vector tham số kích thước $(p+1) \times 1$.
-*   $\boldsymbol{\varepsilon}$ là vector sai số kích thước $N \times 1$.
+*   $$\mathbf{Y}$$ là vector cột kích thước $$N \times 1$$.
+*   $$\mathbf{X}$$ là ma trận thiết kế kích thước $$N \times (p+1)$$.
+*   $$\boldsymbol{\beta}$$ là vector tham số kích thước $$(p+1) \times 1$$.
+*   $$\boldsymbol{\varepsilon}$$ là vector sai số kích thước $$N \times 1$$.
 
 ```python
 import numpy as np
@@ -69,13 +69,13 @@ print(f"Y true: {y_true}")
 
 ## 2. Phương Pháp Bình Phương Tối Thiểu (Ordinary Least Squares - OLS)
 
-Mục tiêu của OLS là tìm ước lượng $\hat{\boldsymbol{\beta}}$ sao cho tổng bình phương phần dư (Residual Sum of Squares - RSS) đạt giá trị nhỏ nhất:
+Mục tiêu của OLS là tìm ước lượng $$\hat{\boldsymbol{\beta}}$$ sao cho tổng bình phương phần dư (Residual Sum of Squares - RSS) đạt giá trị nhỏ nhất:
 
 $$ RSS(\boldsymbol{\beta}) = \sum_{i=1}^N (y_i - \hat{y}_i)^2 = (\mathbf{Y} - \mathbf{X}\boldsymbol{\beta})^T (\mathbf{Y} - \mathbf{X}\boldsymbol{\beta}) $$
 
 ### Nghiệm Dạng Đóng (Closed-form Solution)
 
-Lấy đạo hàm của $RSS(\boldsymbol{\beta})$ theo $\boldsymbol{\beta}$ và đặt bằng 0, ta thu được phương trình pháp tuyến (Normal Equation):
+Lấy đạo hàm của $$RSS(\boldsymbol{\beta})$$ theo $$\boldsymbol{\beta}$$ và đặt bằng 0, ta thu được phương trình pháp tuyến (Normal Equation):
 
 $$ \mathbf{X}^T (\mathbf{Y} - \mathbf{X}\hat{\boldsymbol{\beta}}) = 0 $$
 
@@ -83,7 +83,7 @@ Giải phương trình này cho ta công thức ước lượng OLS:
 
 $$ \hat{\boldsymbol{\beta}} = (\mathbf{X}^T \mathbf{X})^{-1} \mathbf{X}^T \mathbf{Y} $$
 
-> **Lưu ý:** Để công thức trên xác định, ma trận $\mathbf{X}^T \mathbf{X}$ phải khả nghịch, tức là các cột của $\mathbf{X}$ độc lập tuyến tính (không có đa cộng tuyến hoàn hảo — multicollinearity).
+> **Lưu ý:** Để công thức trên xác định, ma trận $$\mathbf{X}^T \mathbf{X}$$ phải khả nghịch, tức là các cột của $$\mathbf{X}$$ độc lập tuyến tính (không có đa cộng tuyến hoàn hảo — multicollinearity).
 
 ```python
 # Tự implement OLS với numpy
@@ -116,13 +116,13 @@ print(f"Estimated beta: {beta_est}")
 Video dài khoảng 3 phút 02 giây (có nhạc nền nhẹ): trượt vector Xβ trên mặt phẳng Col(X) cho tới khi vector phần dư e vuông góc hoàn toàn với Col(X), dẫn ra phương trình chuẩn Xᵀ(y − Xβ̂) = 0.
 
 Góc nhìn hình học giúp làm rõ bản chất của phương pháp bình phương tối thiểu:
-*   Ta xét không gian $\mathbb{R}^N$ (không gian của các quan sát), trong đó chứa vector $\mathbf{Y}$.
-*   Các cột của ma trận $\mathbf{X}$ sinh ra một không gian con (column space) có số chiều tối đa là $p+1$.
-*   Mọi vector giá trị dự đoán $\hat{\mathbf{Y}} = \mathbf{X}\boldsymbol{\beta}$ đều nằm trong không gian con này.
+*   Ta xét không gian $$\mathbb{R}^N$$ (không gian của các quan sát), trong đó chứa vector $$\mathbf{Y}$$.
+*   Các cột của ma trận $$\mathbf{X}$$ sinh ra một không gian con (column space) có số chiều tối đa là $$p+1$$.
+*   Mọi vector giá trị dự đoán $$\hat{\mathbf{Y}} = \mathbf{X}\boldsymbol{\beta}$$ đều nằm trong không gian con này.
 
-Để độ dài vector phần dư $\mathbf{e} = \mathbf{Y} - \hat{\mathbf{Y}}$ đạt giá trị nhỏ nhất theo khoảng cách Euclid, vector $\mathbf{e}$ phải **vuông góc** với không gian cột của $\mathbf{X}$. Do đó, **$\hat{\mathbf{Y}}$ chính là hình chiếu vuông góc (orthogonal projection) của $\mathbf{Y}$ lên không gian cột của $\mathbf{X}$.**
+Để độ dài vector phần dư $$\mathbf{e} = \mathbf{Y} - \hat{\mathbf{Y}}$$ đạt giá trị nhỏ nhất theo khoảng cách Euclid, vector $$\mathbf{e}$$ phải **vuông góc** với không gian cột của $$\mathbf{X}$$. Do đó, **$$\hat{\mathbf{Y}}$$ chính là hình chiếu vuông góc (orthogonal projection) của $$\mathbf{Y}$$ lên không gian cột của $$\mathbf{X}$$.**
 
-Ma trận chiếu (Hat Matrix) $\mathbf{H}$ ánh xạ $\mathbf{Y}$ thành $\hat{\mathbf{Y}}$:
+Ma trận chiếu (Hat Matrix) $$\mathbf{H}$$ ánh xạ $$\mathbf{Y}$$ thành $$\hat{\mathbf{Y}}$$:
 
 $$ \hat{\mathbf{Y}} = \mathbf{X}(\mathbf{X}^T \mathbf{X})^{-1} \mathbf{X}^T \mathbf{Y} = \mathbf{H}\mathbf{Y} $$
 
@@ -132,22 +132,24 @@ $$ \hat{\mathbf{Y}} = \mathbf{X}(\mathbf{X}^T \mathbf{X})^{-1} \mathbf{X}^T \mat
 
 Vì sao ta thường chọn OLS thay vì các tiêu chí khác (chẳng hạn cực tiểu hóa tổng trị tuyệt đối sai số)? Định lý Gauss-Markov cung cấp cơ sở lý thuyết cho lựa chọn này.
 
-**Định lý Gauss-Markov:** Nếu các sai số $\varepsilon_i$ có kỳ vọng bằng 0, không tương quan với nhau (uncorrelated) và có phương sai đồng nhất $\sigma^2$ (homoscedasticity), thì **ước lượng OLS là ước lượng tuyến tính không chệch tốt nhất (BLUE — Best Linear Unbiased Estimator)**:
+<div class="textbook-theorem" markdown="1">
+**Định lý Gauss-Markov:** Nếu các sai số $$\varepsilon_i$$ có kỳ vọng bằng 0, không tương quan với nhau (uncorrelated) và có phương sai đồng nhất $$\sigma^2$$ (homoscedasticity), thì **ước lượng OLS là ước lượng tuyến tính không chệch tốt nhất (BLUE — Best Linear Unbiased Estimator)**:
 
-*   **Linear (Tuyến tính):** $\hat{\boldsymbol{\beta}}$ là hàm tuyến tính của biến phụ thuộc $\mathbf{Y}$.
-*   **Unbiased (Không chệch):** $E[\hat{\boldsymbol{\beta}}] = \boldsymbol{\beta}$.
+*   **Linear (Tuyến tính):** $$\hat{\boldsymbol{\beta}}$$ là hàm tuyến tính của biến phụ thuộc $$\mathbf{Y}$$.
+*   **Unbiased (Không chệch):** $$E[\hat{\boldsymbol{\beta}}] = \boldsymbol{\beta}$$.
 *   **Best (Tốt nhất):** Có phương sai nhỏ nhất trong lớp tất cả các ước lượng tuyến tính không chệch.
+</div>
 
 ---
 
 ## 5. Phân Tích Phần Dư (Residual Analysis)
 
-Sau khi huấn luyện mô hình, ta cần kiểm tra xem các giả định của hồi quy tuyến tính có được thỏa mãn hay không thông qua **phần dư (residuals)** $e = y - \hat{y}$. Các giả định chính gồm:
+Sau khi huấn luyện mô hình, ta cần kiểm tra xem các giả định của hồi quy tuyến tính có được thỏa mãn hay không thông qua **phần dư (residuals)** $$e = y - \hat{y}$$. Các giả định chính gồm:
 
-1.  **Tính tuyến tính (Linearity):** Mối quan hệ giữa $X$ và $Y$ là tuyến tính. Nếu đồ thị phần dư theo giá trị dự đoán (Residuals vs. Fitted) xuất hiện dạng cong (như parabol), giả định tuyến tính bị vi phạm và cần cân nhắc bổ sung đặc trưng phi tuyến hoặc bậc cao.
-2.  **Phương sai đồng nhất (Homoscedasticity):** Phương sai của phần dư không đổi theo $\hat{y}$. Nếu đồ thị có dạng hình phễu (độ phân tán phình to hoặc thu hẹp dần), mô hình gặp hiện tượng phương sai thay đổi (heteroscedasticity).
+1.  **Tính tuyến tính (Linearity):** Mối quan hệ giữa $$X$$ và $$Y$$ là tuyến tính. Nếu đồ thị phần dư theo giá trị dự đoán (Residuals vs. Fitted) xuất hiện dạng cong (như parabol), giả định tuyến tính bị vi phạm và cần cân nhắc bổ sung đặc trưng phi tuyến hoặc bậc cao.
+2.  **Phương sai đồng nhất (Homoscedasticity):** Phương sai của phần dư không đổi theo $$\hat{y}$$. Nếu đồ thị có dạng hình phễu (độ phân tán phình to hoặc thu hẹp dần), mô hình gặp hiện tượng phương sai thay đổi (heteroscedasticity).
 3.  **Tính chuẩn (Normality):** Phần dư tuân theo phân phối chuẩn. Giả định này quan trọng cho suy diễn và kiểm định giả thuyết (dù ít ảnh hưởng hơn đến dự báo điểm thuần túy), thường được kiểm tra bằng Q-Q plot.
-4.  **Không có đa cộng tuyến mạnh (No Multicollinearity):** Các biến độc lập $X_j$ không tương quan tuyến tính quá chặt với nhau.
+4.  **Không có đa cộng tuyến mạnh (No Multicollinearity):** Các biến độc lập $$X_j$$ không tương quan tuyến tính quá chặt với nhau.
 
 ```python
 import matplotlib.pyplot as plt
