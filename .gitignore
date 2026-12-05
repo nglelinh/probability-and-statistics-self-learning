@@ -67,3 +67,5 @@ __pycache__/
 *.pyc
 manim/reels/media/
 **/__pycache__/
+.dev.vars
+.wrangler/
