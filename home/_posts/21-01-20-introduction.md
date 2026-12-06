@@ -28,6 +28,5 @@ This is a bilingual course in **probability, statistics, and computational stati
 1. Start with Chapter 01. English and Vietnamese lessons are paired by `chapter` and `order`.
 2. Continue in Vietnamese for Chapters 02–08, or wait for the English track to catch up.
 3. Work the exercises in Python (NumPy, SciPy, scikit-learn).
-4. Report issues on the [GitHub repository](https://github.com/nglelinh/probability-and-statistics-self-learning).
 
 The live site is [probability-and-statistics-self-learning.pages.dev](https://probability-and-statistics-self-learning.pages.dev/).

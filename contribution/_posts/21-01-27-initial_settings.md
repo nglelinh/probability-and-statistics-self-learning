@@ -11,7 +11,7 @@ Therefore, to edit existing content or create new content, you must follow Jekyl
 Additionally, you need to verify that changes are properly reflected in your local environment (your current computer) through a web browser.
 
 We have compiled environment setup instructions for those who are not familiar with GitHub or Jekyll.
-If you have difficulties following the guide, please leave an [issue](https://github.com/convex-optimization-for-all/convex-optimization-for-all.github.io/issues) in the repository or contact us via the email below for assistance.
+If you have difficulties following the guide, please leave an issue in the repository or contact us via the email below for assistance.
 
 (Kyeongmin Woo, wgm0601@gmail.com)
 
