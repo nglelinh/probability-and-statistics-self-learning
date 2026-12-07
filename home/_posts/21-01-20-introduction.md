@@ -14,7 +14,7 @@ This is a bilingual course in **probability, statistics, and computational stati
 
 - **Vietnamese** is the complete course: Chapters 01–08 (introduction through ANOVA).
 - **English** currently covers **Chapter 01** (seven lessons: computational thinking, math references, supervised learning, ML workflow, cross-validation, and model selection).
-- **English required theory for Chapters 02–08 is still pending.** Optional English application lessons now exist for Chapters 01–08 (paired with Vietnamese by `chapter` and `order`); required theory for 02–08 remains Vietnamese-only.
+- **English required theory for Chapters 02–08 is still pending.** Optional English application lessons now exist for Chapters 01–08, each matching a Vietnamese lesson; required theory for 02–08 remains Vietnamese-only.
 
 ## What you will learn
 
@@ -25,7 +25,7 @@ This is a bilingual course in **probability, statistics, and computational stati
 
 ## How to use this site
 
-1. Start with Chapter 01. English and Vietnamese lessons are paired by `chapter` and `order`.
+1. Start with Chapter 01. Each English lesson has a Vietnamese counterpart; use the flags at the top of the page to switch language.
 2. Continue in Vietnamese for Chapters 02–08, or wait for the English track to catch up.
 3. Work the exercises in Python (NumPy, SciPy, scikit-learn).
 
