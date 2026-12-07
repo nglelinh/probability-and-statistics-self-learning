@@ -3,7 +3,6 @@ layout: post
 title: 01-10-00 A Practical Machine Learning Workflow
 chapter: "01"
 order: 10
-owner: nglelinh
 lang: en
 categories:
 - chapter01

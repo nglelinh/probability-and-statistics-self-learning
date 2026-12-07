@@ -3,7 +3,6 @@ layout: post
 title: 01-06-00 Logistic Regression và Phân Loại Tuyến Tính
 chapter: "07"
 order: 5
-owner: nglelinh
 lang: vi
 categories:
 - chapter07

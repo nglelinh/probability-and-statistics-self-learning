@@ -3,7 +3,6 @@ layout: post
 title: 01-08-00 Model Selection Criteria
 chapter: "01"
 order: 8
-owner: nglelinh
 lang: en
 categories:
 - chapter01

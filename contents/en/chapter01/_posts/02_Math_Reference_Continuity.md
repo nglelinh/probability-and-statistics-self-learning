@@ -3,7 +3,6 @@ layout: post
 title: 00-01-01 Continuity and Uniform Continuity
 chapter: "01"
 order: 3
-owner: nglelinh
 lang: en
 categories:
 - chapter01

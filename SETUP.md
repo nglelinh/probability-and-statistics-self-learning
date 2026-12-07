@@ -35,7 +35,6 @@ t:
 # About/contact
 author:
   name:              Your Name                    # Tên của bạn
-  email:             your.email@example.com       # Email của bạn
 ```
 
 ### 2.2. Cập nhật GitHub Link
@@ -58,7 +57,6 @@ Chỉnh sửa file `AUTHORS.md` với thông tin của bạn:
 **[Your Name]** - [Your Institution]
 Brief bio and role in the course.
 
-Email: your.email@example.com
 Website: [Your Website](https://your-website.com)
 ```
 
@@ -98,7 +96,6 @@ layout: post
 title: Lesson Title
 chapter: '01'
 order: 1
-owner: Your Name
 lang: en  # hoặc vi
 categories:
 - chapter01

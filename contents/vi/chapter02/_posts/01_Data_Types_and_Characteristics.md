@@ -3,7 +3,6 @@ layout: post
 title: "Bài 1: Các Loại Dữ Liệu và Đặc Trưng"
 chapter: "02"
 order: 1
-owner: "nglelinh"
 ---
 
 Nếu ai đó cộng mã bưu điện của TP. Hồ Chí Minh (`70000`) với Hà Nội (`10000`) rồi chia đôi để kết luận "mã bưu điện trung bình của hai thành phố là `40000`", hẳn bạn sẽ bật cười vì sự vô nghĩa đó. Thế nhưng trong phân tích dữ liệu thực tế, rất nhiều lỗi ngớ ngẩn lại xảy ra theo đúng kiểu ấy — chỉ tinh vi hơn một chút: lấy trung bình số sao đánh giá 1–5 rồi xem khoảng cách từ 1 lên 2 sao bằng hệt khoảng cách từ 4 lên 5 sao, hay tuyên bố hôm nay $$40^\circ\mathrm{C}$$ "nóng gấp đôi" hôm qua $$20^\circ\mathrm{C}$$!

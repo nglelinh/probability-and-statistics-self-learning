@@ -3,7 +3,6 @@ layout: post
 title: 02-08-00 Tương Quan và Hồi Quy Đơn Giản
 chapter: "07"
 order: 1
-owner: nglelinh
 lang: vi
 categories:
 - chapter07

@@ -3,7 +3,6 @@ layout: post
 title: 01-07-00 Cross-Validation và Resampling Methods
 chapter: "01"
 order: 7
-owner: nglelinh
 lang: vi
 categories:
 - chapter01

@@ -3,7 +3,6 @@ layout: post
 title: 01-08-00 Tiêu Chí Lựa Chọn Mô Hình
 chapter: "01"
 order: 8
-owner: nglelinh
 lang: vi
 categories:
 - chapter01

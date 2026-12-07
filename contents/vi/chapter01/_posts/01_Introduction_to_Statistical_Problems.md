@@ -3,7 +3,6 @@ layout: post
 title: 01-01-00 Nhập môn Thống kê Tính toán và Tư duy Dữ liệu
 chapter: "01"
 order: 1
-owner: nglelinh
 lang: vi
 categories:
 - chapter01

@@ -3,7 +3,6 @@ layout: post
 title: 01-02-00 Overview of Supervised Learning
 chapter: "01"
 order: 2
-owner: nglelinh
 lang: en
 categories:
 - chapter01

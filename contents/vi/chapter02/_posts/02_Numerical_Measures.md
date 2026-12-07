@@ -3,7 +3,6 @@ layout: post
 title: "Bài 2: Các Đặc Trưng Số (Numerical Measures)"
 chapter: "02"
 order: 2
-owner: "nglelinh"
 ---
 
 Một câu chuyện cười nổi tiếng trong giới thống kê kể rằng: có 9 người bình thường đang ngồi uống cà phê với thu nhập trung bình 15 triệu đồng/tháng. Bỗng một tỷ phú bước vào quán — ngay lập tức, **thu nhập trung bình của cả quán vọt lên hàng trăm tỷ đồng**, dù chẳng có ai trong 9 vị khách ban đầu giàu thêm một xu nào!

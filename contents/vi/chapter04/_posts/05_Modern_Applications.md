@@ -3,7 +3,6 @@ layout: post
 title: 04-05-00 Ứng dụng và phát triển gần đây
 chapter: "04"
 order: 5
-owner: nglelinh
 lang: vi
 categories:
 - chapter04

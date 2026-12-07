@@ -3,7 +3,6 @@ layout: post
 title: 01-10-00 Quy Trình Thực Hành Machine Learning
 chapter: "01"
 order: 10
-owner: nglelinh
 lang: vi
 categories:
 - chapter01

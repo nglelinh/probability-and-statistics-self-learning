@@ -3,7 +3,6 @@ layout: post
 title: 02-05-00 Ước Lượng Điểm
 chapter: "05"
 order: 1
-owner: nglelinh
 lang: vi
 categories:
 - chapter05

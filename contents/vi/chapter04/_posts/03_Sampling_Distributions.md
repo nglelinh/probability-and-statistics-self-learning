@@ -3,7 +3,6 @@ layout: post
 title: 01-03-00 Phân Phối Xác Suất và Lấy Mẫu
 chapter: "04"
 order: 4
-owner: nglelinh
 lang: vi
 categories:
 - chapter01

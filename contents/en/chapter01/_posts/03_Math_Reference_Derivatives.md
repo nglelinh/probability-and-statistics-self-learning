@@ -3,7 +3,6 @@ layout: post
 title: 00-01-02 Derivatives and Multivariable Calculus
 chapter: "01"
 order: 4
-owner: nglelinh
 lang: en
 categories:
 - chapter01

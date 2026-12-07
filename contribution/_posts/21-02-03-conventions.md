@@ -3,7 +3,6 @@ layout: post
 title: "Conventions"
 chapter: home
 order: 2
-owner: "Your Name"
 ---
 
 ## 1. Directory Convention

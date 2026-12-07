@@ -3,7 +3,6 @@ layout: post
 title: "Bài 2: Tính Toán và Phân Tích ANOVA Một Yếu Tố"
 chapter: "08"
 order: 2
-owner: nglelinh
 lang: vi
 categories:
 - chapter08

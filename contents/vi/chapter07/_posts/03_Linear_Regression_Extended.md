@@ -3,7 +3,6 @@ layout: post
 title: 01-04-00 Hồi Quy Tuyến Tính và Phương Pháp Bình Phương Tối Thiểu
 chapter: "07"
 order: 3
-owner: nglelinh
 lang: vi
 categories:
 - chapter07

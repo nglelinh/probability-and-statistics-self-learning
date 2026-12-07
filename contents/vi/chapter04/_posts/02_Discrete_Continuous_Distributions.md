@@ -3,7 +3,6 @@ layout: post
 title: 02-04-00 Các Phân Phối Xác Suất Quan Trọng
 chapter: "04"
 order: 3
-owner: nglelinh
 lang: vi
 categories:
 - chapter02

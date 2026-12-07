@@ -3,7 +3,6 @@ layout: post
 title: 01-01-00 Introduction to Computational Statistics and Data-Driven Thinking
 chapter: "01"
 order: 1
-owner: nglelinh
 lang: en
 categories:
 - chapter01

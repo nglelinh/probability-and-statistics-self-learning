@@ -1,6 +1,6 @@
 # Probability and Statistics Self-Learning
 
-Khóa học **Xác suất & Thống kê / Thống kê tính toán** (Probability & Statistics / Computational Statistics) của **Nguyen Le Linh** (`nglelinh`). Trang được xây trên Jekyll, hỗ trợ hai ngôn ngữ, và xuất bản qua GitHub Pages.
+Khóa học **Xác suất & Thống kê / Thống kê tính toán** (Probability & Statistics / Computational Statistics). Trang được xây trên Jekyll, hỗ trợ hai ngôn ngữ, và xuất bản qua GitHub Pages.
 
 **Trang trực tuyến:** [https://nglelinh.github.io/probability-and-statistics-self-learning/](https://nglelinh.github.io/probability-and-statistics-self-learning/)
 
@@ -79,7 +79,6 @@ layout: post
 title: Lesson title
 chapter: "01"
 order: 1
-owner: nglelinh
 lang: en
 categories:
 - chapter01
@@ -105,4 +104,3 @@ Xem thêm [DEPLOYMENT.md](./DEPLOYMENT.md) và [CONTRIBUTING.md](./CONTRIBUTING.
 
 Nội dung khóa học dùng cho mục đích giáo dục. Giao diện dựa trên theme [Lanyon](https://github.com/poole/lanyon) (Mark Otto), Jekyll, và MathJax.
 
-**Giảng viên:** Nguyen Le Linh — nglelinh@gmail.com

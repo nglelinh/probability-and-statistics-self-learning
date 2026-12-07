@@ -3,7 +3,6 @@ layout: post
 title: 02-02-00 Biến Ngẫu Nhiên
 chapter: "04"
 order: 1
-owner: nglelinh
 lang: vi
 categories:
 - chapter02

@@ -3,7 +3,6 @@ layout: post
 title: "Bài 1: Giới Thiệu về ANOVA"
 chapter: "08"
 order: 1
-owner: nglelinh
 lang: vi
 categories:
 - chapter08

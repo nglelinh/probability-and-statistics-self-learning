@@ -3,7 +3,6 @@ layout: post
 title: "Bài 3: Trực Quan Hóa Dữ Liệu (Data Visualization)"
 chapter: "02"
 order: 3
-owner: "nglelinh"
 ---
 
 Năm 1973, nhà thống kê Francis Anscombe công bố bốn bộ dữ liệu nhỏ mang tên **Bộ tứ Anscombe** khiến cả giới khoa học dữ liệu phải giật mình: cả bốn bộ đều có *trung bình $$x$$ bằng nhau (9.0)*, *trung bình $$y$$ bằng nhau (7.5)*, *độ lệch chuẩn bằng nhau*, *hệ số tương quan giống hệt nhau ($$r = 0.816$$)* và *đường hồi quy tuyến tính y hệt nhau ($$y = 3 + 0.5x$$)*. Thế nhưng ngay khi vẽ lên mặt phẳng tọa độ, một bộ là đường thẳng nhiễu, một bộ là đường cong parabol hoàn hảo, một bộ là đường thẳng bị một điểm ngoại lai duy nhất kéo lệch, và bộ cuối cùng là một cột thẳng đứng cộng thêm một điểm lạc loài!

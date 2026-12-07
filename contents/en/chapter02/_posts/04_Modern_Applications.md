@@ -3,7 +3,6 @@ layout: post
 title: 02-04-00 Applications and recent developments
 chapter: "02"
 order: 4
-owner: nglelinh
 lang: en
 categories:
 - chapter02

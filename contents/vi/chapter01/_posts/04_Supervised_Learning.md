@@ -3,7 +3,6 @@ layout: post
 title: 01-02-00 Tổng Quan về Supervised Learning
 chapter: "01"
 order: 2
-owner: nglelinh
 lang: vi
 categories:
 - chapter01

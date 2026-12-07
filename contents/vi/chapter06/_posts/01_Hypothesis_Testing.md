@@ -3,7 +3,6 @@ layout: post
 title: 02-07-00 Kiểm Định Giả Thuyết
 chapter: "06"
 order: 1
-owner: nglelinh
 lang: vi
 categories:
 - chapter06

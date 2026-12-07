@@ -3,12 +3,11 @@ layout: post
 title: introduction
 order: 3
 chapter: home
-owner: nglelinh
 ---
 
 # Welcome to Probability and Statistics Self-Learning
 
-This is a bilingual course in **probability, statistics, and computational statistics** by **Nguyen Le Linh**. The goal is not only to recall classical formulas, but to treat inference as something you can *simulate, approximate, and implement*—the way statistical work actually happens in data science.
+This is a bilingual course in **probability, statistics, and computational statistics**. The goal is not only to recall classical formulas, but to treat inference as something you can *simulate, approximate, and implement*—the way statistical work actually happens in data science.
 
 ## Language status
 

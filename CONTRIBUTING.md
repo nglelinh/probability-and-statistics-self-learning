@@ -46,7 +46,6 @@ layout: post
 title: Your Title
 chapter: 'XX'
 order: YY
-owner: Your Name
 lang: en  # or vi
 categories:
 - chapterXX

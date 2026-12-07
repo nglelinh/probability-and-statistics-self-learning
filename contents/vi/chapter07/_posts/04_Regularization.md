@@ -3,7 +3,6 @@ layout: post
 title: 01-05-00 Regularization - Ridge Regression và Lasso
 chapter: "07"
 order: 4
-owner: nglelinh
 lang: vi
 categories:
 - chapter07

@@ -35,10 +35,6 @@ t:
     required: "Bắt buộc"
     optional: "Tùy chọn"
     toggle_chapter: "Hiện hoặc ẩn các bài"
-# About/contact
-author:
-  name:              Nguyen Le Linh
-  email:             nglelinh@gmail.com
 # Gems
 plugins:
   - jekyll-paginate
@@ -74,6 +70,10 @@ exclude:
   - tests
   - MEZON_LOGIN.md
   - "2026"
+  - README.md
+  - SETUP.md
+  - CONTRIBUTING.md
+  - DEPLOYMENT.md
 
 include:
   - _routes.json

@@ -3,7 +3,6 @@ layout: post
 title: 01-09-00 Inference cho Mô Hình Tuyến Tính
 chapter: "06"
 order: 2
-owner: nglelinh
 lang: vi
 categories:
 - chapter06
