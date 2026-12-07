@@ -45,11 +45,6 @@
                 {%- if post.chapter == node.chapter and post_lang == current_lang and post.title -%}
                   <a class="sidebar-nav-item sidebar-lesson{% if page.url == post.url %} active{% endif %}" href="{{ post.url | absolute_url }}">
                     {{ post.title }}
-                    {%- if post.lesson_type == "required" %}
-                      <span class="lesson-badge required">{% t required %}</span>
-                    {%- elsif post.lesson_type == "optional" %}
-                      <span class="lesson-badge optional">{% t optional %}</span>
-                    {%- endif %}
                   </a>
                 {%- endif -%}
               {%- endfor -%}
@@ -58,11 +53,6 @@
             <div class="sidebar-chapter{% if chapter_lessons != "" %} has-lessons{% endif %}">
               <a class="sidebar-nav-item sidebar-chapter-link{% if page.url == node.url %} active{% endif %}" href="{{ node.url | absolute_url }}">
                 {{ node.chapter }}. {{ node.title }}
-                {% if node.lesson_type == "required" %}
-                  <span class="lesson-badge required">{% t required %}</span>
-                {% elsif node.lesson_type == "optional" %}
-                  <span class="lesson-badge optional">{% t optional %}</span>
-                {% endif %}
               </a>
               {% if chapter_lessons != "" %}
                 <input type="checkbox" class="sidebar-chapter-checkbox" id="sidebar-chapter-{{ current_lang }}-{{ node.chapter }}" aria-controls="sidebar-lessons-{{ current_lang }}-{{ node.chapter }}" aria-label="{% t toggle_chapter %}: {{ node.chapter }}. {{ node.title | escape }}"{% if page.chapter == node.chapter %} checked{% endif %}>

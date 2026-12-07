@@ -5,13 +5,6 @@ layout: default
 {% include textbook-lesson-head.html %}
     <h1 class="textbook-lesson-title">
     {{ page.title }}
-    {% if page.lesson_type %}
-      {% if page.lesson_type == 'required' %}
-        <span class="lesson-badge required large">{% t required %}</span>
-      {% elsif page.lesson_type == 'optional' %}
-        <span class="lesson-badge optional large">{% t optional %}</span>
-      {% endif %}
-    {% endif %}
     </h1>
   </header>
   <div class="textbook-body">
