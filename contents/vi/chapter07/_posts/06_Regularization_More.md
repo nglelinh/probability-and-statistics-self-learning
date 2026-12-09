@@ -67,7 +67,7 @@ Việc cộng thêm $$\lambda \mathbf{I}$$ vào đường chéo chính giúp ma 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0706-ridge-l2-vs-lasso-l1.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 02 giây (có nhạc nền nhẹ): đường mức elip RSS nở dần chạm biên tròn L2 (co nhỏ đều) so với chạm đúng đỉnh nhọn hình thoi L1 ép hệ số β₁ = 0 để tự chọn lọc biến.
+Video dài khoảng 3 phút 02 giây (có nhạc nền nhẹ): đường đồng mức elip RSS nở dần chạm biên tròn L2 (co nhỏ đều) so với chạm đúng đỉnh nhọn hình thoi L1 ép hệ số β₁ = 0 để tự chọn lọc biến.
 
 Lasso (Least Absolute Shrinkage and Selection Operator) thay tổng bình phương bằng tổng giá trị tuyệt đối của các hệ số:
 

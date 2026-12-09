@@ -20,7 +20,7 @@ Chọn đúng biểu đồ là một quyết định toán học gắn liền v�
 1. **Phân phối 1 biến (Distribution):** Histogram, KDE (mật độ trơn) và Boxplot — cho thấy đỉnh phân phối (một đỉnh hay hai đỉnh?), độ lệch và các điểm ngoại lai theo quy tắc $$1.5 \times \mathrm{IQR}$$.
 2. **Quan hệ giữa 2+ biến (Relationships):** Biểu đồ phân tán (Scatter plot) phát hiện quan hệ phi tuyến; biểu đồ đường (Line chart) cho chuỗi thời gian; Heatmap cho ma trận tương quan.
 3. **So sánh theo nhóm (Comparison):** Bar chart và Violin/Boxplot nhóm giúp đối chiếu nhanh phân phối giữa các phân khúc.
-4. **Độ trung thực thị giác (Visual Integrity):** Hiểu **Hệ số nói dối (Lie Factor)** của Edward Tufte để không bị đánh lừa bởi trục tung bị cắt ngang, biểu đồ 3D méo góc nhìn hay quy mô diện tích sai tỉ lệ.
+4. **Độ trung thực thị giác (Visual Integrity):** Hiểu **Hệ số nói dối (Lie Factor)** của Edward Tufte để không bị đánh lừa bởi trục tung bị cắt ngang, biểu đồ 3D méo góc nhìn hay quy mô diện tích sai tỷ lệ.
 
 ---
 

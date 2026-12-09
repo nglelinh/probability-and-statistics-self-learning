@@ -22,8 +22,8 @@ Cảm giác "độ dốc cục bộ" đó chính là **đạo hàm** và phiên 
 
 Khi chuyển từ hàm một biến $$f(x)$$ sang hàm mất mát nhiều triệu tham số $$L(\theta_1, \dots, \theta_d)$$, giải tích đa biến cung cấp đúng **bốn công cụ cốt lõi**:
 
-1. **Đạo hàm riêng & Vectơ Gradient ($$\nabla f$$):** Gom toàn bộ tốc độ thay đổi theo từng trục tọa độ thành một vectơ. Điểm kỳ diệu là $$\nabla f(x)$$ luôn chỉ đúng hướng làm $$f$$ **tăng nhanh nhất**, nên đi ngược hướng $$-\nabla f(x)$$ là cách xuống dốc nhanh nhất cục bộ.
-2. **Ma trận Jacobian ($$J_f$$):** Khi đầu ra cũng là một vectơ (ví dụ một lớp mạng nơ-ron biến $$\mathbb{R}^n \to \mathbb{R}^m$$), tập hợp mọi đạo hàm riêng tạo thành ma trận $$m\times n$$ — cho phép áp dụng **quy tắc dây chuyền** bằng phép nhân ma trận.
+1. **Đạo hàm riêng & Vector Gradient ($$\nabla f$$):** Gom toàn bộ tốc độ thay đổi theo từng trục tọa độ thành một vector. Điểm quan trọng là $$\nabla f(x)$$ luôn chỉ đúng hướng làm $$f$$ **tăng nhanh nhất**, nên đi ngược hướng $$-\nabla f(x)$$ là cách xuống dốc nhanh nhất cục bộ.
+2. **Ma trận Jacobian ($$J_f$$):** Khi đầu ra cũng là một vector (ví dụ một lớp mạng nơ-ron biến $$\mathbb{R}^n \to \mathbb{R}^m$$), tập hợp mọi đạo hàm riêng tạo thành ma trận $$m\times n$$ — cho phép áp dụng **quy tắc dây chuyền** bằng phép nhân ma trận.
 3. **Ma trận Hessian ($$H_f$$):** Ma trận đối xứng gồm các đạo hàm riêng bậc hai, đo **độ cong** của mặt hàm số. Nếu Hessian xác định dương khắp nơi, mặt mất mát có dạng cái bát lồi — mọi điểm dừng $$\nabla f = 0$$ đều là cực tiểu toàn cục!
 4. **Quy tắc dây chuyền (Chain Rule):** Chìa khóa phân rã đạo hàm của hàm hợp nhiều tầng thành tích các đạo hàm đơn giản từng bước.
 
@@ -45,19 +45,19 @@ $$f'(x_0) = \lim_{x_1 \to x_0} \frac{f(x_1) - f(x_0)}{x_1 - x_0} = \lim_{\Delta 
 
 Đạo hàm cho biết hàm số tăng hoặc giảm nhanh đến mức nào tại từng điểm — thông tin then chốt để tìm các điểm tối ưu, nơi tốc độ thay đổi bằng 0.
 
-### Đường mức của hàm số
+### Đường đồng mức của hàm số
 
-Đường mức là công cụ cơ bản trong giải tích đa biến dùng để trực quan hóa hàm hai biến $$f(x, y)$$, cho phép biểu diễn một mặt cong 3D trên mặt phẳng 2D.
+Đường đồng mức là công cụ cơ bản trong giải tích đa biến dùng để trực quan hóa hàm hai biến $$f(x, y)$$, cho phép biểu diễn một mặt cong 3D trên mặt phẳng 2D.
 
-Một **đường mức** của hàm số $$f(x, y)$$ là tập hợp tất cả các điểm $$(x, y)$$ thuộc miền xác định của $$f$$ tại đó hàm số nhận cùng một giá trị hằng số $$c$$:
+Một **đường đồng mức** của hàm số $$f(x, y)$$ là tập hợp tất cả các điểm $$(x, y)$$ thuộc miền xác định của $$f$$ tại đó hàm số nhận cùng một giá trị hằng số $$c$$:
 
 $$f(x, y) = c$$
 
 **Ví dụ:**
-- Với $$f(x, y) = x^2 + y^2$$, các đường mức là các đường tròn đồng tâm: $$x^2 + y^2 = c$$ (với $$c > 0$$).
-- Với $$f(x, y) = x + y$$, các đường mức là các đường thẳng song song: $$x + y = c$$.
+- Với $$f(x, y) = x^2 + y^2$$, các đường đồng mức là các đường tròn đồng tâm: $$x^2 + y^2 = c$$ (với $$c > 0$$).
+- Với $$f(x, y) = x + y$$, các đường đồng mức là các đường thẳng song song: $$x + y = c$$.
 
-Đường mức giúp ta nhận diện:
+Đường đồng mức giúp ta nhận diện:
 1. Hình dạng bề mặt của hàm số.
 2. Hướng tăng nhanh nhất và giảm nhanh nhất.
 3. Vị trí các điểm tối ưu tiềm năng.
@@ -76,19 +76,19 @@ $$\frac{\partial f}{\partial x_i} = \lim_{h \to 0} \frac{f(x_1, \ldots, x_i + h,
 
 ### Vector Gradient
 
-#### Video ngắn: Đường mức, Gradient và Hạ độ dốc trên f(x, y) = x² + 3y²
+#### Video ngắn: Đường đồng mức, Gradient và Hạ độ dốc trên f(x, y) = x² + 3y²
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/prob-0103-gradient-hessian-gd.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 08 giây (có nhạc nền nhẹ): vector −∇f vuông góc với các đường mức elip kéo điểm tối ưu hội tụ về (0, 0) đồng thời thanh hàm mất mát giảm dần về 0.
+Video dài khoảng 3 phút 08 giây (có nhạc nền nhẹ): vector −∇f vuông góc với các đường đồng mức elip kéo điểm tối ưu hội tụ về (0, 0) đồng thời thanh hàm mất mát giảm dần về 0.
 
 **Gradient** là vector tập hợp toàn bộ các đạo hàm riêng bậc nhất của hàm số:
 
 $$\nabla f(\mathbf{x}) = \begin{pmatrix} \frac{\partial f}{\partial x_1} \\ \frac{\partial f}{\partial x_2} \\ \vdots \\ \frac{\partial f}{\partial x_n} \end{pmatrix}$$
 
-Vector gradient chỉ theo hướng tăng dốc nhất của hàm số và luôn vuông góc với các đường mức.
+Vector gradient chỉ theo hướng tăng dốc nhất của hàm số và luôn vuông góc với các đường đồng mức.
 
 ### Ma trận Hessian
 
@@ -178,4 +178,4 @@ $$
 
 - [The paradox of the derivative &#124; Chapter 2, Essence of calculus](https://www.youtube.com/watch?v=9vKqVkMQHKk) — 3Blue1Brown, tiếng Anh. **Xem trước.** Giải thích đạo hàm như tốc độ thay đổi tức thời, tương ứng với định nghĩa giới hạn ở đầu bài.
 - [Visualizing the chain rule and product rule &#124; Chapter 4, Essence of calculus](https://www.youtube.com/watch?v=YG15m2VwSjA) — 3Blue1Brown, tiếng Anh. Minh họa trực quan quy tắc dây chuyền cho phần đạo hàm của hàm hợp nhiều biến.
-- [Partial Derivatives and the Gradient of a Function](https://www.youtube.com/watch?v=AXH9Xm6Rbfc) — Professor Dave Explains, tiếng Anh. Giới thiệu đạo hàm riêng và vector gradient — các công cụ gắn với đường mức và điểm tới hạn trong bài.
+- [Partial Derivatives and the Gradient of a Function](https://www.youtube.com/watch?v=AXH9Xm6Rbfc) — Professor Dave Explains, tiếng Anh. Giới thiệu đạo hàm riêng và vector gradient — các công cụ gắn với đường đồng mức và điểm tới hạn trong bài.

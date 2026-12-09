@@ -11,7 +11,7 @@ lesson_type: required
 
 Làm thế nào một viện thăm dò dư luận ở một quốc gia 100 triệu dân chỉ cần phỏng vấn ngẫu nhiên đúng **1.000 người** mà vẫn dự báo được tỷ lệ ủng hộ toàn quốc với sai số chỉ khoảng $$\pm 3\%$$? Tại sao ta không cần hỏi 1 triệu người hay 10 triệu người?
 
-Câu trả lời nằm ở một trong những định lý kỳ diệu nhất của toàn bộ toán học: **Định lý Giới hạn Trung tâm (Central Limit Theorem — CLT)** và lý thuyết **Phân phối Lấy mẫu (Sampling Distributions)**. Bất kể phân phối gốc của từng cá thể méo mó, lệch lạc hay rời rạc ra sao, chỉ cần bạn lấy trung bình cộng của một mẫu ngẫu nhiên đủ lớn, bản thân con số trung bình mẫu $$\bar X$$ sẽ tụ quanh giá trị thật theo đúng hình chiếc chuông phân phối Chuẩn với độ rộng co lại chính xác theo quy luật $$1/\sqrt{n}$$!
+Câu trả lời nằm ở một trong những định lý nền tảng nhất của toán học: **Định lý Giới hạn Trung tâm (Central Limit Theorem — CLT)** và lý thuyết **Phân phối Lấy mẫu (Sampling Distributions)**. Bất kể phân phối gốc của từng cá thể méo mó, lệch lạc hay rời rạc ra sao, chỉ cần bạn lấy trung bình cộng của một mẫu ngẫu nhiên đủ lớn, bản thân con số trung bình mẫu $$\bar X$$ sẽ tụ quanh giá trị thật theo đúng hình chiếc chuông phân phối Chuẩn với độ rộng co lại chính xác theo quy luật $$1/\sqrt{n}$$!
 
 ---
 

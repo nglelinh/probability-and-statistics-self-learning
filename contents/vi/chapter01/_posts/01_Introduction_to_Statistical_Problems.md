@@ -23,7 +23,7 @@ Nếu bạn đã tốt nghiệp đại học và từng học qua xác suất c�
 
 1. **Thống kê giải tích (Analytical Statistics):** Dùng công thức đóng, định lý giới hạn (Luật số lớn, Định lý giới hạn trung tâm) để tìm đáp án chính xác dưới các giả định lý tưởng (như dữ liệu tuân theo phân phối chuẩn).
 2. **Mô phỏng Monte Carlo (Simulation):** Thay vì giải tích phân nhiều chiều bằng tay, ta phát sinh hàng chục nghìn kịch bản ngẫu nhiên trên máy tính và lấy trung bình thực nghiệm — nhờ Luật số lớn, tần suất mô phỏng hội tụ về xác suất thật.
-3. **Lấy mẫu lại & Kiểm định thực nghiệm (Resampling — Bootstrap, Cross-Validation):** Khi không biết phân phối gốc của dữ liệu, ta dùng chính tập dữ liệu đang có để tạo ra hàng nghìn mẫu giả lập, đo độ bất định và đánh giá mô hình học máy một cách trung thực.
+3. **Lấy mẫu lại & Kiểm định thực nghiệm (Resampling — Bootstrap, Cross-Validation):** Khi không biết phân phối gốc của dữ liệu, ta dùng chính tập dữ liệu đang có để tạo ra hàng nghìn mẫu giả lập, đo độ bất định và đánh giá khách quan mô hình học máy.
 
 ---
 
