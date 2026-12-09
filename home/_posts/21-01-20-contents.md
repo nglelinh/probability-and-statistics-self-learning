@@ -2,7 +2,7 @@
 layout: post
 title: contents
 chapter: home
-order: 1
+order: 2
 ---
 
 A self-paced introduction to **probability and computational statistics** for data science students. Vietnamese is the primary, complete track. English mirrors **Chapter 01** theory and has optional application lessons for Chapters 01–08; required theory for Chapters 02–08 remains Vietnamese-only.
