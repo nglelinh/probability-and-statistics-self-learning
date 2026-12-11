@@ -54,6 +54,8 @@ markdown: kramdown
 
 # Analytics
 google_analytics_id: ""
+# Cloudflare Web Analytics (site token, public)
+cloudflare_analytics_token: "54c0b25f0e35401093bfdff2d2002be8"
 
 # Login with Mezon (Cloudflare Pages Functions in functions/; see MEZON_LOGIN.md).
 # _config.cloudflare.yml turns it on for the Cloudflare build.
