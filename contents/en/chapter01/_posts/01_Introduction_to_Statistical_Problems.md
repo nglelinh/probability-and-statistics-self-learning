@@ -20,7 +20,7 @@ The goal of this opening lesson is not to hand you a stack of formulas to memori
 Before diving into code, it helps to see the three main parts of probability and statistics that make computational thinking work.
 
 ### 1. Probability Theory and Limit Theorems
-**Probability theory** models random experiments using random variables, distributions, expectations $$\mu = \mathbb{E}[X]$$, and variances $$\sigma^2 = \operatorname{Var}(X)$$. Two basis theorems bridge single random draws and reliable long-run behavior: the **Law of Large Numbers (LLN)** (sample averages converge to the true mean) and the **Central Limit Theorem (CLT)** (sample averages fluctuate around the true mean like a bell curve of width $$\sigma/\sqrt{n}$$).
+**Probability theory** models random experiments using random variables, distributions, expectations $$\mu = \mathbb{E}[X]$$, and variances $$\sigma^2 = \operatorname{Var}(X)$$. Two central theorems bridge single random draws and reliable long-run behavior: the **Law of Large Numbers (LLN)** (sample averages converge to the true mean) and the **Central Limit Theorem (CLT)** (sample averages fluctuate around the true mean like a bell curve of width $$\sigma/\sqrt{n}$$).
 - **Core questions:** How fast does an empirical average approach the true expectation? How many trials $$n$$ do we need to guarantee a given margin of error?
 - **Real-world reach:** Insurance pricing, reliability engineering, clinical-trial sample-size planning, and polling accuracy.
 

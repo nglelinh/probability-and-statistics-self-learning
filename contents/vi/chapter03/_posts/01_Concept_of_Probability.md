@@ -17,7 +17,7 @@ Câu chuyện kinh điển về thiên lệch sống sót ấy cho thấy **xác
 
 ## Kiến thức cần nhớ: Lý thuyết xác suất cơ bản đứng trên những phần chính nào?
 
-Ở bậc đại học, xác suất hiện đại (theo hệ tiên đề Kolmogorov) được dựng trên **bốn viên gạch chính**:
+Ở bậc đại học, xác suất hiện đại (theo hệ tiên đề Kolmogorov) được dựng trên **bốn thành phần chính**:
 
 1. **Không gian mẫu $$\Omega$$ & Hệ tiên đề Kolmogorov:** Mọi phép thử ngẫu nhiên gắn với tập mọi kết quả có thể $$\Omega$$ và độ đo xác suất thỏa $$P(A) \ge 0$$, $$P(\Omega)=1$$ và tính cộng cho các biến cố xung khắc.
 2. **Xác suất có điều kiện $$P(A\mid B)$$:** Khi biết biến cố $$B$$ đã xảy ra, toàn bộ vũ trụ thu hẹp lại từ $$\Omega$$ về đúng $$B$$ — mọi tỷ lệ xác suất phải được chia lại cho $$P(B)$$.
