@@ -157,7 +157,7 @@ Nhìn nghiệm $$(1{,}2;\; 1{,}2)$$: Ridge không chỉ cứu bài toán khỏi 
 1. **Kiểm tra độ suy biến của $$\mathbf{X}^T\mathbf{X}$$:** Khi số điều kiện lớn hoặc $$p > n$$, OLS không còn đáng tin — chuyển ngay sang Ridge/Lasso/Elastic Net.
 2. **Chuẩn hóa bắt buộc bên trong Cross-Validation:** Tính mean/std trên *tập train của từng fold* rồi áp cho tập validation để tránh rò rỉ dữ liệu (data leakage).
 3. **Vẽ đường dẫn điều chuẩn (Regularization Path):** Quan sát các hệ số $$\hat{\beta}_j(\lambda)$$ co về 0 theo $$\log\lambda$$ giúp bạn nhận diện ngay những đặc trưng "sống sót" bền bỉ nhất.
-4. **Dùng quy tắc "1 sai số chuẩn" (1-SE rule):** Thay vì chọn hợp lý $$\lambda$$ có lỗi CV thấp nhất tuyệt đối, nhiều nhà thống kê chọn $$\lambda$$ *lớn hơn* (mô hình đơn giản, gọn nhẹ hơn) có lỗi nằm trong vòng 1 sai số chuẩn quanh mức tối thiểu.
+4. **Dùng quy tắc "1 sai số chuẩn" (1-SE rule):** Thay vì chọn đúng $$\lambda$$ có lỗi CV thấp nhất tuyệt đối, nhiều nhà thống kê chọn $$\lambda$$ *lớn hơn* (mô hình đơn giản, gọn nhẹ hơn) có lỗi nằm trong vòng 1 sai số chuẩn quanh mức tối thiểu.
 
 **Kiểm tra nhanh.** Trong ví dụ ma trận $$\mathbf{X}^T\mathbf{X} = \begin{pmatrix} 2 & 2 \\ 2 & 2 \end{pmatrix}$$ ở trên, nếu bạn tăng tham số phạt Ridge từ $$\lambda = 1$$ lên $$\lambda = 4$$, nghiệm $$\hat{\boldsymbol{\beta}}_{\text{Ridge}}$$ mới bằng bao nhiêu? *(Gợi ý: $$(\mathbf{X}^T\mathbf{X} + 4I)\hat{\boldsymbol{\beta}} = (6,6)^T$$ với đối xứng $$\hat{\beta}_1 = \hat{\beta}_2$$.)*
 
