@@ -17,7 +17,7 @@ Khóa học **Xác suất và Thống kê Tính toán** này đi theo một hư�
 
 $$\mathbb{E}\!\left[\bigl(Y - \hat{f}(X)\bigr)^2\right] = \operatorname{Bias}^2\!\bigl(\hat{f}(X)\bigr) + \operatorname{Var}\!\bigl(\hat{f}(X)\bigr) + \sigma_\varepsilon^2$$
 
-*Hiểu trực quan:* Mọi bài toán học từ dữ liệu hữu hạn đều đi trên một sợi dây cân bằng: nếu chọn mô hình quá cứng nhắc, ước lượng sẽ luôn bắn lệch khỏi quy luật thật (*độ chệch cao — underfitting*); nhưng nếu chiều theo từng điểm dữ liệu một cách quá linh hoạt, mô hình sẽ học thuộc cả nhiễu ngẫu nhiên và dao động dữ dội mỗi khi thu thập bộ mẫu mới (*phương sai cao — overfitting*). Hiểu rõ cơ chế này là điều quan trọng thống nhất ước lượng điểm/khoảng, kiểm định giả thuyết, kiểm định chéo (*Cross-Validation*), tiêu chuẩn thông tin AIC/BIC và các phương pháp học thống kê hiện đại.
+*Hiểu trực quan:* Mọi bài toán học từ dữ liệu hữu hạn đều đi trên một sợi dây cân bằng: nếu chọn mô hình quá cứng nhắc, ước lượng sẽ luôn bắn lệch khỏi quy luật thật (*độ chệch cao — underfitting*); nhưng nếu chiều theo từng điểm dữ liệu một cách quá linh hoạt, mô hình sẽ học thuộc cả nhiễu ngẫu nhiên và dao động dữ dội mỗi khi thu thập bộ mẫu mới (*phương sai cao — overfitting*). Hiểu rõ cơ chế này là điều giúp thống nhất ước lượng điểm/khoảng, kiểm định giả thuyết, kiểm định chéo (*Cross-Validation*), tiêu chuẩn thông tin AIC/BIC và các phương pháp học thống kê hiện đại.
 
 </div>
 

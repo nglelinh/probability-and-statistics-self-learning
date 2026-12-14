@@ -19,7 +19,7 @@ Câu trả lời nằm ở một trong những định lý nền tảng nhất c
 
 ![Phân phối Mẫu & Định lý Giới hạn Trung tâm (CLT)]({{ site.baseurl }}/img/course/ch04_03_clt.svg)
 
-Bài học này là chiếc liên kết quyết định từ *Xác suất* (Chương 3–4) sang *Suy luận Thống kê* (Chương 5–6), đứng trên **ba phần chính**:
+Bài học này là mối liên kết quyết định từ *Xác suất* (Chương 3–4) sang *Suy luận Thống kê* (Chương 5–6), đứng trên **ba phần chính**:
 
 1. **Thống kê mẫu là một biến ngẫu nhiên:** Nếu bạn rút một mẫu 100 người khác, trung bình mẫu $$\bar X$$ sẽ ra một số hơi khác. Phân phối xác suất của $$\bar X$$ qua vô số lần lấy mẫu lặp lại gọi là **phân phối lấy mẫu**.
 2. **Quy luật Sai số chuẩn (Standard Error — $$\mathrm{SE} = \sigma/\sqrt{n}$$):** Độ phân tán của $$\bar X$$ nhỏ hơn độ phân tán của từng cá thể đúng $$\sqrt{n}$$ lần — giải thích vì sao muốn giảm sai số đi một nửa, ta phải tăng cỡ mẫu lên **gấp 4 lần**.

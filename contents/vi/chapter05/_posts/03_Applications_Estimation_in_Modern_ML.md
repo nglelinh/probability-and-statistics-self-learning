@@ -15,7 +15,7 @@ Bài đọc tùy chọn này cho thấy những khái niệm tưởng chừng ch
 
 ---
 
-## Kiến thức cần nhớ: Bốn mối liên hệ giữa ước lượng cổ điển với Học máy hiện đại
+## Kiến thức cần nhớ: Bốn mối liên hệ giữa ước lượng cổ điển và Học máy hiện đại
 
 ![Ước lượng Tham số MLE & MAP trong Học máy Hiện đại]({{ site.baseurl }}/img/course/ch05_03_mle_map_ml.svg)
 

@@ -23,7 +23,7 @@ ANOVA là thành phần cơ bản của thiết kế thí nghiệm hiện đại
 
 1. **Chặn lạm phát sai lầm Loại I (Family-Wise Error Rate):** So sánh $$k$$ nhóm theo từng cặp tạo ra $$\binom{k}{2} = \frac{k(k-1)}{2}$$ phép thử (với $$k=6$$ đã là 15 cặp, FWER vượt 53%!). ANOVA gom tất cả về một giả thuyết không duy nhất: $$H_0: \mu_1 = \mu_2 = \cdots = \mu_k$$.
 2. **Định lý phân rã tổng bình phương (Orthogonal Decomposition):** Mọi độ lệch của quan sát $$x_{ij}$$ so với trung bình chung $$\bar{x}$$ tách thành hai vector trực giao: độ lệch *của trung bình nhóm* so với trung bình chung ($$\mathrm{SS}_{\text{Between}}$$) cộng độ lệch *của từng cá thể* so với trung bình nhóm mình ($$\mathrm{SS}_{\text{Within}}$$). Nhờ định lý Pythagoras trong không gian dữ liệu, $$\mathrm{SS}_{\text{Total}} = \mathrm{SS}_{\text{Between}} + \mathrm{SS}_{\text{Within}}$$ luôn đúng tuyệt đối!
-3. **Tỷ số Tín hiệu / Nhiễu và Ba giả định phần chính:** Khi các nhóm thực sự khác nhau, biến thiên *giữa* các nhóm sẽ trội hơn hẳn biến thiên *trong* từng nhóm. Để phân phối $$F$$ chính xác, dữ liệu cần thỏa mãn ba giả định: quan sát độc lập, phần dư xấp xỉ chuẩn (kiểm tra bằng Shapiro–Wilk), và phương sai các nhóm đồng nhất (kiểm tra bằng kiểm định Levene).
+3. **Tỷ số Tín hiệu / Nhiễu và Ba giả định chính:** Khi các nhóm thực sự khác nhau, biến thiên *giữa* các nhóm sẽ trội hơn hẳn biến thiên *trong* từng nhóm. Để phân phối $$F$$ chính xác, dữ liệu cần thỏa mãn ba giả định: quan sát độc lập, phần dư xấp xỉ chuẩn (kiểm tra bằng Shapiro–Wilk), và phương sai các nhóm đồng nhất (kiểm tra bằng kiểm định Levene).
 
 ---
 
