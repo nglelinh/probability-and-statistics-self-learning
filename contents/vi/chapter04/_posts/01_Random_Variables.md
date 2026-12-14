@@ -17,7 +17,7 @@ Bước dịch đó chính là **Biến ngẫu nhiên (Random Variable)** $$X$$.
 
 ## Kiến thức cần nhớ: Biến ngẫu nhiên, PMF, PDF và CDF là gì?
 
-Toàn bộ Chương 4 xoay quanh **bốn khái niệm phần chính** giúp ta làm việc trơn tru với cả thế giới rời rạc lẫn liên tục:
+Toàn bộ Chương 4 xoay quanh **bốn khái niệm chính** giúp ta làm việc trơn tru với cả thế giới rời rạc lẫn liên tục:
 
 1. **Biến ngẫu nhiên $$X(\omega)$$:** Liên kết chuyển biến cố trừu tượng thành số thực để có thể cộng, nhân, tính trung bình và vẽ đồ thị.
 2. **Biến rời rạc & Hàm khối xác suất (PMF — $$p(x) = P(X=x)$$):** Nhận các giá trị đếm được (0, 1, 2, …); tổng mọi xác suất $$\sum p(x) = 1$$.
