@@ -15,7 +15,7 @@ Ngày nay, **tương quan và hồi quy tuyến tính đơn giản** là thành 
 
 ---
 
-## Kiến thức cần nhớ: Bốn mảnh ghép phần chính của Tương quan và Hồi quy đơn
+## Kiến thức cần nhớ: Bốn mảnh ghép chính của Tương quan và Hồi quy đơn
 
 Trước khi chạy hồi quy trên dữ liệu thật, người làm khoa học dữ liệu cần phân biệt rạch ròi bốn khái niệm thường bị trộn lẫn:
 
