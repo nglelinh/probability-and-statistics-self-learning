@@ -20,7 +20,7 @@ Cảm giác "độ dốc cục bộ" đó chính là **đạo hàm** và phiên 
 
 ![Đạo hàm, Gradient và Tìm Cực trị Hàm Hợp lý]({{ site.baseurl }}/img/course/ch01_03_derivatives.svg)
 
-Khi chuyển từ hàm một biến $$f(x)$$ sang hàm mất mát nhiều triệu tham số $$L(\theta_1, \dots, \theta_d)$$, giải tích đa biến cung cấp đúng **bốn công cụ cốt lõi**:
+Khi chuyển từ hàm một biến $$f(x)$$ sang hàm mất mát nhiều triệu tham số $$L(\theta_1, \dots, \theta_d)$$, giải tích đa biến cung cấp đúng **bốn công cụ chính**:
 
 1. **Đạo hàm riêng & Vector Gradient ($$\nabla f$$):** Gom toàn bộ tốc độ thay đổi theo từng trục tọa độ thành một vector. Điểm quan trọng là $$\nabla f(x)$$ luôn chỉ đúng hướng làm $$f$$ **tăng nhanh nhất**, nên đi ngược hướng $$-\nabla f(x)$$ là cách xuống dốc nhanh nhất cục bộ.
 2. **Ma trận Jacobian ($$J_f$$):** Khi đầu ra cũng là một vector (ví dụ một lớp mạng nơ-ron biến $$\mathbb{R}^n \to \mathbb{R}^m$$), tập hợp mọi đạo hàm riêng tạo thành ma trận $$m\times n$$ — cho phép áp dụng **quy tắc dây chuyền** bằng phép nhân ma trận.
@@ -43,7 +43,7 @@ $$\text{Độ dốc} = \frac{y_2 - y_1}{x_2 - x_1}$$
 
 $$f'(x_0) = \lim_{x_1 \to x_0} \frac{f(x_1) - f(x_0)}{x_1 - x_0} = \lim_{\Delta x \to 0} \frac{f(x_0 + \Delta x) - f(x_0)}{\Delta x}$$
 
-Đạo hàm cho biết hàm số tăng hoặc giảm nhanh đến mức nào tại từng điểm — thông tin then chốt để tìm các điểm tối ưu, nơi tốc độ thay đổi bằng 0.
+Đạo hàm cho biết hàm số tăng hoặc giảm nhanh đến mức nào tại từng điểm — thông tin quan trọng để tìm các điểm tối ưu, nơi tốc độ thay đổi bằng 0.
 
 ### Đường đồng mức của hàm số
 

@@ -19,7 +19,7 @@ Bài học này đào sâu vào nền tảng đánh giá và kiểm chứng mô 
 
 ![Mở rộng Hồi quy: Biến giả, Tương tác & Đa cộng tuyến]({{ site.baseurl }}/img/course/ch07_03_ext_regression.svg)
 
-Để đánh giá một mô hình hồi quy đa biến một cách trưởng thành, hãy nắm chắc bốn trụ cột sau:
+Để đánh giá một mô hình hồi quy đa biến một cách trưởng thành, hãy nắm chắc bốn phần chính sau:
 
 1. **Tính tối ưu Gauss–Markov (BLUE):** Dưới 4 giả định tuyến tính, lấy mẫu ngẫu nhiên, không đa cộng tuyến hoàn toàn, và nhiễu đồng phương sai có kỳ vọng 0, OLS đạt phương sai nhỏ nhất trong mọi bộ ước lượng tuyến tính không chệch. Khi một giả định vỡ (ví dụ phương sai nhiễu thay đổi — heteroscedasticity), OLS vẫn *không chệch* nhưng không còn hiệu quả nhất và sai số chuẩn cổ điển bị sai lệch.
 2. **$$R^2$$ vs. Adjusted $$R^2$$:** $$R^2 = 1 - \mathrm{RSS}/\mathrm{TSS}$$ chỉ đo mức khớp trên dữ liệu đã thấy nên luôn ưu ái mô hình càng nhiều biến càng tốt. **Adjusted $$R^2$$** thay tổng bình phương bằng phương sai trung bình chia cho bậc tự do ($$\mathrm{RSS}/(n-p-1)$$ và $$\mathrm{TSS}/(n-1)$$) — nó chỉ tăng khi biến mới cải thiện mô hình *nhiều hơn mức may rủi ngẫu nhiên*.

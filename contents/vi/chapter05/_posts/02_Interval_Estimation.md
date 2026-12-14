@@ -17,9 +17,9 @@ Giả sử hai công ty khảo sát độc lập cùng công bố một dòng ti
 
 ## Kiến thức cần nhớ: Khoảng tin cậy đứng ở đâu trong suy diễn thống kê?
 
-Để không bao giờ diễn giải sai một khoảng tin cậy trong báo cáo hay bài báo khoa học, hãy nắm vững bốn trụ cột sau:
+Để không bao giờ diễn giải sai một khoảng tin cậy trong báo cáo hay bài báo khoa học, hãy nắm vững bốn phần chính sau:
 
-1. **Lượng xoay trục (Pivotal Quantity):** Bí quyết dựng khoảng tin cậy cổ điển là tìm một đại lượng kết hợp dữ liệu với tham số chưa biết — như $$Z = \frac{\bar{X}-\mu}{\sigma/\sqrt{n}}$$ hay $$T = \frac{\bar{X}-\mu}{S/\sqrt{n}}$$ — sao cho phân phối của nó **không phụ thuộc vào tham số ẩn**. Từ đó ta đảo bất đẳng thức để "giam" tham số vào giữa hai đầu mút ngẫu nhiên.
+1. **Lượng xoay trục (Important Quantity):** Bí quyết dựng khoảng tin cậy cổ điển là tìm một đại lượng kết hợp dữ liệu với tham số chưa biết — như $$Z = \frac{\bar{X}-\mu}{\sigma/\sqrt{n}}$$ hay $$T = \frac{\bar{X}-\mu}{S/\sqrt{n}}$$ — sao cho phân phối của nó **không phụ thuộc vào tham số ẩn**. Từ đó ta đảo bất đẳng thức để "giam" tham số vào giữa hai đầu mút ngẫu nhiên.
 2. **Phân phối Student-$$t$$ và cái giá của việc không biết $$\sigma$$:** Khi phải thay độ lệch chuẩn tổng thể $$\sigma$$ bằng độ lệch chuẩn mẫu $$S$$, ta đưa thêm một nguồn bất định mới vào mẫu số. Phân phối $$t$$ có đuôi dày hơn phân phối chuẩn (đặc biệt khi bậc tự do $$n-1$$ nhỏ) để bù đắp đúng phần bất định này.
 3. **Diễn giải tần suất (Frequentist) vs. Bayes:** Trong trường phái tần suất, tham số thật $$\theta$$ là một **hằng số cố định**, còn chiếc lưới $$[L, U]$$ mới là thứ nhảy ngẫu nhiên mỗi lần lấy mẫu. Mức 95% là tỷ lệ thành công dài hạn của *quy trình tung lưới*, không phải xác suất $$\theta$$ rơi vào một chiếc lưới đã tung xong (khái niệm đó thuộc về *khoảng khả tín — Credible Interval* trong thống kê Bayes).
 4. **Tái lấy mẫu phi tham số (Bootstrap):** Khi thống kê quan tâm là trung vị, phân vị 95%, hay hệ số AUC của mô hình học máy, không có công thức $$t$$ nào dùng được. Bootstrap dùng chính phân phối thực nghiệm của mẫu để mô phỏng hàng nghìn lần lấy mẫu lại có hoàn lại, ước lượng trực tiếp phân phối lấy mẫu mà không cần giả định phân phối chuẩn.

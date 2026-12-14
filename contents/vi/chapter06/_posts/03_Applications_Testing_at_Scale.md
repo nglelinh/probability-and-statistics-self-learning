@@ -19,7 +19,7 @@ Bài đọc tùy chọn này đưa khung kiểm định cổ điển của Chư�
 
 ![Kiểm định Giả thuyết Quy mô lớn & Bài toán Đa kiểm định]({{ site.baseurl }}/img/course/ch06_03_ab_testing.svg)
 
-Ở quy mô đại học, ta thường kiểm định 1 giả thuyết trên 1 cỡ mẫu $$n$$ ấn định trước. Khi bước vào khoa học dữ liệu và y sinh quy mô lớn, ba trụ cột mới xuất hiện:
+Ở quy mô đại học, ta thường kiểm định 1 giả thuyết trên 1 cỡ mẫu $$n$$ ấn định trước. Khi bước vào khoa học dữ liệu và y sinh quy mô lớn, ba phần chính mới xuất hiện:
 
 1. **Thử nghiệm A/B & Suy diễn hai mẫu quy mô sản phẩm:** Kiểm định chênh lệch tỷ lệ $$p_T - p_C$$ với hàng triệu lượt truy cập đòi hỏi tính lực kiểm định (power) trước khi chạy, theo dõi tỷ lệ phân bổ mẫu (SRM — Sample Ratio Mismatch), và tránh kết luận sớm trước khi hết chu kỳ tuần.
 2. **Kiểm định tuần tự (Sequential Testing) & Martingale:** Muốn được phép nhìn kết quả liên tục mỗi ngày mà không làm phình sai lầm Loại I, ta phải thay kiểm định cỡ mẫu cố định bằng các ranh giới kiểm định tuần tự (mSPRT, *always-valid p-value* và *confidence sequences*) được xây dựng từ bất đẳng thức martingale.
@@ -33,7 +33,7 @@ Các thử nghiệm có đối chứng trực tuyến (online controlled experim
 
 $$H_0: p_T = p_C \qquad \text{versus} \qquad H_1: p_T \ne p_C$$
 
-bằng một thống kê hai mẫu, thường là kiểm định $$z$$ cho hiệu hai tỷ lệ hoặc kiểm định $$t$$ cho các chỉ số liên tục. Kohavi, Tang và Xu (2020) mô tả các nền tảng thí nghiệm tại Microsoft, Google và LinkedIn, nơi mỗi hệ thống vận hành hàng chục nghìn kiểm định như vậy mỗi năm. Khung suy diễn cốt lõi chính là những gì bạn đã học; thách thức kỹ thuật nằm ở *độ tin cậy* của thí nghiệm: định nghĩa chỉ số đo lường (metric), hiện tượng can nhiễu giữa người dùng (interference), hiệu ứng kéo dài (carryover effect), và thực tế rằng một mức tăng (lift) "có ý nghĩa thống kê" 0,1% có thể mang lại giá trị hàng triệu đô-la nhưng cũng có thể chỉ bắt nguồn từ lỗi đo lường.
+bằng một thống kê hai mẫu, thường là kiểm định $$z$$ cho hiệu hai tỷ lệ hoặc kiểm định $$t$$ cho các chỉ số liên tục. Kohavi, Tang và Xu (2020) mô tả các nền tảng thí nghiệm tại Microsoft, Google và LinkedIn, nơi mỗi hệ thống vận hành hàng chục nghìn kiểm định như vậy mỗi năm. Khung suy diễn chính là những gì bạn đã học; thách thức kỹ thuật nằm ở *độ tin cậy* của thí nghiệm: định nghĩa chỉ số đo lường (metric), hiện tượng can nhiễu giữa người dùng (interference), hiệu ứng kéo dài (carryover effect), và thực tế rằng một mức tăng (lift) "có ý nghĩa thống kê" 0,1% có thể mang lại giá trị hàng triệu đô-la nhưng cũng có thể chỉ bắt nguồn từ lỗi đo lường.
 
 Kohavi, Deng và Vermeer (2022) tổng hợp các *hiểu lầm phản trực giác (intuition busters)* vẫn thường xuất hiện trong thực hành: diễn giải khoảng tin cậy 95% đã tính như xác suất 95% cho thí nghiệm hiện tại, dùng lực kiểm định hậu kiểm (post-hoc power) thay cho lực kiểm định thiết kế, loại bỏ giá trị ngoại lai sau khi đã xem kết quả, và chia lưu lượng không đều mà không hiệu chỉnh công thức phương sai. Mỗi lỗi nêu trên đều xuất phát từ việc áp dụng sai khung kiến thức Chương 06, chứ không phải do một khung lý thuyết mới.
 
@@ -184,7 +184,7 @@ Kết quả tương phản cực rõ:
 ### Giải thích: Bốn kỷ luật vàng khi chạy kiểm định ở quy mô lớn
 
 1. **Khóa cỡ mẫu trước hoặc dùng kiểm định tuần tự:** Nếu dùng $$z$$-test / $$t$$-test cổ điển, tuyệt đối không dừng sớm chỉ vì thấy $$p < 0{,}05$$ giữa chừng. Nếu cần theo dõi hàng ngày, hãy dùng *always-valid p-value*.
-2. **Chọn đúng thước đo sai lầm tổng thể:** Dùng **FWER (Bonferroni)** khi chỉ 1 kết luận sai đã gây hậu quả cực đắt (như phê duyệt thuốc hay công bố gene GWAS $$5\times 10^{-8}$$); dùng **FDR (Benjamini–Hochberg)** trong giai đoạn sàng lọc khám phá hàng trăm ý tưởng sản phẩm.
+2. **Chọn thước đo sai lầm tổng thể:** Dùng **FWER (Bonferroni)** khi chỉ 1 kết luận sai đã gây hậu quả cực đắt (như phê duyệt thuốc hay công bố gene GWAS $$5\times 10^{-8}$$); dùng **FDR (Benjamini–Hochberg)** trong giai đoạn sàng lọc khám phá hàng trăm ý tưởng sản phẩm.
 3. **Nhớ rằng nhiều chỉ số trong 1 thử nghiệm A/B cũng là đa kiểm định:** Nếu bạn đo 15 KPI cho cùng một thay đổi giao diện mà không hiệu chỉnh, xác suất ít nhất 1 KPI "xanh giả" đã vượt quá 50%.
 4. **Kiểm tra sức khỏe hạ tầng trước khi đọc p-value:** Luôn kiểm tra Sample Ratio Mismatch (tỷ lệ chia nhóm Control/Treatment có đúng 50/50 không) trước — một lỗi log dữ liệu nhỏ có thể tạo ra $$p < 10^{-10}$$ hoàn toàn giả tạo.
 

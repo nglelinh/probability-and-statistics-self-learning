@@ -21,7 +21,7 @@ The prerequisites are the required lessons on point estimation (bias, variance, 
 
 ## Key ideas: How Chapter 05 Estimators Scale to Modern ML
 
-Four classical estimation pillars map directly onto 2022–2026 production ML systems.
+Four classical estimation main parts map directly onto 2022–2026 production ML systems.
 
 ### 1. Maximum Likelihood Estimation (MLE) as Deep Learning Loss
 Minimizing cross-entropy in image classification or next-token loss in an LLM is *literally* maximizing the log-likelihood $$\sum \log p_\theta(y_i \mid x_i)$$. Scaling laws (like Chinchilla) are empirical tradeoffs between parameter dimension $$\dim(\theta)$$ and sample size $$n$$ for that exact likelihood.

@@ -17,7 +17,7 @@ This reference turns multivariable calculus from a list of formulas into a worki
 
 ## Key ideas: Where Does Multivariable Calculus Power Statistics?
 
-Three pillars connect undergraduate calculus directly to statistical estimation and machine learning.
+Three main parts connect undergraduate calculus directly to statistical estimation and machine learning.
 
 ### 1. Differential Calculus & First-Order Optimization (Gradients)
 The **gradient** $$\nabla f(\mathbf{x})$$ generalizes the single-variable derivative $$f'(x)$$ to functions of $$p$$ parameters. It points in the exact direction of steepest ascent; moving in the opposite direction ($$-\nabla f$$) is **gradient descent**, the workhorse algorithm of modern machine learning.

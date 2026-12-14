@@ -19,7 +19,7 @@ Bài học này đặt khung toán học rõ ràng cho học có giám sát: t�
 
 ![Học có Giám sát: Hồi quy (Liên tục) vs. Phân loại (Rời rạc)]({{ site.baseurl }}/img/course/ch01_04_supervised.svg)
 
-Từ góc nhìn xác suất – thống kê, **học có giám sát** giả định thế giới sinh ra các cặp dữ liệu $$(X, Y)$$ từ một phân phối ẩn chưa biết $$P(X, Y)$$, và ta cần học một hàm dự đoán $$\hat f(X)$$ từ mẫu hữu hạn $$n$$ điểm. Ngành này đứng trên **bốn trụ cột**:
+Từ cách nhìn xác suất – thống kê, **học có giám sát** giả định thế giới sinh ra các cặp dữ liệu $$(X, Y)$$ từ một phân phối ẩn chưa biết $$P(X, Y)$$, và ta cần học một hàm dự đoán $$\hat f(X)$$ từ mẫu hữu hạn $$n$$ điểm. Ngành này đứng trên **bốn phần chính**:
 
 1. **Hồi quy vs. Phân loại:** Đầu ra $$Y$$ là số liên tục (giá nhà, nhiệt độ) → Hồi quy (thường dùng mất mát bình phương MSE); đầu ra $$Y$$ là nhãn rời rạc (thư rác/thường, bệnh/khỏe) → Phân loại (dùng cross-entropy hoặc 0–1 loss).
 2. **Rủi ro thực nghiệm vs. Rủi ro kỳ vọng:** Máy tính chỉ nhìn thấy lỗi trung bình trên tập huấn luyện, trong khi mục tiêu thật là kỳ vọng lỗi trên phân phối tổng thể $$P(X, Y)$$.
@@ -104,7 +104,7 @@ $$\text{Err}_{\text{test}} = E[L(Y, f(X))]$$
 
 Đây là sai số kỳ vọng trên dữ liệu mới và là thước đo thực sự cho khả năng tổng quát hóa của mô hình.
 
-**Vấn đề cốt lõi:** Khi mô hình càng phức tạp, sai số huấn luyện luôn có xu hướng giảm, nhưng sai số kiểm tra có thể tăng lên do hiện tượng quá khớp (overfitting).
+**Vấn đề chính:** Khi mô hình càng phức tạp, sai số huấn luyện luôn có xu hướng giảm, nhưng sai số kiểm tra có thể tăng lên do hiện tượng quá khớp (overfitting).
 
 ```python
 from sklearn.linear_model import LinearRegression

@@ -174,7 +174,7 @@ Huff, D. (1954). How to Lie with Statistics. W. W. Norton & Company.
 → Cuốn kinh điển về cách thống kê có thể bị bóp méo thông qua biểu đồ, chọn mẫu, trung bình gây hiểu lầm, và cách trình bày số liệu thiếu ngữ cảnh. Rất phù hợp để dạy sinh viên đọc dữ liệu một cách hoài nghi, đặc biệt trong truyền thông, báo chí và báo cáo kinh doanh.
 
 Wheelan, C. (2013). Naked Statistics: Stripping the Dread from the Data. W. W. Norton & Company.
-→ Trình bày các khái niệm thống kê cốt lõi bằng ngôn ngữ đời thường, nhiều ví dụ thực tế (y tế, kinh tế, chính sách công). Phù hợp để xây dựng trực giác thống kê trước khi đi sâu vào mô hình và thuật toán.
+→ Trình bày các khái niệm thống kê chính bằng ngôn ngữ đời thường, nhiều ví dụ thực tế (y tế, kinh tế, chính sách công). Phù hợp để xây dựng trực giác thống kê trước khi đi sâu vào mô hình và thuật toán.
 
 Salsburg, D. (2001). The Lady Tasting Tea: How Statistics Revolutionized Science in the Twentieth Century. W. H. Freeman.
 → Cung cấp bối cảnh lịch sử và triết học của thống kê hiện đại, từ Fisher, Neyman–Pearson đến thiết kế thí nghiệm. Rất tốt để giúp sinh viên hiểu vì sao các phương pháp thống kê ra đời, chứ không chỉ cách dùng.

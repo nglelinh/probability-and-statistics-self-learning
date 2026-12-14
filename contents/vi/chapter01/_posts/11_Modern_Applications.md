@@ -11,7 +11,7 @@ lesson_type: optional
 
 Phần lớn các công thức khoảng tin cậy cổ điển đều bắt đầu bằng một câu giả định rất đẹp nhưng hiếm khi đúng ngoài đời thực: *"Giả sử sai số tuân theo phân phối chuẩn..."*. Thế nhưng khi ta đưa vào một mạng nơ-ron sâu hay một mô hình ngôn ngữ lớn (LLM) như một hộp đen khổng lồ, chẳng ai biết phân phối sai số của nó có hình thù ra sao!
 
-Đó là lý do trong giai đoạn gần đây, những ý tưởng cốt lõi của Chương 1 — tách mẫu, mô phỏng Monte Carlo và kiểm định chéo — đã lột xác thành **ba vũ khí hiện đại cực kỳ thực dụng**: **Conformal Prediction** (tạo khoảng dự đoán có bảo đảm toán học hữu hạn mẫu cho *bất kỳ* mô hình hộp đen nào), mô phỏng thống kê trong **đánh giá LLM**, và lý thuyết chính xác giải thích **Cross-Validation thực sự ước lượng đại lượng nào**.
+Đó là lý do trong giai đoạn gần đây, những ý chính của Chương 1 — tách mẫu, mô phỏng Monte Carlo và kiểm định chéo — đã lột xác thành **ba vũ khí hiện đại cực kỳ thực dụng**: **Conformal Prediction** (tạo khoảng dự đoán có bảo đảm toán học hữu hạn mẫu cho *bất kỳ* mô hình hộp đen nào), mô phỏng thống kê trong **đánh giá LLM**, và lý thuyết chính xác giải thích **Cross-Validation thực sự ước lượng đại lượng nào**.
 
 ---
 
@@ -51,7 +51,7 @@ Kết quả này không yêu cầu nhiễu tuân theo phân phối chuẩn và c
 
 ## Mô phỏng trong đánh giá mô hình ngôn ngữ lớn (LLM)
 
-Không có công thức dạng đóng nào để đo độ chính xác của một mô hình hội thoại. Liang, Bommasani, Lee và cộng sự (*Holistic Evaluation of Language Models*, [TMLR 2023](https://openreview.net/forum?id=iO4LZibEqW); [arXiv:2211.09110](https://arxiv.org/abs/2211.09110); bộ công cụ stanford-crfm/helm) xem đánh giá LLM như một thí nghiệm thống kê có thiết kế chặt chẽ: 16 kịch bản cốt lõi, 7 nhóm thước đo (accuracy, **calibration**, robustness, fairness, bias, toxicity, efficiency) áp dụng thống nhất trên 30 mô hình theo cùng một giao thức. Chính Luật số lớn ở bài mở đầu đảm bảo cho giá trị trung bình trên nhiều kịch bản có ý nghĩa thống kê, thay vì chỉ dựa vào một con số đơn lẻ như một lần rút mẫu Monte Carlo.
+Không có công thức dạng đóng nào để đo độ chính xác của một mô hình hội thoại. Liang, Bommasani, Lee và cộng sự (*Holistic Evaluation of Language Models*, [TMLR 2023](https://openreview.net/forum?id=iO4LZibEqW); [arXiv:2211.09110](https://arxiv.org/abs/2211.09110); bộ công cụ stanford-crfm/helm) xem đánh giá LLM như một thí nghiệm thống kê có thiết kế chặt chẽ: 16 kịch bản chính, 7 nhóm thước đo (accuracy, **calibration**, robustness, fairness, bias, toxicity, efficiency) áp dụng thống nhất trên 30 mô hình theo cùng một giao thức. Chính Luật số lớn ở bài mở đầu đảm bảo cho giá trị trung bình trên nhiều kịch bản có ý nghĩa thống kê, thay vì chỉ dựa vào một con số đơn lẻ như một lần rút mẫu Monte Carlo.
 
 Mức độ ưa thích của người dùng thậm chí còn khó mô hình hóa bằng giải tích hơn. Chiang, Zheng, Sheng, Angelopoulos, Li, Li, Zhu, Zhang, Jordan, Gonzalez và Stoica (*Chatbot Arena*, [ICML 2024](https://proceedings.mlr.press/v235/chiang24b.html); [arXiv:2403.04132](https://arxiv.org/abs/2403.04132)) thu thập phiếu so sánh cặp ẩn danh và ước lượng tham số năng lực Bradley–Terry $$\theta_i$$ cho từng mô hình. Với xác suất mô hình $$i$$ thắng mô hình $$j$$ là
 

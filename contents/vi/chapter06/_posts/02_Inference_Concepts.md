@@ -19,7 +19,7 @@ Chỉ cần hai dòng lệnh `LinearRegression().fit(X, y)` trong Python, máy t
 
 ![Sai lầm Loại I, Loại II và Lực Kiểm định (Power)]({{ site.baseurl }}/img/course/ch06_02_inference_concepts.svg)
 
-Khi đọc một báo cáo hồi quy tuyến tính cổ điển (OLS dưới giả định nhiễu chuẩn $$\epsilon \sim \mathcal{N}(0, \sigma^2 I)$$), mọi con số đều xoay quanh bốn trụ cột sau:
+Khi đọc một báo cáo hồi quy tuyến tính cổ điển (OLS dưới giả định nhiễu chuẩn $$\epsilon \sim \mathcal{N}(0, \sigma^2 I)$$), mọi con số đều xoay quanh bốn phần chính sau:
 
 1. **Ma trận hiệp phương sai của ước lượng hệ số:** Nhờ tính tuyến tính của $$\hat{\beta} = (X^T X)^{-1} X^T y$$, phân phối lấy mẫu của các hệ số là phân phối chuẩn đa biến với hiệp phương sai $$\sigma^2 (X^T X)^{-1}$$. Các phần tử chéo cho ta sai số chuẩn $$\mathrm{SE}(\hat{\beta}_j)$$ — thước đo độ rung lắc của từng hệ số (và khi các biến bị đa cộng tuyến, $$(X^TX)^{-1}_{jj}$$ phình to khiến $$\mathrm{SE}$$ tăng vọt!).
 2. **Kiểm định $$t$$ riêng lẻ vs. Kiểm định $$F$$ tổng thể:** Kiểm định $$t$$ hỏi *"giữ nguyên các biến khác, biến $$X_j$$ có đóng góp gì thêm không?"* ($$H_0: \beta_j = 0$$). Kiểm định $$F$$ hỏi *"cả tập $$p$$ biến cùng lúc có giải thích được gì hơn một đường ngang trung bình $$\bar{y}$$ không?"* ($$H_0: \beta_1 = \cdots = \beta_p = 0$$). Trong hồi quy đa biến có tương quan cao, hoàn toàn có thể xảy ra chuyện kiểm định $$F$$ cực kỳ có ý nghĩa nhưng từng kiểm định $$t$$ riêng lẻ lại không có ý nghĩa!
@@ -196,7 +196,7 @@ Khoảng dự báo rộng tới **$$\pm 8{,}53$$ triệu** — gần gấp **5 l
 
 1. **Nhìn cặp ($$\hat{\beta}_j$$, $$\mathrm{SE}$$) trước khi nhìn dấu sao p-value:** Khoảng tin cậy $$[0{,}731,\; 4{,}069]$$ nói cho bạn nhiều thông tin hơn hẳn dòng chữ "$$p < 0{,}01$$" — nó cho thấy tác động thật có thể khiêm tốn ở mức $$0{,}73$$ hoặc rất lớn ở mức $$4{,}07$$.
 2. **Đừng bỏ qua kiểm định $$F$$ khi có nhiều biến:** Nếu mô hình có 50 biến độc lập không liên quan gì đến $$Y$$, trung bình sẽ có 2–3 biến tình cờ đạt $$p < 0{,}05$$ ở kiểm định $$t$$ riêng lẻ. Kiểm định $$F$$ tổng thể đóng vai trò "cổng kiểm soát" đầu tiên chống lại ảo giác này.
-3. **Chọn đúng khoảng cho đúng câu hỏi nghiệp vụ:** Báo cáo *hiệu quả trung bình* của chiến dịch dài hạn dùng **Confidence Interval**; lập kế hoạch tồn kho hay ngân sách dự phòng cho *một cửa hàng / một tháng cụ thể* bắt buộc dùng **Prediction Interval**.
+3. **Chọn khoảng cho đúng câu hỏi nghiệp vụ:** Báo cáo *hiệu quả trung bình* của chiến dịch dài hạn dùng **Confidence Interval**; lập kế hoạch tồn kho hay ngân sách dự phòng cho *một cửa hàng / một tháng cụ thể* bắt buộc dùng **Prediction Interval**.
 4. **Nhớ kiểm tra giả định nhiễu:** Các công thức $$t$$ và $$F$$ trên dựa vào giả định phần dư độc lập và có phương sai không đổi (homoscedasticity). Nếu phương sai nhiễu thay đổi theo $$X$$, cần dùng sai số chuẩn bền vững (Huber–White / sandwich SE) hoặc Bootstrap.
 
 **Kiểm tra nhanh.** Trong ví dụ $$n = 22$$ ở trên, giả sử ta thu thập thêm dữ liệu lên tới $$n = 22{,}000$$ tháng (với cùng $$\hat{\sigma} = 4{,}0$$). Độ rộng của **khoảng tin cậy cho trung bình** sẽ tiến về đâu, còn độ rộng của **khoảng dự báo cho một tháng mới** sẽ tiến về xấp xỉ bao nhiêu ($$\pm ?$$)?
@@ -215,7 +215,7 @@ Khoảng dự báo rộng tới **$$\pm 8{,}53$$ triệu** — gần gấp **5 l
 
 **Bài 2:** Áp dụng hiệu chỉnh đa kiểm định (Bonferroni) khi thực hiện kiểm định đồng thời nhiều hệ số hồi quy.
 
-## Góc nhìn Bayesian trong Thử nghiệm Lâm sàng: Credible Interval vs. p-value
+## Cách nhìn Bayesian trong Thử nghiệm Lâm sàng: Credible Interval vs. p-value
 
 Theo *Giới thiệu phương pháp phân tích Bayes* (Hội Y Học TP.HCM) và John Kruschke (*Doing Bayesian Data Analysis*):
 - **Kiểm định Tần suất (p-value):** Trả lời câu hỏi đảo ngược $$P(D \mid H_0)$$ — giả sử giả thuyết vô hiệu $$H_0$$ đúng, xác suất thấy dữ liệu cực đoan như $$D$$ là bao nhiêu.

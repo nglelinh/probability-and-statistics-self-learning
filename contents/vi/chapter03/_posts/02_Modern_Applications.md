@@ -56,7 +56,7 @@ $$
 P(x_1,\ldots,x_d\mid y) = \prod_{j=1}^d P(x_j\mid y),
 $$
 
-xác suất hậu nghiệm $$P(y\mid x)$$ có thể tính nhanh chỉ bằng vài phép đếm và phép nhân. Trong thực tế, người dùng hiểu rõ giới hạn của giả thiết đơn giản hóa này: các token *không* thực sự độc lập khi biết nhãn lớp, nhưng biên quyết định thu được vẫn đủ hiệu quả cho nhiều bài toán. Khi Transformer vượt trội hơn Naive Bayes, nguyên nhân cốt lõi là nó mô hình hóa được sự phụ thuộc có điều kiện $$P(x_j\mid x_{-j},y)$$ thay vì giả định $$P(x_j\mid y)$$ độc lập — tức vẫn nằm trong khung khái niệm về tính độc lập của chương này.
+xác suất hậu nghiệm $$P(y\mid x)$$ có thể tính nhanh chỉ bằng vài phép đếm và phép nhân. Trong thực tế, người dùng hiểu rõ giới hạn của giả thiết đơn giản hóa này: các token *không* thực sự độc lập khi biết nhãn lớp, nhưng biên quyết định thu được vẫn đủ hiệu quả cho nhiều bài toán. Khi Transformer vượt trội hơn Naive Bayes, nguyên nhân chính là nó mô hình hóa được sự phụ thuộc có điều kiện $$P(x_j\mid x_{-j},y)$$ thay vì giả định $$P(x_j\mid y)$$ độc lập — tức vẫn nằm trong khung khái niệm về tính độc lập của chương này.
 
 ## Nhập môn đồ thị nhân quả: $$P(Y\mid X)$$ khác $$P(Y\mid \mathrm{do}(X))$$
 

@@ -15,7 +15,7 @@ Hãy tưởng tượng bạn xây mô hình dự đoán giá nhà bằng OLS và
 
 ---
 
-## Kiến thức cần nhớ: Bốn góc nhìn giúp hiểu thấu Ridge, Lasso và Elastic Net
+## Kiến thức cần nhớ: Bốn cách nhìn giúp hiểu thấu Ridge, Lasso và Elastic Net
 
 ![Điều chuẩn Lasso 2D (2D Fused Lasso)]({{ site.baseurl }}/img/chapter_img/chapter01/2d_fused_lasso.png)
 
@@ -376,7 +376,7 @@ Với hàm mục tiêu chuẩn hóa $$\frac{1}{2}\|\mathbf{y} - \mathbf{X}\bolds
 
 Chỉ một dòng phép trừ đã lột tả trọn vẹn sự khác biệt: **Ridge co theo tỷ lệ** (chia cho $$1+\lambda$$), còn **Lasso trừ đi một lượng cố định $$\lambda$$ và cắt phẳng về 0** mọi hệ số yếu hơn ngưỡng $$\lambda$$!
 
-### Giải thích: Bốn câu hỏi giúp chọn đúng giữa OLS, Ridge, Lasso và Elastic Net
+### Giải thích: Bốn câu hỏi giúp chọn giữa OLS, Ridge, Lasso và Elastic Net
 
 1. **Đã chuẩn hóa đặc trưng chưa?** Nếu biến $$X_1$$ đo bằng km còn $$X_2$$ đo bằng mét, hệ số $$\beta_1$$ sẽ lớn gấp 1.000 lần $$\beta_2$$ và bị Ridge/Lasso phạt oan nặng gấp triệu lần. Luôn đưa bước `StandardScaler` vào bên trong *Pipeline* (chỉ fit trên tập train!).
 2. **Bài toán của bạn là *thưa* (sparse) hay *dày* (dense)?** Nếu tin rằng chỉ có một nhóm nhỏ đặc trưng thực sự quan trọng trong hàng trăm biến (ví dụ chọn gene), dùng **Lasso**. Nếu hầu hết các biến đều đóng góp một chút và có tương quan chặt với nhau, **Ridge** thường dự báo tốt hơn.

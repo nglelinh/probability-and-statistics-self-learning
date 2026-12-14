@@ -11,7 +11,7 @@ lesson_type: optional
 
 Tại một công ty SaaS, hai nhóm sản phẩm cùng triển khai thử nghiệm trong tháng này: nhóm Thiết kế thử hai mẫu nút thanh toán (**Cũ** vs. **Mới**), còn nhóm Kinh doanh thử nghiệm đồng thời trên hai phân khúc gói cước (**Cơ bản** vs. **Cao cấp**). Nếu tách rời hai báo cáo, con số trung bình gộp cho thấy nút Mới giúp tăng tỷ lệ chuyển đổi thêm **+2 điểm phần trăm** — cả công ty vui mừng bấm nút triển khai cho toàn bộ khách hàng. Một tháng sau, doanh thu từ tệp khách hàng Cao cấp bất ngờ lao dốc! Nguyên nhân? Nút Mới thực sự kéo khách hàng Cơ bản tăng vọt **+6%**, nhưng lại làm khách hàng Cao cấp giảm **-2%** — một **hiệu ứng tương tác (interaction effect)** bị xóa sạch khi nhìn trung bình gộp!
 
-Bài đọc tùy chọn này khép lại Chương 08 bằng cách đưa ANOVA cổ điển bước vào môi trường thí nghiệm sản phẩm hiện đại (2022–2026): cách xem **thí nghiệm A/B/n** là ANOVA một yếu tố, **triển khai giai thừa (factorial launch)** là ANOVA hai chiều có tương tác, và góc nhìn của Andrew Gelman (2005) khi nâng cấp bảng ANOVA thành **mô hình hỗn hợp (mixed-effects)** cho dữ liệu lồng theo người dùng.
+Bài đọc tùy chọn này khép lại Chương 08 bằng cách đưa ANOVA cổ điển bước vào môi trường thí nghiệm sản phẩm hiện đại (2022–2026): cách xem **thí nghiệm A/B/n** là ANOVA một yếu tố, **triển khai giai thừa (factorial launch)** là ANOVA hai chiều có tương tác, và cách nhìn của Andrew Gelman (2005) khi nâng cấp bảng ANOVA thành **mô hình hỗn hợp (mixed-effects)** cho dữ liệu lồng theo người dùng.
 
 ---
 
@@ -19,7 +19,7 @@ Bài đọc tùy chọn này khép lại Chương 08 bằng cách đưa ANOVA c�
 
 ![ANOVA Hiện đại trong Thiết kế Thực nghiệm (DOE) & ML]({{ site.baseurl }}/img/course/ch08_03_modern_anova.svg)
 
-Khi bước từ phòng thí nghiệm nông nghiệp của Fisher sang nền tảng thử nghiệm trực tuyến quy mô triệu người dùng, ANOVA mở rộng theo ba trụ cột sau:
+Khi bước từ phòng thí nghiệm nông nghiệp của Fisher sang nền tảng thử nghiệm trực tuyến quy mô triệu người dùng, ANOVA mở rộng theo ba phần chính sau:
 
 1. **Thử nghiệm A/B/n = ANOVA Một Yếu Tố + Lựa chọn Hậu kiểm phù hợp:** So sánh đồng thời 1 bản gốc với $$k-1$$ biến thể đòi hỏi kiểm soát sai lầm tổng thể. Tùy mục tiêu, ta chọn **Dunnett** (chỉ so các biến thể với bản gốc), **Tukey HSD** (so mọi cặp, kiểm soát FWER), hoặc **Benjamini–Hochberg** (khi số biến thể rất lớn và ưu tiên kiểm soát FDR).
 2. **Thiết kế Giai thừa (Factorial Design) = ANOVA Hai Chiều:** Thay vì chạy tuần tự từng thí nghiệm (tốn gấp đôi thời gian và mù trước tương tác), thiết kế giai thừa phân bổ ngẫu nhiên người dùng vào mọi tổ hợp $$(A_i, B_j)$$ — vừa đo được **hiệu ứng chính (main effect)** của từng yếu tố, vừa đo chính xác **hiệu ứng tương tác** $$A \times B$$.
@@ -27,7 +27,7 @@ Khi bước từ phòng thí nghiệm nông nghiệp của Fisher sang nền t�
 
 ---
 
-## Thí Nghiệm A/B/n Dưới Góc Nhìn ANOVA Một Yếu Tố
+## Thí Nghiệm A/B/n Dưới Cách nhìn ANOVA Một Yếu Tố
 
 Một nền tảng thử nghiệm ba mẫu nút thanh toán không phải đang chạy hai kiểm định A/B rời rạc, mà đang so sánh đồng thời $$k \ge 3$$ trung bình. Mô hình chuẩn cho bài toán này là thiết kế ANOVA một yếu tố:
 
@@ -194,7 +194,7 @@ Vì hai hiệu ứng ngược dấu nhau ($$+6\%$$ và $$-2\%$$ — gọi là **
 
 **Bài 3 (tính toán).** Xây dựng dữ liệu theo thiết kế giai thừa hai chiều sao cho mô hình xếp hạng mới chỉ mang lại lợi ích khi kết hợp với bố cục mới (tương tác thuần). Chứng minh rằng hai kiểm định A/B tách rời đều có thể không có ý nghĩa thống kê, trong khi `two_way_anova_table` phát hiện được hiệu ứng tương tác.
 
-**Bài 4 (mở).** Chọn một bộ dữ liệu thí nghiệm đa nhóm công khai hoặc nghiên cứu UX có đo lặp. Thực hiện: (i) ANOVA một yếu tố trên dữ liệu tổng hợp cấp người dùng, (ii) ANOVA trên dữ liệu sự kiện thô, và (iii) mô hình hỗn hợp có hệ số chặn ngẫu nhiên theo người dùng. Đối chiếu và giải thích sự khác biệt giữa ba giá trị $$p$$ dựa trên góc nhìn thành phần phương sai.
+**Bài 4 (mở).** Chọn một bộ dữ liệu thí nghiệm đa nhóm công khai hoặc nghiên cứu UX có đo lặp. Thực hiện: (i) ANOVA một yếu tố trên dữ liệu tổng hợp cấp người dùng, (ii) ANOVA trên dữ liệu sự kiện thô, và (iii) mô hình hỗn hợp có hệ số chặn ngẫu nhiên theo người dùng. Đối chiếu và giải thích sự khác biệt giữa ba giá trị $$p$$ dựa trên cách nhìn thành phần phương sai.
 
 ## Tài liệu tham khảo
 

@@ -58,7 +58,7 @@ thì
 
 $$\lvert f(x) - f(y) \rvert < \varepsilon$$
 
-**Điểm khác biệt cốt lõi** so với tính liên tục theo điểm nằm ở thứ tự lượng từ: với tính liên tục **đều**, $$\delta$$ chỉ phụ thuộc vào $$\varepsilon$$ và dùng chung cho mọi cặp điểm $$x, y$$ trên toàn miền xác định $$A$$.
+**Điểm khác biệt chính** so với tính liên tục theo điểm nằm ở thứ tự lượng từ: với tính liên tục **đều**, $$\delta$$ chỉ phụ thuộc vào $$\varepsilon$$ và dùng chung cho mọi cặp điểm $$x, y$$ trên toàn miền xác định $$A$$.
 
 ### Định nghĩa tính liên tục Lipschitz
 

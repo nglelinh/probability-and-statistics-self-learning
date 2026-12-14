@@ -95,7 +95,7 @@ Chẳng hạn, mức tương quan 0,7 giúp giảm gần một nửa phương sa
 
 Lin (2013) chuẩn hóa khuyến nghị về mô hình OLS có tương tác đầy đủ: đưa vào mô hình cả biến xử lý, hiệp biến đã căn giữa *và* số hạng tương tác giữa xử lý với hiệp biến, kết hợp sai số chuẩn bền vững với phương sai thay đổi (sandwich standard errors). Reluga, Ye và Zhao (2022) phân tích thống nhất các ước lượng ANOVA (hiệu trung bình), ANCOVA và mô hình tương tác đầy đủ ("ANHECOVA"), khẳng định lại kết quả rằng ANCOVA *không* luôn có phương sai nhỏ hơn hiệu trung bình thô, trong khi ước lượng có tương tác đảm bảo cải thiện (hoặc ít nhất không kém hơn) về mặt tiệm cận dưới ngẫu nhiên hóa hoàn toàn.
 
-Mười năm sau bài báo gốc, Deng và đồng tác giả (2023) nhìn lại CUPED và đề xuất góc nhìn bổ trợ (*augmentation*) bao quát cả các chỉ số dạng tỷ lệ (ratio metrics) và — với điều kiện thận trọng — các hiệp biến thu thập trong thí nghiệm. Các nghiên cứu giai đoạn 2022–2024 (như CUPAC, CUPED kết hợp học máy, hay hiệu chỉnh phi tuyến dùng cross-fitting) đều kế thừa cùng nguyên lý của Chương 07 bằng cách dùng các mô hình linh hoạt hơn để ước lượng $$E[Y \mid X]$$.
+Mười năm sau bài báo gốc, Deng và đồng tác giả (2023) nhìn lại CUPED và đề xuất cách nhìn bổ trợ (*augmentation*) bao quát cả các chỉ số dạng tỷ lệ (ratio metrics) và — với điều kiện thận trọng — các hiệp biến thu thập trong thí nghiệm. Các nghiên cứu giai đoạn 2022–2024 (như CUPAC, CUPED kết hợp học máy, hay hiệu chỉnh phi tuyến dùng cross-fitting) đều kế thừa cùng nguyên lý của Chương 07 bằng cách dùng các mô hình linh hoạt hơn để ước lượng $$E[Y \mid X]$$.
 
 ```python
 import numpy as np

@@ -15,12 +15,12 @@ Bài học bất hủ ấy khẳng định: **đừng bao giờ tin các con s�
 
 ![Trực quan hóa Dữ liệu Khám phá (EDA)]({{ site.baseurl }}/img/course/ch02_03_dataviz.svg)
 
-Chọn đúng biểu đồ là một quyết định toán học gắn liền với kiểu dữ liệu và câu hỏi phân tích, gồm **bốn trụ cột**:
+Chọn biểu đồ là một quyết định toán học gắn liền với kiểu dữ liệu và câu hỏi phân tích, gồm **bốn phần chính**:
 
 1. **Phân phối 1 biến (Distribution):** Histogram, KDE (mật độ trơn) và Boxplot — cho thấy đỉnh phân phối (một đỉnh hay hai đỉnh?), độ lệch và các điểm ngoại lai theo quy tắc $$1.5 \times \mathrm{IQR}$$.
 2. **Quan hệ giữa 2+ biến (Relationships):** Biểu đồ phân tán (Scatter plot) phát hiện quan hệ phi tuyến; biểu đồ đường (Line chart) cho chuỗi thời gian; Heatmap cho ma trận tương quan.
 3. **So sánh theo nhóm (Comparison):** Bar chart và Violin/Boxplot nhóm giúp đối chiếu nhanh phân phối giữa các phân khúc.
-4. **Độ trung thực thị giác (Visual Integrity):** Hiểu **Hệ số nói dối (Lie Factor)** của Edward Tufte để không bị đánh lừa bởi trục tung bị cắt ngang, biểu đồ 3D méo góc nhìn hay quy mô diện tích sai tỷ lệ.
+4. **Độ trung thực thị giác (Visual Integrity):** Hiểu **Hệ số nói dối (Lie Factor)** của Edward Tufte để không bị đánh lừa bởi trục tung bị cắt ngang, biểu đồ 3D méo cách nhìn hay quy mô diện tích sai tỷ lệ.
 
 ---
 
@@ -43,7 +43,7 @@ Các chỉ số tóm tắt như trung bình cộng hay phương sai cung cấp c
 
 Trực quan hóa giúp ta quan sát trực tiếp hình dạng dữ liệu, phát hiện xu hướng, quy luật (patterns) và các điểm bất thường mà con số tóm tắt đơn lẻ dễ bỏ sót.
 
-## 4. Các khái niệm cốt lõi và các loại biểu đồ cơ bản
+## 4. Các khái niệm chính và các loại biểu đồ cơ bản
 
 ### 4.1 Biểu đồ phân phối (Distribution)
 

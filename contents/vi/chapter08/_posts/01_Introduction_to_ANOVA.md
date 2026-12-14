@@ -19,11 +19,11 @@ Một công ty thương mại điện tử muốn so sánh tốc độ chuyển 
 
 ![Ý tưởng ANOVA: Phân rã Phương sai Tổng (SST = SSB + SSW)]({{ site.baseurl }}/img/course/ch08_01_anova_intro.svg)
 
-ANOVA là viên gạch nền tảng của thiết kế thí nghiệm hiện đại, kết nối ba khái niệm cốt lõi bạn đã học ở các chương trước:
+ANOVA là thành phần cơ bản của thiết kế thí nghiệm hiện đại, kết nối ba khái niệm chính bạn đã học ở các chương trước:
 
 1. **Chặn lạm phát sai lầm Loại I (Family-Wise Error Rate):** So sánh $$k$$ nhóm theo từng cặp tạo ra $$\binom{k}{2} = \frac{k(k-1)}{2}$$ phép thử (với $$k=6$$ đã là 15 cặp, FWER vượt 53%!). ANOVA gom tất cả về một giả thuyết không duy nhất: $$H_0: \mu_1 = \mu_2 = \cdots = \mu_k$$.
 2. **Định lý phân rã tổng bình phương (Orthogonal Decomposition):** Mọi độ lệch của quan sát $$x_{ij}$$ so với trung bình chung $$\bar{x}$$ tách thành hai vector trực giao: độ lệch *của trung bình nhóm* so với trung bình chung ($$\mathrm{SS}_{\text{Between}}$$) cộng độ lệch *của từng cá thể* so với trung bình nhóm mình ($$\mathrm{SS}_{\text{Within}}$$). Nhờ định lý Pythagoras trong không gian dữ liệu, $$\mathrm{SS}_{\text{Total}} = \mathrm{SS}_{\text{Between}} + \mathrm{SS}_{\text{Within}}$$ luôn đúng tuyệt đối!
-3. **Tỷ số Tín hiệu / Nhiễu và Ba giả định trụ cột:** Khi các nhóm thực sự khác nhau, biến thiên *giữa* các nhóm sẽ trội hơn hẳn biến thiên *trong* từng nhóm. Để phân phối $$F$$ chính xác, dữ liệu cần thỏa mãn ba giả định: quan sát độc lập, phần dư xấp xỉ chuẩn (kiểm tra bằng Shapiro–Wilk), và phương sai các nhóm đồng nhất (kiểm tra bằng kiểm định Levene).
+3. **Tỷ số Tín hiệu / Nhiễu và Ba giả định phần chính:** Khi các nhóm thực sự khác nhau, biến thiên *giữa* các nhóm sẽ trội hơn hẳn biến thiên *trong* từng nhóm. Để phân phối $$F$$ chính xác, dữ liệu cần thỏa mãn ba giả định: quan sát độc lập, phần dư xấp xỉ chuẩn (kiểm tra bằng Shapiro–Wilk), và phương sai các nhóm đồng nhất (kiểm tra bằng kiểm định Levene).
 
 ---
 
@@ -49,7 +49,7 @@ Vì sao ta không đơn giản chạy 10 kiểm định $$t$$ riêng lẻ? Ở m
 
 Tên gọi "Phân tích phương sai" nghe có vẻ đối lập với mục tiêu "so sánh trung bình", và phần lý thuyết dưới đây sẽ làm rõ mối liên hệ đó.
 
-## 4. Các Khái Niệm Cốt Lõi và Lý Thuyết
+## 4. Các Khái Niệm Chính và Lý Thuyết
 
 ### 4.1 Vì Sao "Phân Tích Phương Sai" Lại Dùng Để So Sánh Trung Bình?
 
@@ -61,7 +61,7 @@ Tên gọi "Phân tích phương sai" nghe có vẻ đối lập với mục ti�
 
 Video dài khoảng 3 phút 05 giây (có nhạc nền nhẹ): khi 3 nhóm tách dần khỏi nhau trong lúc độ phân tán nội bộ MS_Within giữ nguyên, tỉ số F = MS_Between / MS_Within tăng vọt vượt ngưỡng bác bỏ H₀.
 
-Ý tưởng cốt lõi của ANOVA là đối chiếu **hai nguồn biến động**:
+Ý chính của ANOVA là đối chiếu **hai nguồn biến động**:
 1.  **Biến động GIỮA các nhóm (Between-Group Variability):** Phản ánh sự khác biệt giữa trung bình các loại phân bón (tín hiệu — Signal).
 2.  **Biến động TRONG các nhóm (Within-Group Variability):** Phản ánh nhiễu ngẫu nhiên, sai số đo đạc và sự khác biệt giữa các cá thể trong cùng một nhóm (nhiễu — Noise).
 
@@ -166,7 +166,7 @@ Trung bình tổng thể (Grand Mean): $$\bar{x} = \frac{4 + 7 + 10}{3} = 7$$. B
 
 Kiểm tra cộng lại: **$$54 + 24 = 78$$ — chính xác tuyệt đối!** Tỷ lệ phương sai giải thích được bởi sự khác biệt giữa các nhóm (còn gọi là $$\eta^2$$, hệt như $$R^2$$ trong hồi quy) là $$54/78 \approx 69{,}2\%$$!
 
-### Giải thích: Bốn điều cốt lõi để hiểu sâu bản chất ANOVA
+### Giải thích: Bốn điều chính để hiểu sâu bản chất ANOVA
 
 1. **Tại sao "phân tích phương sai" lại kiểm định được "trung bình"?** Vì nếu trung bình các nhóm tách xa nhau, các điểm trung bình nhóm $$\bar{x}_j$$ sẽ trải rộng ra quanh $$\bar{x}$$, làm $$\mathrm{SS}_{\text{Between}}$$ phình to vượt trội so với nhiễu nội bộ $$\mathrm{SS}_{\text{Within}}$$.
 2. **ANOVA thực chất là trường hợp đặc biệt của Hồi quy Tuyến tính:** Nếu bạn mã hóa tên nhóm (A, B, C) thành biến giả (dummy variables) rồi chạy OLS, kiểm định $$F$$ tổng thể của hồi quy cho ra **chính xác cùng một con số $$F$$ và $$p$$-value** như ANOVA một yếu tố!

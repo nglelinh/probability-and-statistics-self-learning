@@ -11,7 +11,7 @@ lesson_type: required
 
 Khi mới mở sách giáo khoa xác suất, nhiều người thấy choáng ngợp trước một "rừng" tên gọi: Bernoulli, Nhị thức, Poisson, Hình học, Đều, Mũ, Chuẩn… cùng hàng tá công thức hàm mật độ phức tạp. Bí quyết để không bao giờ phải học vẹt chúng là: **mỗi phân phối xác suất thực chất chỉ là một câu chuyện kể về cách tự nhiên sinh ra sự ngẫu nhiên**.
 
-Tung một đồng xu có tỷ lệ thành công $$p$$ là Bernoulli; đếm số lần ngửa trong $$n$$ lần tung là Nhị thức; đếm số email đến trong một giờ là Poisson; đo thời gian ngồi chờ tới chiếc email kế tiếp là phân phối Mũ; và cộng dồn vô số tác động nhỏ độc lập lại luôn dẫn về chiếc chuông phân phối Chuẩn. Nắm được "gia phả" kể chuyện này, bạn sẽ chọn đúng mô hình chỉ trong vài giây.
+Tung một đồng xu có tỷ lệ thành công $$p$$ là Bernoulli; đếm số lần ngửa trong $$n$$ lần tung là Nhị thức; đếm số email đến trong một giờ là Poisson; đo thời gian ngồi chờ tới chiếc email kế tiếp là phân phối Mũ; và cộng dồn vô số tác động nhỏ độc lập lại luôn dẫn về chiếc chuông phân phối Chuẩn. Nắm được "gia phả" kể chuyện này, bạn sẽ chọn mô hình chỉ trong vài giây.
 
 ---
 
@@ -434,7 +434,7 @@ def demonstrate_distribution_relationships():
 
 ### Giải thích: tự tay kiểm tra xấp xỉ Nhị thức → Poisson và tính chất "không nhớ" của phân phối Mũ
 
-1. **Kiểm tra cầu nối Nhị thức → Poisson bằng số cụ thể:**
+1. **Kiểm tra liên kết Nhị thức → Poisson bằng số cụ thể:**
    Một dây chuyền sản xuất $$n = 100$$ vi mạch mỗi giờ, xác suất mỗi chip lỗi là $$p = 0.02$$ (kỳ vọng số chip lỗi $$\lambda = np = 2$$). Tính xác suất **không có chip nào lỗi** ($$X = 0$$):
    - **Công thức Nhị thức chính xác:**
      $$P_{\text{Bin}}(X = 0) = \binom{100}{0}(0.02)^0(0.98)^{100} = 0.98^{100} \approx 0.1326.$$

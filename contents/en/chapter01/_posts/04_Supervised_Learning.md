@@ -17,7 +17,7 @@ Those two students are the living faces of **underfitting (high bias)** and **ov
 
 ## Key ideas: What Fields Sit Behind Supervised Learning?
 
-Supervised learning is not merely software engineering—it rests on three mathematical pillars.
+Supervised learning is not merely software engineering—it rests on three mathematical main parts.
 
 ### 1. Statistical Decision Theory (Loss & Risk)
 Given random inputs $$X$$ and target $$Y$$ drawn from an unknown joint distribution $$P(X,Y)$$, **decision theory** defines a **loss function** $$L(Y, f(X))$$ measuring the cost of a wrong prediction and seeks the predictor $$f^*$$ that minimizes **expected risk** $$R(f) = \mathbb{E}[L(Y, f(X))]$$. Under squared error, the theoretical ideal predictor is the conditional expectation $$f^*(x) = \mathbb{E}[Y \mid X = x]$$.

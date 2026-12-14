@@ -19,7 +19,7 @@ lesson_type: required
 
 ![Kiểm chứng Chéo k-Fold (k-Fold Cross-Validation)]({{ site.baseurl }}/img/course/ch01_06_cross_val.svg)
 
-Các kỹ thuật lấy mẫu lại trong bài này xoay quanh **ba trụ cột thực hành** mà mọi nhà khoa học dữ liệu đều dùng hằng ngày:
+Các kỹ thuật lấy mẫu lại trong bài này xoay quanh **ba phần chính thực hành** mà mọi nhà khoa học dữ liệu đều dùng hằng ngày:
 
 1. **K-Fold & Stratified K-Fold Cross-Validation:** Chia dữ liệu thành $$K$$ phần bằng nhau (thường $$K = 5$$ hoặc $$10$$), lần lượt giữ 1 phần làm tập kiểm định và huấn luyện trên $$K-1$$ phần còn lại. Với dữ liệu phân loại mất cân bằng, *Stratified K-Fold* giữ nguyên tỷ lệ nhãn ở từng fold.
 2. **Leave-One-Out CV (LOOCV — $$K = n$$):** Mỗi lần bỏ ra đúng 1 điểm để kiểm tra. Độ chệch cực nhỏ vì dùng gần như toàn bộ dữ liệu để học, nhưng chi phí tính toán lớn và các tập huấn luyện trùng nhau tới $$n-2$$ điểm nên phương sai ước lượng có thể cao.
@@ -354,7 +354,7 @@ def bootstrap_error_estimation(n_bootstrap=100):
 
 ### Giải thích: tự tay tính 3-Fold CV và chứng minh quy luật $$36.8\%$$ Out-of-Bag của Bootstrap
 
-Hãy tự kiểm chứng hai con số cốt lõi nhất của bài học chỉ bằng vài dòng số học:
+Hãy tự kiểm chứng hai con số chính nhất của bài học chỉ bằng vài dòng số học:
 
 1. **Tính tay điểm 3-Fold Cross-Validation và độ bất định:**
    Giả sử bạn chia 60 điểm dữ liệu thành $$K = 3$$ fold (mỗi fold 20 điểm) và đo được sai số MSE trên 3 lần kiểm định lần lượt là $$e_1 = 0.40,\ e_2 = 0.60,\ e_3 = 0.50$$.

@@ -43,7 +43,7 @@ Hãy xét một tình huống quen thuộc trong thương mại điện tử: b�
 
 Nếu tính trung bình cộng của "hạng thẻ thành viên", kết quả sẽ không có ý nghĩa vì đây là dữ liệu định tính có thứ bậc, không phải đại lượng số học. Ngược lại, tính trung bình của "thu nhập" lại hoàn toàn hợp lý. Xác định đúng **loại dữ liệu** là bước nền tảng để chọn phương pháp thống kê và thuật toán học máy phù hợp; sai sót ngay từ bước này sẽ dẫn đến kết quả phân tích sai lệch ("Garbage In, Garbage Out").
 
-## 4. Các khái niệm cốt lõi và lý thuyết
+## 4. Các khái niệm chính và lý thuyết
 
 ### 4.1 Phân loại dữ liệu (Data Types)
 

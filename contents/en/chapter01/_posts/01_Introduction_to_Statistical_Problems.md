@@ -17,10 +17,10 @@ The goal of this opening lesson is not to hand you a stack of formulas to memori
 
 ## Key ideas: What Fields Sit Behind Computational Statistics?
 
-Before diving into code, it helps to see the three pillars of probability and statistics that make computational thinking work.
+Before diving into code, it helps to see the three main parts of probability and statistics that make computational thinking work.
 
 ### 1. Probability Theory and Limit Theorems
-**Probability theory** models random experiments using random variables, distributions, expectations $$\mu = \mathbb{E}[X]$$, and variances $$\sigma^2 = \operatorname{Var}(X)$$. Two cornerstone theorems bridge single random draws and reliable long-run behavior: the **Law of Large Numbers (LLN)** (sample averages converge to the true mean) and the **Central Limit Theorem (CLT)** (sample averages fluctuate around the true mean like a bell curve of width $$\sigma/\sqrt{n}$$).
+**Probability theory** models random experiments using random variables, distributions, expectations $$\mu = \mathbb{E}[X]$$, and variances $$\sigma^2 = \operatorname{Var}(X)$$. Two basis theorems bridge single random draws and reliable long-run behavior: the **Law of Large Numbers (LLN)** (sample averages converge to the true mean) and the **Central Limit Theorem (CLT)** (sample averages fluctuate around the true mean like a bell curve of width $$\sigma/\sqrt{n}$$).
 - **Core questions:** How fast does an empirical average approach the true expectation? How many trials $$n$$ do we need to guarantee a given margin of error?
 - **Real-world reach:** Insurance pricing, reliability engineering, clinical-trial sample-size planning, and polling accuracy.
 
@@ -61,7 +61,7 @@ What makes this mathematically legitimate is the **Law of Large Numbers**. As th
 
 $$\lim_{n \to \infty} P\left( \left| \bar{X}_n - \mu \right| < \varepsilon \right) = 1$$
 
-On a computer, $$n$$ is simply the number of loop iterations you can afford—and crucially, the **standard error** of your Monte Carlo estimate shrinks as
+On a computer, $$n$$ is simply the number of loop iterations you can afford—and importantly, the **standard error** of your Monte Carlo estimate shrinks as
 
 $$\operatorname{SE}(\hat{p}_n) = \sqrt{\frac{p(1-p)}{n}} \le \frac{1}{2\sqrt{n}}.$$
 
@@ -139,7 +139,7 @@ Plug in three simulation budgets:
 - $$n = 10{,}000$$ darts: $$\operatorname{SE}(\hat{\pi}) \approx 0.0164$$ (about 2 digits: $$3.14 \pm 0.03$$).
 - $$n = 1{,}000{,}000$$ darts: $$\operatorname{SE}(\hat{\pi}) \approx 0.00164$$ (about 3 digits: $$3.142 \pm 0.003$$).
 
-**Crucial scaling law:** To gain **one extra decimal digit** of accuracy (cutting error by $$10\times$$), naive Monte Carlo requires **$$100\times$$ as many simulations**! That universal $$1/\sqrt{n}$$ tax is the reason entire subfields of statistics (importance sampling, control variates, quasi-Monte Carlo) exist to shrink the numerator $$\sigma$$.
+**Important scaling law:** To gain **one extra decimal digit** of accuracy (cutting error by $$10\times$$), naive Monte Carlo requires **$$100\times$$ as many simulations**! That universal $$1/\sqrt{n}$$ tax is the reason entire subfields of statistics (importance sampling, control variates, quasi-Monte Carlo) exist to shrink the numerator $$\sigma$$.
 
 ---
 
@@ -156,7 +156,7 @@ $$P(|\bar{X}_n - \mu| \ge \varepsilon) \le \frac{\sigma^2}{n\varepsilon^2} \xrig
 That two-line proof *is* the Weak Law of Large Numbers: averaging cancels independent random noise at rate $$\sigma/\sqrt{n}$$.
 
 #### Step 3: Why dimension $$d$$ disappears from the convergence rate
-If you approximate a $$d$$-dimensional integral using a deterministic grid of 10 points per axis, you need $$10^d$$ grid points—impossible when $$d = 50$$ stocks! Monte Carlo’s convergence rate $$\sigma/\sqrt{n}$$ has **no $$d$$ in the exponent**. That dimension-independence is the superpower that lets computational statistics conquer high-dimensional finance, physics, and Bayesian inference.
+If you approximate a $$d$$-dimensional integral using a deterministic grid of 10 points per axis, you need $$10^d$$ grid points—impossible when $$d = 50$$ stocks! Monte Carlo’s convergence rate $$\sigma/\sqrt{n}$$ has **no $$d$$ in the exponent**. That dimension-independence is the strength that lets computational statistics conquer high-dimensional finance, physics, and Bayesian inference.
 
 #### Step 4: Respect the two hidden failure modes
 Monte Carlo is not magic. First, it can only be as honest as your **data-generating model** (garbage assumptions in → precise garbage out). Second, for **rare events** (say $$p = 10^{-8}$$), naive simulation might see zero hits in a million runs—demanding smarter techniques like importance sampling rather than brute-force loops.

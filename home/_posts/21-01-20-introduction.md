@@ -17,7 +17,7 @@ Khóa học **Xác suất và Thống kê Tính toán** này đi theo một hư�
 
 $$\mathbb{E}\!\left[\bigl(Y - \hat{f}(X)\bigr)^2\right] = \operatorname{Bias}^2\!\bigl(\hat{f}(X)\bigr) + \operatorname{Var}\!\bigl(\hat{f}(X)\bigr) + \sigma_\varepsilon^2$$
 
-*Hiểu trực quan:* Mọi bài toán học từ dữ liệu hữu hạn đều đi trên một sợi dây cân bằng: nếu chọn mô hình quá cứng nhắc, ước lượng sẽ luôn bắn lệch khỏi quy luật thật (*độ chệch cao — underfitting*); nhưng nếu chiều theo từng điểm dữ liệu một cách quá linh hoạt, mô hình sẽ học thuộc cả nhiễu ngẫu nhiên và dao động dữ dội mỗi khi thu thập bộ mẫu mới (*phương sai cao — overfitting*). Hiểu rõ cơ chế này là chìa khóa thống nhất ước lượng điểm/khoảng, kiểm định giả thuyết, kiểm định chéo (*Cross-Validation*), tiêu chuẩn thông tin AIC/BIC và các phương pháp học thống kê hiện đại.
+*Hiểu trực quan:* Mọi bài toán học từ dữ liệu hữu hạn đều đi trên một sợi dây cân bằng: nếu chọn mô hình quá cứng nhắc, ước lượng sẽ luôn bắn lệch khỏi quy luật thật (*độ chệch cao — underfitting*); nhưng nếu chiều theo từng điểm dữ liệu một cách quá linh hoạt, mô hình sẽ học thuộc cả nhiễu ngẫu nhiên và dao động dữ dội mỗi khi thu thập bộ mẫu mới (*phương sai cao — overfitting*). Hiểu rõ cơ chế này là điều quan trọng thống nhất ước lượng điểm/khoảng, kiểm định giả thuyết, kiểm định chéo (*Cross-Validation*), tiêu chuẩn thông tin AIC/BIC và các phương pháp học thống kê hiện đại.
 
 </div>
 
@@ -32,7 +32,7 @@ $$\mathbb{E}\!\left[\bigl(Y - \hat{f}(X)\bigr)^2\right] = \operatorname{Bias}^2\
 
 Khóa học gồm **8 chương (36 bài giảng tiếng Việt hoàn chỉnh 100% cùng 15 bài tiếng Anh)** và **36 video ngắn**, kết nối mạch lạc giữa nền tảng cổ điển và thống kê dữ liệu năm 2022–2026:
 
-1. **Chặng I · Chương 01–02 — Tư duy Thống kê Tính toán và Khám phá Dữ liệu (12 bài):** Ôn tập công cụ giải tích (liên tục, đạo hàm, cực trị) dưới góc nhìn tối ưu hàm mất mát; làm chủ khung học có giám sát, phân rã *Bias–Variance*, *Cross-Validation*, tiêu chuẩn *AIC/BIC*, cùng thống kê mô tả bền vững trước giá trị ngoại lai (cái bẫy trung bình cộng vs trung vị/IQR).
+1. **Chặng I · Chương 01–02 — Tư duy Thống kê Tính toán và Khám phá Dữ liệu (12 bài):** Ôn tập công cụ giải tích (liên tục, đạo hàm, cực trị) dưới cách nhìn tối ưu hàm mất mát; làm chủ khung học có giám sát, phân rã *Bias–Variance*, *Cross-Validation*, tiêu chuẩn *AIC/BIC*, cùng thống kê mô tả bền vững trước giá trị ngoại lai (cái bẫy trung bình cộng vs trung vị/IQR).
 2. **Chặng II · Chương 03–04 — Xác suất, Biến ngẫu nhiên và Các Định lý Giới hạn (7 bài):** Không gian xác suất, xác suất có điều kiện, công thức Bayes, tính độc lập; biến ngẫu nhiên rời rạc và liên tục, kỳ vọng, phương sai, các họ phân phối nền tảng (Nhị thức, Poisson, Mũ, Chuẩn) cùng **Luật số lớn và Định lý giới hạn trung tâm**.
 3. **Chặng III · Chương 05–06 — Ước lượng Tham số và Kiểm định Giả thuyết (6 bài):** Phân phối mẫu, ước lượng hợp lý cực đại (MLE), bản chất xác suất thật sự của khoảng tin cậy $$95\%$$, sai lầm loại I – loại II, lực kiểm định (*statistical power*), giá trị $$p$$-value và thiết kế thử nghiệm đối chứng ngẫu nhiên (**A/B Testing**).
 4. **Chặng IV · Chương 07–08 — Mô hình Hồi quy Tuyến tính và Phân tích Phương sai ANOVA (11 bài):** Hồi quy đơn biến và đa biến, chẩn đoán phần dư, đa cộng tuyến, biến giả, suy luận trên hệ số hồi quy và phân tích phương sai (ANOVA). Đặc biệt, cuối mỗi chương đều có bài chuyên đề **Ứng dụng hiện đại** (*Conformal Prediction* bảo đảm độ phủ không cần giả thiết phân phối, thống kê đánh giá LLM, kiểm soát tỷ lệ phát hiện sai FDR quy mô lớn và suy luận nhân quả *Double Machine Learning*).
@@ -41,7 +41,7 @@ Khóa học gồm **8 chương (36 bài giảng tiếng Việt hoàn chỉnh 100
 
 **Kiến thức cần biết trước:** Đại số và Giải tích một biến cơ bản (đạo hàm tìm cực trị, tích phân hàm mật độ — đã được ôn tập súc tích ngay trong các bài đầu của [Chương 01]({{ site.baseurl }}/contents/vi/chapter01/)) cùng kiến thức đọc hiểu Python căn bản.
 
-| Đối tượng người học | Lộ trình đề xuất | Trọng tâm cốt lõi cần nắm vững |
+| Đối tượng người học | Lộ trình đề xuất | Trọng tâm chính cần nắm vững |
 |---|---|---|
 | **Sinh viên CNTT, Khoa học Dữ liệu & Kinh tế lượng** | Học tuần tự toàn bộ **Chương 01 $$\rightarrow$$ Chương 08** (Bản tiếng Việt) | Thống kê mô tả, phân phối xác suất, CLT, khoảng tin cậy, kiểm định giả thuyết, hồi quy tuyến tính và ANOVA |
 | **Kỹ sư Học máy, AI & Phân tích Sản phẩm (Product/Growth)** | Chương 01 $$\rightarrow$$ Chương 04–06 $$\rightarrow$$ Chương 07 + toàn bộ bài *Ứng dụng hiện đại* (VI/EN) | Đánh đổi Bias–Variance, Cross-Validation, thiết kế A/B testing đủ lực thống kê, Conformal Prediction, đánh giá mô hình lớn và Double ML |
@@ -70,7 +70,7 @@ Khóa học gồm **8 chương (36 bài giảng tiếng Việt hoàn chỉnh 100
 
 ### Liên thông trực tiếp trong hệ sinh thái khóa học
 - **[Giải tích 1 và 2](https://nglelinh.github.io/calculus-self-learning/) & [Toán rời rạc](https://nglelinh.github.io/discrete-mathematics-self-learning/):** Toán rời rạc cung cấp tổ hợp đếm cho không gian mẫu hữu hạn, trong khi Giải tích cung cấp chuỗi vô hạn, tích phân suy rộng Gauss $$\int_{-\infty}^{\infty} e^{-x^2}\,dx = \sqrt{\pi}$$, hàm Gamma và định thức Jacobian khi đổi biến vector ngẫu nhiên.
-- **[Đại số tuyến tính](https://nglelinh.github.io/linear-algebra-self-learning/) & [Tối ưu hóa](https://nglelinh.github.io/optimization-for-data-science-self-learning/):** Dưới góc nhìn hình học, hồi quy bình phương tối thiểu (Chương 07) và phân tích phương sai ANOVA (Chương 08) chính là **phép chiếu trực giao** vector quan sát $$y \in \mathbb{R}^n$$ lên các không gian con trực giao, còn hồi quy Ridge/LASSO và MLE tổng quát được giải bằng thuật toán tối ưu lồi.
+- **[Đại số tuyến tính](https://nglelinh.github.io/linear-algebra-self-learning/) & [Tối ưu hóa](https://nglelinh.github.io/optimization-for-data-science-self-learning/):** Dưới cách nhìn hình học, hồi quy bình phương tối thiểu (Chương 07) và phân tích phương sai ANOVA (Chương 08) chính là **phép chiếu trực giao** vector quan sát $$y \in \mathbb{R}^n$$ lên các không gian con trực giao, còn hồi quy Ridge/LASSO và MLE tổng quát được giải bằng thuật toán tối ưu lồi.
 - **[Thống kê Bayes](https://nglelinh.github.io/bayesian-statistics-self-learning/):** Bước tiếp nối tự nhiên ngay sau khóa học này — mở rộng ước lượng điểm hợp lý cực đại sang suy luận toàn bộ phân phối hậu nghiệm bằng MCMC/PyMC, mô hình phân cấp đa tầng và đồ thị nhân quả.
 
 ---

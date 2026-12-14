@@ -15,7 +15,7 @@ Một ngân hàng muốn dự đoán xác suất một khách hàng sẽ vỡ n�
 
 ---
 
-## Kiến thức cần nhớ: Bốn trụ cột toán học của Hồi quy Logistic
+## Kiến thức cần nhớ: Bốn phần chính toán học của Hồi quy Logistic
 
 ![Hồi quy Logistic: Hàm Sigmoid và Tối ưu Log-Loss]({{ site.baseurl }}/img/course/ch07_05_logistic.svg)
 

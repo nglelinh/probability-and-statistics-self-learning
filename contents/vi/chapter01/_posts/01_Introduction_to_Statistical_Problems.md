@@ -19,7 +19,7 @@ Câu đố kinh điển ấy hé lộ hai sự thật quan trọng nhất mở �
 
 ![Phân loại Bài toán Thống kê: Mô tả, Suy diễn & Dự báo]({{ site.baseurl }}/img/course/ch01_01_stat_problems.svg)
 
-Nếu bạn đã tốt nghiệp đại học và từng học qua xác suất cơ bản, bạn hẳn nhớ cảm giác ngồi tính tay tích phân hàm mật độ hay tra bảng $$z$$, bảng $$t$$. **Thống kê tính toán** không vứt bỏ lý thuyết đó, mà mở rộng nó bằng **ba trụ cột lớn**:
+Nếu bạn đã tốt nghiệp đại học và từng học qua xác suất cơ bản, bạn hẳn nhớ cảm giác ngồi tính tay tích phân hàm mật độ hay tra bảng $$z$$, bảng $$t$$. **Thống kê tính toán** không vứt bỏ lý thuyết đó, mà mở rộng nó bằng **ba phần chính lớn**:
 
 1. **Thống kê giải tích (Analytical Statistics):** Dùng công thức đóng, định lý giới hạn (Luật số lớn, Định lý giới hạn trung tâm) để tìm đáp án chính xác dưới các giả định lý tưởng (như dữ liệu tuân theo phân phối chuẩn).
 2. **Mô phỏng Monte Carlo (Simulation):** Thay vì giải tích phân nhiều chiều bằng tay, ta phát sinh hàng chục nghìn kịch bản ngẫu nhiên trên máy tính và lấy trung bình thực nghiệm — nhờ Luật số lớn, tần suất mô phỏng hội tụ về xác suất thật.

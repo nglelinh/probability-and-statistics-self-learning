@@ -15,13 +15,13 @@ Câu chuyện kinh điển về thiên lệch sống sót ấy cho thấy **xác
 
 ---
 
-## Kiến thức cần nhớ: Lý thuyết xác suất cơ bản đứng trên những trụ cột nào?
+## Kiến thức cần nhớ: Lý thuyết xác suất cơ bản đứng trên những phần chính nào?
 
-Ở bậc đại học, xác suất hiện đại (theo hệ tiên đề Kolmogorov) được dựng trên **bốn viên gạch cốt lõi**:
+Ở bậc đại học, xác suất hiện đại (theo hệ tiên đề Kolmogorov) được dựng trên **bốn viên gạch chính**:
 
 1. **Không gian mẫu $$\Omega$$ & Hệ tiên đề Kolmogorov:** Mọi phép thử ngẫu nhiên gắn với tập mọi kết quả có thể $$\Omega$$ và độ đo xác suất thỏa $$P(A) \ge 0$$, $$P(\Omega)=1$$ và tính cộng cho các biến cố xung khắc.
 2. **Xác suất có điều kiện $$P(A\mid B)$$:** Khi biết biến cố $$B$$ đã xảy ra, toàn bộ vũ trụ thu hẹp lại từ $$\Omega$$ về đúng $$B$$ — mọi tỷ lệ xác suất phải được chia lại cho $$P(B)$$.
-3. **Định lý Bayes:** Công thức "lật ngược điều kiện" từ $$P(\text{Bằng chứng}\mid \text{Giả thuyết})$$ sang $$P(\text{Giả thuyết}\mid \text{Bằng chứng})$$, là xương sống của chẩn đoán y khoa, lọc thư rác và học máy Bayes.
+3. **Định lý Bayes:** Công thức "lật ngược điều kiện" từ $$P(\text{Bằng chứng}\mid \text{Giả thuyết})$$ sang $$P(\text{Giả thuyết}\mid \text{Bằng chứng})$$, là phần chính của chẩn đoán y khoa, lọc thư rác và học máy Bayes.
 4. **Độc lập vs. Xung khắc:** Hai khái niệm cực dễ bị nhầm lẫn — xung khắc nghĩa là *không thể cùng xảy ra* ($$A\cap B = \emptyset$$), còn độc lập nghĩa là *biết $$B$$ xảy ra không làm đổi xác suất của $$A$$* ($$P(A\cap B) = P(A)P(B)$$).
 
 ---
@@ -533,7 +533,7 @@ def test_independence():
 
 ### Giải thích: tự tay kiểm tra Định lý Bayes và phân biệt Độc lập với Xung khắc
 
-Hãy cầm bút kiểm chứng hai tình huống cốt lõi nhất của xác suất cơ bản:
+Hãy cầm bút kiểm chứng hai tình huống chính nhất của xác suất cơ bản:
 
 1. **Lọc thư rác bằng Định lý Bayes:** Giả sử $$20\%$$ email đến hộp thư là thư rác ($$P(S)=0.2,\ P(\neg S)=0.8$$). Cụm từ `"miễn phí"` xuất hiện trong $$80\%$$ thư rác ($$P(F\mid S)=0.8$$) nhưng chỉ xuất hiện trong $$5\%$$ thư thường ($$P(F\mid \neg S)=0.05$$). Khi nhận được một email có chữ `"miễn phí"`, xác suất đó là thư rác là bao nhiêu?
    - Xác suất toàn phần gặp từ `"miễn phí"`:
@@ -582,7 +582,7 @@ Tìm hiểu về nghịch lý Simpson và xây dựng một ví dụ mô phỏng
 
 Bài tùy chọn tiếp theo, [03-02-00 Ứng dụng và phát triển gần đây]({% multilang_post_url contents/chapter03/02_Modern_Applications %}), kết nối xác suất có điều kiện, định lý Bayes và tính độc lập với hiệu chỉnh xác suất (calibration), mô hình ngôn ngữ lớn và đồ thị nhân quả (2021–2023).
 
-## Góc nhìn Blitzstein–Hwang & Duda–Hart–Stork: Story Proofs và Quyết định Bayes
+## Cách nhìn Blitzstein–Hwang & Duda–Hart–Stork: Story Proofs và Quyết định Bayes
 
 - **Chứng minh bằng Câu chuyện (*Story Proofs* — Blitzstein & Hwang):** Thay vì khai triển đại số cồng kềnh, ta diễn giải một đẳng thức tổ hợp bằng hai cách đếm cùng một câu chuyện thực tế (chẳng hạn đồng nhất thức Vandermonde $$\binom{m+n}{k} = \sum_{j=0}^k \binom{m}{j}\binom{n}{k-j}$$ chính là số cách chọn đội gồm $$k$$ người từ nhóm $$m$$ nam và $$n$$ nữ).
 - **Lý thuyết Quyết định Bayes (*Pattern Classification*, Duda–Hart–Stork Chương 2):** Khi phân loại giữa các lớp trạng thái $$\omega_i$$ từ vector đặc trưng $$x$$, quy tắc Bayes chọn lớp cực đại hóa xác suất hậu nghiệm $$P(\omega_i \mid x) \propto p(x \mid \omega_i) P(\omega_i)$$ — và khi tổng quát hóa bằng ma trận tổn thất $$\lambda(\alpha_i \mid \omega_j)$$, nó tối thiểu hóa rủi ro kỳ vọng có điều kiện.

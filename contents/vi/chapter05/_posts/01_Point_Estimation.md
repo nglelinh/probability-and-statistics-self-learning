@@ -11,17 +11,17 @@ lesson_type: required
 
 Trong Thế chiến II, tình báo quân Đồng minh đối mặt với một câu hỏi quan trọng: nhà máy Đức đang sản xuất tổng cộng bao nhiêu chiếc xe tăng mỗi tháng? Những nguồn tin gián điệp truyền thống ước tính con số khoảng 1.400 chiếc/tháng, nhưng một nhóm nhà thống kê lại chọn cách nhìn vào những chi tiết nhỏ bé hơn nhiều: **số sê-ri nối tiếp nhau** (1, 2, ..., $$N$$) khắc trên hộp số của những chiếc xe tăng bị thu giữ. Giả sử bạn chỉ bắt được 4 chiếc mang số sê-ri `19, 40, 42, 60`. Rõ ràng tổng số xe $$N$$ ít nhất phải là 60 — nhưng ước lượng $$\hat{N} = 60$$ (chính là MLE thô!) chắc chắn luôn đánh giá *thấp hơn* sự thật vì rất hiếm khi bạn bắt trúng chiếc xe cuối cùng vừa xuất xưởng. Chỉ cần cộng thêm khoảng trống trung bình ở đầu kia ($$\hat{N} = \max X_i + \frac{\max X_i}{n} - 1 \approx 74$$), các nhà thống kê đã ước lượng sản lượng thực là 246 chiếc/tháng — và hồ sơ Đức thu được sau chiến tranh ghi nhận con số thật là **245**!
 
-Câu chuyện *German Tank Problem* đó là trái tim của **ước lượng điểm (point estimation)**: từ một mẫu dữ liệu hữu hạn đầy nhiễu, làm sao thiết kế một công thức (bộ ước lượng) vừa chính xác, vừa ổn định để đoán tham số ẩn của cả tổng thể? Bài học này dẫn bạn qua hai trụ cột chế tạo bộ ước lượng — **Ước lượng Hợp lý Cực đại (MLE)** và **Phương pháp Moment (MoM)** — cùng ba thước đo chất lượng kinh điển: độ chệch, phương sai và tính nhất quán.
+Câu chuyện *German Tank Problem* đó là phần chính của **ước lượng điểm (point estimation)**: từ một mẫu dữ liệu hữu hạn đầy nhiễu, làm sao thiết kế một công thức (bộ ước lượng) vừa chính xác, vừa ổn định để đoán tham số ẩn của cả tổng thể? Bài học này dẫn bạn qua hai phần chính chế tạo bộ ước lượng — **Ước lượng Hợp lý Cực đại (MLE)** và **Phương pháp Moment (MoM)** — cùng ba thước đo chất lượng kinh điển: độ chệch, phương sai và tính nhất quán.
 
 ---
 
 ## Kiến thức cần nhớ: Lý thuyết ước lượng điểm nghiên cứu điều gì?
 
-Nếu xác suất đi theo chiều thuận — *biết tham số $$\theta$$ của mô hình, tính xác suất sinh ra dữ liệu $$X$$* — thì **thống kê suy diễn (statistical inference)** lật ngược mũi tên: *quan sát dữ liệu $$X$$, truy ngược lại tham số $$\theta$$*. Bốn trụ cột định hình toàn bộ ngành này:
+Nếu xác suất đi theo chiều thuận — *biết tham số $$\theta$$ của mô hình, tính xác suất sinh ra dữ liệu $$X$$* — thì **thống kê suy diễn (statistical inference)** lật ngược mũi tên: *quan sát dữ liệu $$X$$, truy ngược lại tham số $$\theta$$*. Bốn phần chính định hình toàn bộ ngành này:
 
 1. **Phân phối lấy mẫu của bộ ước lượng:** Trước khi thu thập dữ liệu, công thức $$\hat{\theta} = g(X_1,\ldots,X_n)$$ là một **biến ngẫu nhiên**. Nếu lặp lại thí nghiệm hàng nghìn lần, $$\hat{\theta}$$ sẽ tạo thành một phân phối xung quanh giá trị thật $$\theta$$ — toàn bộ chất lượng của bộ ước lượng được đo qua hình dáng phân phối này.
 2. **Đánh đổi Độ chệch – Phương sai (Bias–Variance Trade-off):** Sai số toàn phương trung bình phân tách chính xác thành $$\mathrm{MSE}(\hat{\theta}) = \mathrm{Bias}(\hat{\theta})^2 + \mathrm{Var}(\hat{\theta})$$. Một bộ ước lượng không chệch nhưng phương sai quá lớn đôi khi còn tệ hơn một bộ ước lượng hơi chệch nhưng cực kỳ ổn định (nền tảng của chính quy hóa Ridge/Lasso và Empirical Bayes).
-3. **Ước lượng Hợp lý Cực đại (MLE):** Chọn $$\theta$$ làm cho xác suất (hoặc mật độ) quan sát thấy chính mẫu dữ liệu đang có đạt giá trị lớn nhất. Nhờ tính nhất quán và tiệm cận chuẩn hiệu quả (đạt cận dưới Cramér–Rao khi $$n$$ lớn), MLE trở thành xương sống của cả thống kê cổ điển lẫn hàm mất mát cross-entropy trong học sâu.
+3. **Ước lượng Hợp lý Cực đại (MLE):** Chọn $$\theta$$ làm cho xác suất (hoặc mật độ) quan sát thấy chính mẫu dữ liệu đang có đạt giá trị lớn nhất. Nhờ tính nhất quán và tiệm cận chuẩn hiệu quả (đạt cận dưới Cramér–Rao khi $$n$$ lớn), MLE trở thành phần chính của cả thống kê cổ điển lẫn hàm mất mát cross-entropy trong học sâu.
 4. **Phương pháp Moment (MoM):** Khớp các moment lý thuyết ($$\mathbb{E}[X], \mathbb{E}[X^2],\ldots$$) với moment mẫu. Thường dễ tính dạng đóng hơn MLE và làm điểm khởi tạo tuyệt vời cho các thuật toán tối ưu lặp.
 
 ---

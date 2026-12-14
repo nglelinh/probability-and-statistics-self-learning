@@ -7,7 +7,7 @@ order: 2
 
 Một câu chuyện cười nổi tiếng trong giới thống kê kể rằng: có 9 người bình thường đang ngồi uống cà phê với thu nhập trung bình 15 triệu đồng/tháng. Bỗng một tỷ phú bước vào quán — ngay lập tức, **thu nhập trung bình của cả quán vọt lên hàng trăm tỷ đồng**, dù chẳng có ai trong 9 vị khách ban đầu giàu thêm một xu nào!
 
-Câu chuyện ấy tóm gọn linh hồn của bài học này: một bảng dữ liệu có hàng nghìn con số cần được nén lại thành vài **đặc trưng số** dễ hiểu, nhưng nếu bạn chỉ nhìn mỗi số "trung bình" mà quên đi **trung vị (median)**, **độ lệch chuẩn (SD)** và **khoảng tứ phân vị (IQR)**, những con số tóm tắt đó rất dễ nói dối bạn.
+Câu chuyện ấy tóm gọn phần chính của bài học này: một bảng dữ liệu có hàng nghìn con số cần được nén lại thành vài **đặc trưng số** dễ hiểu, nhưng nếu bạn chỉ nhìn mỗi số "trung bình" mà quên đi **trung vị (median)**, **độ lệch chuẩn (SD)** và **khoảng tứ phân vị (IQR)**, những con số tóm tắt đó rất dễ nói dối bạn.
 
 ---
 
@@ -15,7 +15,7 @@ Câu chuyện ấy tóm gọn linh hồn của bài học này: một bảng d�
 
 ![Các Đại lượng Đặc trưng: Vị trí, Phân tán & Hình dáng]({{ site.baseurl }}/img/course/ch02_02_numerical_measures.svg)
 
-Để mô tả trọn vẹn một tập dữ liệu số mà không bị một con số đơn lẻ đánh lừa, thống kê mô tả luôn đi theo **bốn trụ cột bổ trợ nhau**:
+Để mô tả trọn vẹn một tập dữ liệu số mà không bị một con số đơn lẻ đánh lừa, thống kê mô tả luôn đi theo **bốn phần chính bổ trợ nhau**:
 
 1. **Xu hướng trung tâm (Center):** *Dữ liệu tụ quanh đâu?* Gồm Trung bình (Mean — nhạy với ngoại lai), Trung vị (Median — vững chắc khi phân phối lệch) và Yếu vị (Mode — giá trị phổ biến nhất).
 2. **Độ phân tán (Spread):** *Dữ liệu trải rộng hay tụ chặt?* Gồm Phương sai (Variance), Độ lệch chuẩn (Standard Deviation — cùng đơn vị dữ liệu), và Khoảng tứ phân vị ($$\mathrm{IQR} = Q_3 - Q_1$$ — đo 50% dữ liệu ở giữa).
@@ -46,7 +46,7 @@ Khi làm việc với một tập dữ liệu lớn gồm hàng triệu dòng, t
 
 Các đặc trưng số (Numerical Measures) là công cụ cơ bản của Thống kê Mô tả (Descriptive Statistics).
 
-## 4. Các khái niệm cốt lõi và lý thuyết
+## 4. Các khái niệm chính và lý thuyết
 
 ### 4.1 Khuynh hướng trung tâm (Measures of Central Tendency)
 

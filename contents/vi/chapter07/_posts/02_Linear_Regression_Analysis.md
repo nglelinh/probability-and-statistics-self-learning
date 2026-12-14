@@ -17,15 +17,15 @@ Bài học này mở nắp ca-pô của **Hồi quy Tuyến tính Đa biến và
 
 ---
 
-## Kiến thức cần nhớ: Ba góc nhìn thống nhất về Hồi quy Tuyến tính Đa biến
+## Kiến thức cần nhớ: Ba cách nhìn thống nhất về Hồi quy Tuyến tính Đa biến
 
 ![Hồi quy Tuyến tính OLS và Phân tích Phần dư]({{ site.baseurl }}/img/course/ch07_02_ols_regression.svg)
 
-Một người tốt nghiệp đại học nắm vững OLS khi nhìn thấy **ba góc nhìn hoàn toàn tương đương** của cùng một phương trình chuẩn $$\mathbf{X}^T\mathbf{X}\hat{\boldsymbol{\beta}} = \mathbf{X}^T\mathbf{y}$$:
+Một người tốt nghiệp đại học nắm vững OLS khi nhìn thấy **ba cách nhìn hoàn toàn tương đương** của cùng một phương trình chuẩn $$\mathbf{X}^T\mathbf{X}\hat{\boldsymbol{\beta}} = \mathbf{X}^T\mathbf{y}$$:
 
-1. **Góc nhìn Giải tích (Tối ưu hóa):** Cực tiểu hóa hàm mất mát bình phương $$\|\mathbf{y} - \mathbf{X}\boldsymbol{\beta}\|_2^2$$ bằng cách lấy gradient theo vector $$\boldsymbol{\beta}$$ và đặt bằng $$\mathbf{0}$$. Vì hàm lồi bậc hai, điểm dừng chính là cực tiểu toàn cục duy nhất khi $$\mathbf{X}$$ đủ hạng cột.
-2. **Góc nhìn Đại số Tuyến tính & Hình học:** Đặt $$\hat{\mathbf{y}} = \mathbf{X}\hat{\boldsymbol{\beta}}$$ nằm trong không gian cột $$\mathrm{Col}(\mathbf{X})$$. Vector khoảng cách ngắn nhất từ $$\mathbf{y}$$ tới $$\mathrm{Col}(\mathbf{X})$$ buộc phải **vuông góc** với mọi cột của $$\mathbf{X}$$, tức $$\mathbf{X}^T(\mathbf{y} - \mathbf{X}\hat{\boldsymbol{\beta}}) = \mathbf{0}$$ — ra ngay phương trình chuẩn! Ma trận mũ $$\mathbf{H} = \mathbf{X}(\mathbf{X}^T\mathbf{X})^{-1}\mathbf{X}^T$$ chính là toán tử chiếu vuông góc.
-3. **Góc nhìn Thống kê (Định lý Gauss–Markov):** Chỉ cần nhiễu có kỳ vọng 0, không tương quan và phương sai đồng nhất (chưa cần giả định phân phối chuẩn!), OLS đã là **BLUE** (*Best Linear Unbiased Estimator*) — không có bộ ước lượng tuyến tính không chệch nào khác có phương sai nhỏ hơn OLS.
+1. **Cách nhìn Giải tích (Tối ưu hóa):** Cực tiểu hóa hàm mất mát bình phương $$\|\mathbf{y} - \mathbf{X}\boldsymbol{\beta}\|_2^2$$ bằng cách lấy gradient theo vector $$\boldsymbol{\beta}$$ và đặt bằng $$\mathbf{0}$$. Vì hàm lồi bậc hai, điểm dừng chính là cực tiểu toàn cục duy nhất khi $$\mathbf{X}$$ đủ hạng cột.
+2. **Cách nhìn Đại số Tuyến tính & Hình học:** Đặt $$\hat{\mathbf{y}} = \mathbf{X}\hat{\boldsymbol{\beta}}$$ nằm trong không gian cột $$\mathrm{Col}(\mathbf{X})$$. Vector khoảng cách ngắn nhất từ $$\mathbf{y}$$ tới $$\mathrm{Col}(\mathbf{X})$$ buộc phải **vuông góc** với mọi cột của $$\mathbf{X}$$, tức $$\mathbf{X}^T(\mathbf{y} - \mathbf{X}\hat{\boldsymbol{\beta}}) = \mathbf{0}$$ — ra ngay phương trình chuẩn! Ma trận mũ $$\mathbf{H} = \mathbf{X}(\mathbf{X}^T\mathbf{X})^{-1}\mathbf{X}^T$$ chính là toán tử chiếu vuông góc.
+3. **Cách nhìn Thống kê (Định lý Gauss–Markov):** Chỉ cần nhiễu có kỳ vọng 0, không tương quan và phương sai đồng nhất (chưa cần giả định phân phối chuẩn!), OLS đã là **BLUE** (*Best Linear Unbiased Estimator*) — không có bộ ước lượng tuyến tính không chệch nào khác có phương sai nhỏ hơn OLS.
 
 ---
 
@@ -115,7 +115,7 @@ print(f"Estimated beta: {beta_est}")
 
 Video dài khoảng 3 phút 02 giây (có nhạc nền nhẹ): trượt vector Xβ trên mặt phẳng Col(X) cho tới khi vector phần dư e vuông góc hoàn toàn với Col(X), dẫn ra phương trình chuẩn Xᵀ(y − Xβ̂) = 0.
 
-Góc nhìn hình học giúp làm rõ bản chất của phương pháp bình phương tối thiểu:
+Cách nhìn hình học giúp làm rõ bản chất của phương pháp bình phương tối thiểu:
 *   Ta xét không gian $$\mathbb{R}^N$$ (không gian của các quan sát), trong đó chứa vector $$\mathbf{Y}$$.
 *   Các cột của ma trận $$\mathbf{X}$$ sinh ra một không gian con (column space) có số chiều tối đa là $$p+1$$.
 *   Mọi vector giá trị dự đoán $$\hat{\mathbf{Y}} = \mathbf{X}\boldsymbol{\beta}$$ đều nằm trong không gian con này.

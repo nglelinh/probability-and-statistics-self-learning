@@ -11,7 +11,7 @@ lesson_type: required
 
 Một nhà máy đóng gói cà phê in đậm con số **500 g** trên bao bì. Sáng hôm đó, kiểm định viên cân ngẫu nhiên 16 gói từ dây chuyền và thấy khối lượng trung bình chỉ đạt **494 g**. Liệu dây chuyền đóng gói thực sự đang bị lệch định lượng và cần dừng máy sửa ngay, hay 6 gam hụt đi kia chỉ là dao động ngẫu nhiên vô hại của mẫu nhỏ?
 
-Câu hỏi đó — *tín hiệu thật hay nhiễu ngẫu nhiên?* — là cốt lõi của **kiểm định giả thuyết thống kê (hypothesis testing)**. Giống như nguyên tắc "suy đoán vô tội" trong phòng xử án, thống kê đặt ra giả thuyết mặc định $$H_0$$ ("không có sai lệch / không có hiệu ứng"), rồi đo xem dữ liệu quan sát được **bất thường đến mức nào** nếu $$H_0$$ thật sự đúng. Bài học này đi từ câu chuyện kinh điển *Quý cô nếm trà* của Ronald Fisher, bóc tách ý nghĩa thật sự của **p-value** (và cạm bẫy *p-hacking*), cân bằng hai loại sai lầm Loại I / Loại II, cho tới các phép kiểm định trụ cột ($$t$$-test, $$\chi^2$$) và bài toán đa kiểm định.
+Câu hỏi đó — *tín hiệu thật hay nhiễu ngẫu nhiên?* — là phần chính của **kiểm định giả thuyết thống kê (hypothesis testing)**. Giống như nguyên tắc "suy đoán vô tội" trong phòng xử án, thống kê đặt ra giả thuyết mặc định $$H_0$$ ("không có sai lệch / không có hiệu ứng"), rồi đo xem dữ liệu quan sát được **bất thường đến mức nào** nếu $$H_0$$ thật sự đúng. Bài học này đi từ câu chuyện kinh điển *Quý cô nếm trà* của Ronald Fisher, bóc tách ý nghĩa thật sự của **p-value** (và cạm bẫy *p-hacking*), cân bằng hai loại sai lầm Loại I / Loại II, cho tới các phép kiểm định phần chính ($$t$$-test, $$\chi^2$$) và bài toán đa kiểm định.
 
 ---
 

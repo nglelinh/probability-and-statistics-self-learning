@@ -47,7 +47,7 @@ Sau khi hoàn thành bài học này, sinh viên có thể:
 
 Chẳng hạn, khi cần trả lời câu hỏi chiến dịch marketing nào hiệu quả hơn giữa Email, Facebook và TikTok, kết luận dừng ở mức "có sự khác biệt giữa các kênh" (kết quả ANOVA tổng quát) là chưa đủ để ra quyết định. Ta cần kết luận cụ thể hơn, ví dụ "Facebook hiệu quả hơn Email nhưng không khác biệt đáng kể so với TikTok" — và đó là vai trò của phân tích hậu kiểm (post-hoc).
 
-## 4. Các Khái Niệm Cốt Lõi và Quy Trình
+## 4. Các Khái Niệm Chính và Quy Trình
 
 ### 4.1 Giả Thuyết Của ANOVA Một Yếu Tố
 

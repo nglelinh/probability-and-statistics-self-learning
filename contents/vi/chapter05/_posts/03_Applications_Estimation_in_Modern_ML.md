@@ -15,11 +15,11 @@ Bài đọc tùy chọn này cho thấy những khái niệm tưởng chừng ch
 
 ---
 
-## Kiến thức cần nhớ: Bốn cây cầu nối ước lượng cổ điển với Học máy hiện đại
+## Kiến thức cần nhớ: Bốn mối liên hệ giữa ước lượng cổ điển với Học máy hiện đại
 
 ![Ước lượng Tham số MLE & MAP trong Học máy Hiện đại]({{ site.baseurl }}/img/course/ch05_03_mle_map_ml.svg)
 
-Khi bước từ giáo trình thống kê sang kỹ thuật học máy (ML/AI), bốn khái niệm cốt lõi đổi tên nhưng giữ nguyên bản chất toán học:
+Khi bước từ giáo trình thống kê sang kỹ thuật học máy (ML/AI), bốn khái niệm chính đổi tên nhưng giữ nguyên bản chất toán học:
 
 1. **Cross-Entropy & Dự đoán token tiếp theo = MLE ở quy mô tỷ tham số:** Huấn luyện bộ phân loại softmax hay mô hình ngôn ngữ tự hồi quy bằng cực tiểu hóa cross-entropy hoàn toàn tương đương với cực đại hóa hàm log-likelihood $$\sum \log p(x_i \mid \theta)$$. Tối ưu bằng SGD/Adam chỉ là phiên bản tính số của phương trình đạo hàm hợp lý bằng 0.
 2. **Khớp Moment (Method of Moments) & Phân rã Tensor:** Khi hàm hợp lý của mô hình biến ẩn (như hỗn hợp Gauss — GMM) có vô số cực trị địa phương khiến EM dễ mắc kẹt, việc khớp moment bậc 1, 2, 3 giúp phục hồi tham số nhất quán mà không bị bẫy cực trị cục bộ.
@@ -30,7 +30,7 @@ Khi bước từ giáo trình thống kê sang kỹ thuật học máy (ML/AI), 
 
 ## Từ Giáo Trình Đến Hệ Thống Thực Tế
 
-Một hệ thống xếp hạng, một mô hình ngôn ngữ và một quy trình phân cụm đều giải quyết cùng một bài toán cốt lõi: từ mẫu dữ liệu $$X_1,\ldots,X_n$$, tìm ước lượng $$\hat{\theta}$$ và — khi sai lầm kéo theo chi phí lớn — xây dựng thêm một khoảng bất định quanh ước lượng đó. Điều thay đổi trong giai đoạn 2022–2026 không nằm ở định nghĩa bộ ước lượng, mà ở quy mô triển khai và các ràng buộc kỹ thuật như độ trễ, bài toán khởi động lạnh (cold start) và ngân sách tính toán — những yếu tố quyết định *bộ ước lượng nào* được lựa chọn.
+Một hệ thống xếp hạng, một mô hình ngôn ngữ và một quy trình phân cụm đều giải quyết cùng một bài toán chính: từ mẫu dữ liệu $$X_1,\ldots,X_n$$, tìm ước lượng $$\hat{\theta}$$ và — khi sai lầm kéo theo chi phí lớn — xây dựng thêm một khoảng bất định quanh ước lượng đó. Điều thay đổi trong giai đoạn 2022–2026 không nằm ở định nghĩa bộ ước lượng, mà ở quy mô triển khai và các ràng buộc kỹ thuật như độ trễ, bài toán khởi động lạnh (cold start) và ngân sách tính toán — những yếu tố quyết định *bộ ước lượng nào* được lựa chọn.
 
 Ba hướng tiếp cận phổ biến nhất trong thực tế triển khai gồm: các mô hình học sâu cực tiểu hóa âm log-likelihood (tức thực chất là MLE); các mô hình hỗn hợp trong nhận dạng người nói, phân cụm dữ liệu đơn bào và phát hiện bất thường vẫn sử dụng phương pháp khớp moment khi hàm hợp lý có nhiều cực trị địa phương; và các hệ thống xếp hạng, quảng cáo thực hiện co (shrinkage) các tỷ lệ nhiễu về một phân phối tiên nghiệm (prior) ước lượng từ dữ liệu — đúng với phương pháp Empirical Bayes mà Efron hệ thống hóa và nhiều nền tảng lớn vẫn áp dụng.
 
@@ -79,7 +79,7 @@ Hàm hợp lý của mô hình này không lõm. Thuật toán Expectation–Max
 
 Trong không gian nhiều chiều, các moment bậc cao trở thành các tensor. Hsu và Kakade (2013) cùng Anandkumar, Ge, Hsu, Kakade và Telgarsky (2014) chứng minh rằng ba moment đầu tiên của GMM cầu xác định duy nhất tham số thông qua phân rã tensor đối xứng, với bảo đảm thời gian chạy đa thức khi các vector kỳ vọng độc lập tuyến tính. Đây vẫn là các tài liệu nền tảng trong nhiều giáo trình lý thuyết học máy.
 
-Bước tiến gần đây nằm ở tính khả thi tính toán. Việc lưu trữ tường minh một tensor moment bậc $$d$$ đòi hỏi bộ nhớ $$O(n^d)$$. Pereira, Kileel và Kolda (2022) xây dựng biểu thức ẩn (implicit) cho tensor moment của GMM, giúp việc khớp moment chạy với chi phí $$O(n^2)$$ hoặc $$O(n^3)$$ đối với ma trận hiệp phương sai tổng quát và $$O(n)$$ đối với ma trận hiệp phương sai đường chéo mà không cần khởi tạo tường minh toàn bộ tensor. Hướng tiếp cận moment ẩn này tiếp tục được phát triển trong các nghiên cứu giai đoạn 2024–2025. Thông điệp thống kê cốt lõi vẫn không đổi: khi bề mặt hàm hợp lý phức tạp và nhiều cực trị, ta có thể giải quyết bằng phương pháp cân bằng moment.
+Bước tiến gần đây nằm ở tính khả thi tính toán. Việc lưu trữ tường minh một tensor moment bậc $$d$$ đòi hỏi bộ nhớ $$O(n^d)$$. Pereira, Kileel và Kolda (2022) xây dựng biểu thức ẩn (implicit) cho tensor moment của GMM, giúp việc khớp moment chạy với chi phí $$O(n^2)$$ hoặc $$O(n^3)$$ đối với ma trận hiệp phương sai tổng quát và $$O(n)$$ đối với ma trận hiệp phương sai đường chéo mà không cần khởi tạo tường minh toàn bộ tensor. Hướng tiếp cận moment ẩn này tiếp tục được phát triển trong các nghiên cứu giai đoạn 2024–2025. Thông điệp thống kê chính vẫn không đổi: khi bề mặt hàm hợp lý phức tạp và nhiều cực trị, ta có thể giải quyết bằng phương pháp cân bằng moment.
 
 Đoạn mã dưới đây minh họa ý tưởng gốc của Pearson trong trường hợp một chiều đối xứng:
 

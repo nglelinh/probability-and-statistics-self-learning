@@ -17,7 +17,7 @@ This optional note does not re-derive PMFs. Instead, it shows how three Chapter 
 
 ## Key ideas: Where Do Named Distributions Power Modern Systems?
 
-Three pillars connect Chapter 04 random variables directly to production forecasting and generative AI.
+Three main parts connect Chapter 04 random variables directly to production forecasting and generative AI.
 
 ### 1. Discrete Count Families & Overdispersion (Poisson vs. Negative Binomial)
 A Poisson variable enforces the rigid identity $$\operatorname{Var}(N) = \mathbb{E}[N] = \lambda$$. Real-world retail orders, ad clicks, and support tickets are almost always **overdispersed** ($$\operatorname{Var} > \mathbb{E}$$): quiet days alternate with viral spikes. Adding a Gamma-distributed random rate turns Poisson into the **Negative Binomial** family, allowing mean and variance to decouple cleanly.

@@ -15,7 +15,7 @@ Bài học này nối thẳng thống kê mô tả cổ điển với thực hà
 
 ---
 
-## Kiến thức cần nhớ: Thống kê mô tả hiện đại ở quy mô dữ liệu lớn gồm những trụ cột nào?
+## Kiến thức cần nhớ: Thống kê mô tả hiện đại ở quy mô dữ liệu lớn gồm những phần chính nào?
 
 ![EDA Tự động và Phát hiện Trôi dạt Dữ liệu (Data Drift)]({{ site.baseurl }}/img/course/ch02_04_modern_eda.svg)
 
@@ -57,7 +57,7 @@ Giá trị trung bình bị kéo lệch mạnh, trong khi trung vị hầu như 
 
 ## Khi biểu đồ gây hiểu lầm: embedding trong thực hành hiện đại
 
-Bộ tứ Anscombe ở bài trực quan hóa cho thấy bốn tập dữ liệu có cùng trung bình, phương sai và tương quan nhưng mang bốn hình dạng hoàn toàn khác nhau. Phiên bản hiện đại của hiện tượng này là các biểu đồ t-SNE hoặc UMAP hai chiều dựng từ ma trận đếm hàng nghìn gene. Chari và Pachter (*PLOS Computational Biology*, 2023; [doi:10.1371/journal.pcbi.1011288](https://doi.org/10.1371/journal.pcbi.1011288)) chỉ ra rằng việc nén dữ liệu từ hàng trăm chiều xuống hai chiều *tất yếu* làm biến dạng khoảng cách và cấu trúc lân cận, song nhiều phân tích sinh học vẫn diễn giải đám mây điểm 2D đó như thể chính dữ liệu gốc. Bài học của Chương 02 vẫn giữ nguyên giá trị: mọi biểu đồ đều là một *thống kê tóm tắt*. Nếu thống kê đó là một phép chiếu phi tuyến, cần nêu rõ nó bảo toàn đặc trưng nào và làm méo đặc trưng nào, đồng thời ưu tiên các góc nhìn có mục tiêu cụ thể (một gene, một chỉ số cụm) thay vì chỉ dựa vào một bản đồ tổng hợp duy nhất.
+Bộ tứ Anscombe ở bài trực quan hóa cho thấy bốn tập dữ liệu có cùng trung bình, phương sai và tương quan nhưng mang bốn hình dạng hoàn toàn khác nhau. Phiên bản hiện đại của hiện tượng này là các biểu đồ t-SNE hoặc UMAP hai chiều dựng từ ma trận đếm hàng nghìn gene. Chari và Pachter (*PLOS Computational Biology*, 2023; [doi:10.1371/journal.pcbi.1011288](https://doi.org/10.1371/journal.pcbi.1011288)) chỉ ra rằng việc nén dữ liệu từ hàng trăm chiều xuống hai chiều *tất yếu* làm biến dạng khoảng cách và cấu trúc lân cận, song nhiều phân tích sinh học vẫn diễn giải đám mây điểm 2D đó như thể chính dữ liệu gốc. Bài học của Chương 02 vẫn giữ nguyên giá trị: mọi biểu đồ đều là một *thống kê tóm tắt*. Nếu thống kê đó là một phép chiếu phi tuyến, cần nêu rõ nó bảo toàn đặc trưng nào và làm méo đặc trưng nào, đồng thời ưu tiên các cách nhìn có mục tiêu cụ thể (một gene, một chỉ số cụm) thay vì chỉ dựa vào một bản đồ tổng hợp duy nhất.
 
 ## Dữ liệu bảng hỗn hợp kiểu và phân phối tiên nghiệm (prior)
 

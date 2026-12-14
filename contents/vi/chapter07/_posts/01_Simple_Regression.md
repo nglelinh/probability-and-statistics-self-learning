@@ -11,11 +11,11 @@ lesson_type: required
 
 Vào thế kỷ 19, nhà bác học người Anh Francis Galton cẩn thận đo chiều cao của hàng trăm cặp cha–con và nhận ra một quy luật khiến ông kinh ngạc: con trai của những người cha rất cao thường vẫn cao hơn mức trung bình, nhưng lại *thấp hơn cha mình*; ngược lại, con của những người cha rất thấp lại có xu hướng cao hơn cha. Galton gọi xu hướng kéo về giữa đó là *"hồi quy về trung bình" (regression toward the mean)* — và cái tên **hồi quy (regression)** ra đời từ đó!
 
-Ngày nay, **tương quan và hồi quy tuyến tính đơn giản** là viên gạch đầu tiên nối thống kê cổ điển với học máy hiện đại. Bài học này không chỉ giúp bạn vẽ một đường thẳng đi qua đám mây điểm, mà còn trang bị đầy đủ bộ công cụ phản biện dữ liệu: phân biệt **tương quan với nhân quả** (tránh bẫy tương quan giả và biến gây nhiễu), hiểu **Pearson vs. Spearman**, giải mã **$$R^2$$**, và xây dựng khoảng tin cậy lẫn khoảng dự báo.
+Ngày nay, **tương quan và hồi quy tuyến tính đơn giản** là thành phần cơ bản nối thống kê cổ điển với học máy hiện đại. Bài học này không chỉ giúp bạn vẽ một đường thẳng đi qua đám mây điểm, mà còn trang bị đầy đủ bộ công cụ phản biện dữ liệu: phân biệt **tương quan với nhân quả** (tránh bẫy tương quan giả và biến gây nhiễu), hiểu **Pearson vs. Spearman**, giải mã **$$R^2$$**, và xây dựng khoảng tin cậy lẫn khoảng dự báo.
 
 ---
 
-## Kiến thức cần nhớ: Bốn mảnh ghép cốt lõi của Tương quan và Hồi quy đơn
+## Kiến thức cần nhớ: Bốn mảnh ghép phần chính của Tương quan và Hồi quy đơn
 
 Trước khi chạy hồi quy trên dữ liệu thật, người làm khoa học dữ liệu cần phân biệt rạch ròi bốn khái niệm thường bị trộn lẫn:
 

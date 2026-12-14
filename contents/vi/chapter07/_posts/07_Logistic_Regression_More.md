@@ -13,11 +13,11 @@ lesson_type: required
 
 Hãy tưởng tượng bạn đang vận hành hệ thống phát hiện giao dịch thẻ tín dụng gian lận. Mô hình hồi quy logistic trả về một con số xác suất mượt mà $$p \in (0, 1)$$ cho mỗi giao dịch. Câu hỏi thực chiến không chỉ là *"làm sao vẽ đường thẳng ngăn cách hai lớp?"*, mà còn là: **nếu ta hạ ngưỡng cảnh báo từ $$p = 0{,}50$$ xuống $$p = 0{,}20$$ để không bỏ sót kẻ gian, hình học của ranh giới quyết định sẽ thay đổi như thế nào?**
 
-Bài học củng cố này tập trung vào góc nhìn hình học và trực quan hóa của **Hồi quy Logistic**: cách hàm sigmoid biến khoảng cách tới siêu phẳng thành xác suất, cách đọc ý nghĩa của **log-odds (logit)**, và cách vẽ trực tiếp đường ranh giới quyết định trên mặt phẳng đặc trưng 2D bằng Python.
+Bài học củng cố này tập trung vào cách nhìn hình học và trực quan hóa của **Hồi quy Logistic**: cách hàm sigmoid biến khoảng cách tới siêu phẳng thành xác suất, cách đọc ý nghĩa của **log-odds (logit)**, và cách vẽ trực tiếp đường ranh giới quyết định trên mặt phẳng đặc trưng 2D bằng Python.
 
 ---
 
-## Kiến thức cần nhớ: Ba trụ cột hình học – xác suất của Phân loại Tuyến tính
+## Kiến thức cần nhớ: Ba phần chính hình học – xác suất của Phân loại Tuyến tính
 
 ![Mở rộng Logistic: Phân loại Đa lớp Softmax & ROC-AUC]({{ site.baseurl }}/img/course/ch07_07_softmax.svg)
 
