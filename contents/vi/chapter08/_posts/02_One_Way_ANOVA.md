@@ -104,9 +104,10 @@ from statsmodels.formula.api import ols
 from statsmodels.stats.multicomp import pairwise_tukeyhsd
 
 # Tạo lại dữ liệu (để code độc lập)
+# Dùng random_state khác nhau để 3 nhóm độc lập và cùng scale để thỏa giả định đồng nhất phương sai
 group_a = stats.norm.rvs(loc=50, scale=5, size=30, random_state=1)
-group_b = stats.norm.rvs(loc=55, scale=5, size=30, random_state=1)
-group_c = stats.norm.rvs(loc=65, scale=10, size=30, random_state=1)
+group_b = stats.norm.rvs(loc=55, scale=5, size=30, random_state=2)
+group_c = stats.norm.rvs(loc=65, scale=5, size=30, random_state=3)
 
 df = pd.DataFrame({
     'Value': list(group_a) + list(group_b) + list(group_c),
@@ -165,7 +166,7 @@ Tiếp nối chính bộ số liệu 3 nhóm ($$k = 3$$, $$n = 3$$ mỗi nhóm, 
 | **Trong nhóm (Within)** | $$24{,}0$$ | $$N - k = 6$$ | $$24{,}0 / 6 = 4{,}0$$ | — |
 | **Tổng cộng (Total)** | $$78{,}0$$ | $$N - 1 = 8$$ | — | — |
 
-Tra phân phối $$F(2, 6)$$ ở mức $$\alpha = 0{,}05$$: giá trị tới hạn là $$F_{0{,}05;\,2,\,6} \approx 5{,}143$$ (và p-value chính xác là $$p \approx 0{,}0292 < 0{,}05$$). Vì $$6{,}75 > 5{,}143$$, ta **bác bỏ $$H_0$$**: ba phương pháp học tập *không* có cùng điểm trung bình!
+Tra phân phối $$F(2, 6)$$ ở mức $$\alpha = 0{,}05$$: giá trị tới hạn là $$F_{0{,}05;\,2,\,6} \approx 5{,}143$$ (và p-value chính xác là $$p \approx 0{,}0291 < 0{,}05$$). Vì $$6{,}75 > 5{,}143$$, ta **bác bỏ $$H_0$$**: ba phương pháp học tập *không* có cùng điểm trung bình!
 
 **Bước 2 — Hậu kiểm Tukey’s HSD để tìm cặp khác biệt:**
 Với $$k = 3, df_{\text{Within}} = 6, \alpha = 0{,}05$$, tra bảng Studentized range được $$q_{0{,}05;\,3,\,6} \approx 4{,}339$$. Tính ngưỡng khác biệt có ý nghĩa thực sự (HSD):

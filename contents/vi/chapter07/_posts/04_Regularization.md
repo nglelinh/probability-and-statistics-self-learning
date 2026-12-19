@@ -177,10 +177,13 @@ def compare_ridge_lasso():
     scaler = StandardScaler()
     X_scaled = scaler.fit_transform(X)
     
-    # Train models với cùng lambda
+    # Lưu ý chuẩn hóa hàm mục tiêu trong sklearn:
+    # Ridge tối thiểu hóa: ||y - Xβ||² + α||β||₂²
+    # Lasso tối thiểu hóa: (1 / (2n)) ||y - Xβ||² + α||β||₁
+    # Quy đổi tương đương để đặt cùng hệ số phạt λ trên hàm mất mát RSS:
     lambda_param = 1.0
     ridge = Ridge(alpha=lambda_param)
-    lasso = Lasso(alpha=lambda_param)
+    lasso = Lasso(alpha=lambda_param / (2 * n_samples), max_iter=10000)
     
     ridge.fit(X_scaled, y)
     lasso.fit(X_scaled, y)

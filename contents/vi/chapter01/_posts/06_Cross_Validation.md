@@ -40,7 +40,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.model_selection import train_test_split, cross_val_score, KFold
 from sklearn.linear_model import Ridge
-from sklearn.preprocessing import PolynomialFeatures
+from sklearn.preprocessing import PolynomialFeatures, StandardScaler
 from sklearn.pipeline import make_pipeline
 from sklearn.datasets import make_regression
 
@@ -61,7 +61,7 @@ def demonstrate_train_test_split():
     test_errors = []
     
     for degree in degrees:
-        model = make_pipeline(PolynomialFeatures(degree), Ridge(alpha=0.1))
+        model = make_pipeline(PolynomialFeatures(degree, include_bias=False), StandardScaler(), Ridge(alpha=0.1))
         model.fit(X_train, y_train)
         
         train_pred = model.predict(X_train)
