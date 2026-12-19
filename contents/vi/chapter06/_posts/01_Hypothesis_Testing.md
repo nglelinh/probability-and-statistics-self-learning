@@ -185,13 +185,13 @@ def p_value_interpretation():
     sample_std = 5
     n = 25
     
-    # t-statistic
-    t_obs = (observed_mean - hypothesized_mean) / (sample_std / np.sqrt(n))
+    # Z-statistic (giả sử biết σ = 5 để khớp trực tiếp với mô phỏng Normal bên dưới)
+    z_obs = (observed_mean - hypothesized_mean) / (sample_std / np.sqrt(n))
     
-    # p-value (one-tailed: H₁: μ > 0)
-    p_value = 1 - stats.t.cdf(t_obs, df=n-1)
+    # p-value lý thuyết (one-tailed: H₁: μ > 0)
+    p_value = 1 - stats.norm.cdf(z_obs)
     
-    # Simulation: Nếu H₀ đúng, phân phối của sample mean là gì?
+    # Simulation: Nếu H₀ đúng (μ = 0, σ = 5), phân phối của sample mean là gì?
     n_sims = 10000
     sample_means = []
     
@@ -367,7 +367,7 @@ def type_i_ii_errors():
     print(f"Power (1-β): {power:.3f}")
     print()
     print("⚠️  Trade-off: Giảm α → Tăng β (và ngược lại)")
-    print("✓  Tăng n → Giảm cả α và β!")
+    print("✓  Giữ nguyên α cố định, tăng n → Giảm β (tăng lực kiểm định 1 - β)!")
 
 # type_i_ii_errors()
 ```
@@ -436,8 +436,8 @@ def two_sample_t_test():
     # Group B (treatment) - slightly higher mean
     group_b = np.random.normal(105, 15, 50)
     
-    # t-test
-    t_stat, p_value = stats.ttest_ind(group_a, group_b)
+    # Welch's t-test (không giả định phương sai hai nhóm bằng nhau)
+    t_stat, p_value = stats.ttest_ind(group_a, group_b, equal_var=False)
     
     # Visualize
     plt.figure(figsize=(12, 5))
@@ -462,8 +462,8 @@ def two_sample_t_test():
     
     print("Two-Sample t-test:")
     print("=" * 60)
-    print(f"Group A: n={len(group_a)}, mean={group_a.mean():.2f}, std={group_a.std():.2f}")
-    print(f"Group B: n={len(group_b)}, n={len(group_b)}, mean={group_b.mean():.2f}, std={group_b.std():.2f}")
+    print(f"Group A: n={len(group_a)}, mean={group_a.mean():.2f}, std={group_a.std(ddof=1):.2f}")
+    print(f"Group B: n={len(group_b)}, mean={group_b.mean():.2f}, std={group_b.std(ddof=1):.2f}")
     print()
     print(f"t-statistic: {t_stat:.4f}")
     print(f"p-value: {p_value:.4f}")

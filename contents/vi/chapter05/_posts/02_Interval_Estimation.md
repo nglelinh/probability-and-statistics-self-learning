@@ -66,8 +66,8 @@ def visualize_ci_concept():
     n_experiments = 100
     confidence_level = 0.95
     
-    # Z-score cho 95% CI
-    z_score = stats.norm.ppf((1 + confidence_level) / 2)
+    # Dùng t-score (df = n-1) vì σ tổng thể chưa biết và được ước lượng bằng s mẫu
+    t_score = stats.t.ppf((1 + confidence_level) / 2, df=n_samples - 1)
     
     # Lưu các CI
     intervals = []
@@ -78,8 +78,8 @@ def visualize_ci_concept():
         sample_mean = sample.mean()
         sample_std = sample.std(ddof=1)
         
-        # CI: mean ± z * (std / sqrt(n))
-        margin = z_score * (sample_std / np.sqrt(n_samples))
+        # CI: mean ± t * (s / sqrt(n))
+        margin = t_score * (sample_std / np.sqrt(n_samples))
         lower = sample_mean - margin
         upper = sample_mean + margin
         
