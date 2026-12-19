@@ -1,12 +1,12 @@
 ---
 layout: post
-title: 00-01-01 Tính liên tục và Tính liên tục đều
+title: 01-02-00 Tính liên tục và Tính liên tục đều
 chapter: "01"
 order: 3
 owner: GitHub Copilot
 lang: vi
 categories:
-- chapter00
+- chapter01
 lesson_type: required
 ---
 

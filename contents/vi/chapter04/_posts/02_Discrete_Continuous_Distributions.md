@@ -1,11 +1,11 @@
 ---
 layout: post
-title: 02-04-00 Các Phân Phối Xác Suất Quan Trọng
+title: 04-03-00 Các Phân Phối Xác Suất Quan Trọng
 chapter: "04"
 order: 3
 lang: vi
 categories:
-- chapter02
+- chapter04
 lesson_type: required
 ---
 

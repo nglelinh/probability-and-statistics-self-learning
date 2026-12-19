@@ -1,12 +1,12 @@
 ---
 layout: post
-title: 00-01-02 Đạo hàm và Giải tích đa biến
+title: 01-03-00 Đạo hàm và Giải tích đa biến
 chapter: "01"
 order: 4
 owner: GitHub Copilot
 lang: vi
 categories:
-- chapter00
+- chapter01
 lesson_type: required
 ---
 

@@ -1,11 +1,11 @@
 ---
 layout: post
-title: 02-02-00 Biến Ngẫu Nhiên
+title: 04-01-00 Biến Ngẫu Nhiên
 chapter: "04"
 order: 1
 lang: vi
 categories:
-- chapter02
+- chapter04
 lesson_type: required
 ---
 
