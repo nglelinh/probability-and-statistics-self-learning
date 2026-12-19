@@ -1,11 +1,11 @@
 ---
 layout: post
-title: 02-01-00 Xác Suất Cơ Bản
+title: 03-01-00 Xác Suất Cơ Bản
 chapter: "03"
 order: 1
 lang: vi
 categories:
-- chapter02
+- chapter03
 lesson_type: required
 ---
 

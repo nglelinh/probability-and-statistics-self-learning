@@ -1,11 +1,11 @@
 ---
 layout: post
-title: 02-03-00 Kỳ Vọng và Phương Sai
+title: 04-02-00 Kỳ Vọng và Phương Sai
 chapter: "04"
 order: 2
 lang: vi
 categories:
-- chapter02
+- chapter04
 lesson_type: required
 ---
 

@@ -1,11 +1,11 @@
 ---
 layout: post
-title: 01-03-00 Phân Phối Xác Suất và Lấy Mẫu
+title: 04-04-00 Phân Phối Xác Suất và Lấy Mẫu
 chapter: "04"
 order: 4
 lang: vi
 categories:
-- chapter01
+- chapter04
 lesson_type: required
 ---
 
