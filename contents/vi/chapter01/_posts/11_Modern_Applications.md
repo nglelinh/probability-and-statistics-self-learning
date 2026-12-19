@@ -51,7 +51,7 @@ Kết quả này không yêu cầu nhiễu tuân theo phân phối chuẩn và c
 
 ## Mô phỏng trong đánh giá mô hình ngôn ngữ lớn (LLM)
 
-Không có công thức dạng đóng nào để đo độ chính xác của một mô hình hội thoại. Liang, Bommasani, Lee và cộng sự (*Holistic Evaluation of Language Models*, [TMLR 2023](https://openreview.net/forum?id=iO4LZibEqW); [arXiv:2211.09110](https://arxiv.org/abs/2211.09110); bộ công cụ stanford-crfm/helm) xem đánh giá LLM như một thí nghiệm thống kê có thiết kế chặt chẽ: 16 kịch bản chính, 7 nhóm thước đo (accuracy, **calibration**, robustness, fairness, bias, toxicity, efficiency) áp dụng thống nhất trên 30 mô hình theo cùng một giao thức. Chính Luật số lớn ở bài mở đầu đảm bảo cho giá trị trung bình trên nhiều kịch bản có ý nghĩa thống kê, thay vì chỉ dựa vào một con số đơn lẻ như một lần rút mẫu Monte Carlo.
+Không có công thức dạng đóng nào để đo độ chính xác của một mô hình hội thoại. Liang, Bommasani, Lee và cộng sự (*Holistic Evaluation of Language Models*, [TMLR 2023](https://openreview.net/forum?id=iO4LZibEqW); [arXiv:2211.09110](https://arxiv.org/abs/2211.09110); bộ công cụ stanford-crfm/helm) xem đánh giá LLM như một thí nghiệm thống kê có thiết kế chặt chẽ: 16 trường hợp chính, 7 nhóm thước đo (accuracy, **calibration**, robustness, fairness, bias, toxicity, efficiency) áp dụng thống nhất trên 30 mô hình theo cùng một giao thức. Chính Luật số lớn ở bài mở đầu đảm bảo cho giá trị trung bình trên nhiều trường hợp có ý nghĩa thống kê, thay vì chỉ dựa vào một con số đơn lẻ như một lần rút mẫu Monte Carlo.
 
 Mức độ ưa thích của người dùng thậm chí còn khó mô hình hóa bằng giải tích hơn. Chiang, Zheng, Sheng, Angelopoulos, Li, Li, Zhu, Zhang, Jordan, Gonzalez và Stoica (*Chatbot Arena*, [ICML 2024](https://proceedings.mlr.press/v235/chiang24b.html); [arXiv:2403.04132](https://arxiv.org/abs/2403.04132)) thu thập phiếu so sánh cặp ẩn danh và ước lượng tham số năng lực Bradley–Terry $$\theta_i$$ cho từng mô hình. Với xác suất mô hình $$i$$ thắng mô hình $$j$$ là
 
@@ -114,7 +114,7 @@ Khi một bài báo trình bày việc hiệu chỉnh tập dự đoán bằng c
 ## Video tham khảo
 
 - [A Tutorial on Conformal Prediction](https://www.youtube.com/watch?v=nql000Lu_iE) — Anastasios Nikolas Angelopoulos, tiếng Anh. **Xem trước.** Trình bày split conformal prediction từ điểm không phù hợp trên tập hiệu chỉnh đến bước lấy phân vị, tương ứng chuyên khảo arXiv:2107.07511 trong bài.
-- [Holistic Evaluation of Language Models (HELM) - Yifan Mai, Stanford University](https://www.youtube.com/watch?v=fLoYcXLG6ro) — PyTorch, tiếng Anh. Yifan Mai giới thiệu khung đánh giá đa kịch bản HELM, tương ứng góc nhìn thí nghiệm Monte Carlo cho mô hình ngôn ngữ trong bài.
+- [Holistic Evaluation of Language Models (HELM) - Yifan Mai, Stanford University](https://www.youtube.com/watch?v=fLoYcXLG6ro) — PyTorch, tiếng Anh. Yifan Mai giới thiệu khung đánh giá đa trường hợp HELM, tương ứng góc nhìn thí nghiệm Monte Carlo cho mô hình ngôn ngữ trong bài.
 - [11.5 Nested CV for Algorithm Selection (L11 Model Eval. Part 4)](https://www.youtube.com/watch?v=XXFLFWHP9Nc) — Sebastian Raschka, tiếng Anh. Giải thích kiểm định chéo lồng nhau để đánh giá toàn bộ quy trình chọn mô hình, gắn trực tiếp với kết quả của Bates, Hastie và Tibshirani.
 
 ## Nguồn

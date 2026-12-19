@@ -22,7 +22,7 @@ Câu đố kinh điển ấy hé lộ hai sự thật quan trọng nhất mở �
 Nếu bạn đã tốt nghiệp đại học và từng học qua xác suất cơ bản, bạn hẳn nhớ cảm giác ngồi tính tay tích phân hàm mật độ hay tra bảng $$z$$, bảng $$t$$. **Thống kê tính toán** không vứt bỏ lý thuyết đó, mà mở rộng nó bằng **ba phần chính lớn**:
 
 1. **Thống kê giải tích (Analytical Statistics):** Dùng công thức đóng, định lý giới hạn (Luật số lớn, Định lý giới hạn trung tâm) để tìm đáp án chính xác dưới các giả định lý tưởng (như dữ liệu tuân theo phân phối chuẩn).
-2. **Mô phỏng Monte Carlo (Simulation):** Thay vì giải tích phân nhiều chiều bằng tay, ta phát sinh hàng chục nghìn kịch bản ngẫu nhiên trên máy tính và lấy trung bình thực nghiệm — nhờ Luật số lớn, tần suất mô phỏng hội tụ về xác suất thật.
+2. **Mô phỏng Monte Carlo (Simulation):** Thay vì giải tích phân nhiều chiều bằng tay, ta phát sinh hàng chục nghìn trường hợp ngẫu nhiên trên máy tính và lấy trung bình thực nghiệm — nhờ Luật số lớn, tần suất mô phỏng hội tụ về xác suất thật.
 3. **Lấy mẫu lại & Kiểm định thực nghiệm (Resampling — Bootstrap, Cross-Validation):** Khi không biết phân phối gốc của dữ liệu, ta dùng chính tập dữ liệu đang có để tạo ra hàng nghìn mẫu giả lập, đo độ bất định và đánh giá khách quan mô hình học máy.
 
 ---
@@ -31,7 +31,7 @@ Nếu bạn đã tốt nghiệp đại học và từng học qua xác suất c�
 
 Hãy xét một bài toán cụ thể: ước lượng xác suất để tổng số chấm của 10 lần gieo xúc xắc vượt quá 40. Nếu dùng thống kê cổ điển, ta cần áp dụng tổ hợp, hoán vị hoặc xấp xỉ bằng phân phối chuẩn (theo Định lý Giới hạn Trung tâm — CLT). Với bài toán nhỏ, cách làm này khả thi; nhưng với các bài toán phức tạp hơn — chẳng hạn tính xác suất rủi ro của một danh mục đầu tư gồm 50 mã cổ phiếu có tương quan với nhau — việc tìm ra công thức giải tích dạng đóng (closed-form solution) gần như không thể thực hiện được.
 
-Trong những tình huống như vậy, **Thống kê Tính toán (Computational Statistics)** cung cấp một hướng tiếp cận khác. Thay vì tìm một phương trình giải tích mô tả chính xác hệ thống, ta dùng máy tính để mô phỏng quá trình ngẫu nhiên đó: tạo ra các kịch bản giả lập, lặp lại thí nghiệm hàng triệu lần trong vài giây và đếm tần suất kết quả. Cách làm này chuyển các bài toán xác suất trừu tượng thành bài toán lập trình cụ thể, giúp xử lý những bài toán mà phương pháp giải tích cổ điển khó giải trực tiếp.
+Trong những tình huống như vậy, **Thống kê Tính toán (Computational Statistics)** cung cấp một hướng tiếp cận khác. Thay vì tìm một phương trình giải tích mô tả chính xác hệ thống, ta dùng máy tính để mô phỏng quá trình ngẫu nhiên đó: tạo ra các trường hợp giả lập, lặp lại thí nghiệm hàng triệu lần trong vài giây và đếm tần suất kết quả. Cách làm này chuyển các bài toán xác suất trừu tượng thành bài toán lập trình cụ thể, giúp xử lý những bài toán mà phương pháp giải tích cổ điển khó giải trực tiếp.
 
 ## Thống kê giải tích và thống kê tính toán
 
