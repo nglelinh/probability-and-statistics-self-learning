@@ -13,14 +13,14 @@ Before a dataset is collected, every sample statistic (mean, variance, regressio
 
 ## 1. Standard Error of the Mean
 
-For an i.i.d. sample $X_1, \ldots, X_n$ with mean $\mu$ and finite variance $\sigma^2$:
+For an i.i.d. sample $$X_1, \ldots, X_n$$ with mean $$\mu$$ and finite variance $$\sigma^2$$:
 $$\mathbb{E}[\bar{X}] = \mu, \qquad \mathrm{Var}(\bar{X}) = \frac{\sigma^2}{n}, \qquad \mathrm{SE}(\bar{X}) = \frac{\sigma}{\sqrt{n}}.$$
 
-Precision scales as $1/\sqrt{n}$: cutting the standard error in half requires **4×** as many observations.
+Precision scales as $$1/\sqrt{n}$$: cutting the standard error in half requires **4×** as many observations.
 
 ## 2. Central Limit Theorem (CLT)
 
-If $X_1, \ldots, X_n$ are i.i.d. with mean $\mu$ and finite positive variance $\sigma^2$, then as $n \to \infty$:
+If $$X_1, \ldots, X_n$$ are i.i.d. with mean $$\mu$$ and finite positive variance $$\sigma^2$$, then as $$n \to \infty$$:
 $$\frac{\bar{X} - \mu}{\sigma / \sqrt{n}} \xrightarrow{d} \mathcal{N}(0, 1).$$
 
-When $\sigma$ is unknown and replaced by the sample standard deviation $s$ (with `ddof=1`), the exact pivot for normal data follows a Student-$t$ distribution with $n - 1$ degrees of freedom.
+When $$\sigma$$ is unknown and replaced by the sample standard deviation $$s$$ (with `ddof=1`), the exact pivot for normal data follows a Student-$$t$$ distribution with $$n - 1$$ degrees of freedom.

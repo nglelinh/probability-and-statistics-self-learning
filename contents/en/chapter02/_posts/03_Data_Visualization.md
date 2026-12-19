@@ -23,8 +23,8 @@ lesson_type: required
 
 ## 2. Reading Boxplots Correctly
 
-- Box spans $[Q_1, Q_3]$ with a line at the median $Q_2$.
-- Tukey whiskers extend to the most extreme observations within $[Q_1 - 1.5\,\mathrm{IQR},\, Q_3 + 1.5\,\mathrm{IQR}]$.
+- Box spans $$[Q_1, Q_3]$$ with a line at the median $$Q_2$$.
+- Tukey whiskers extend to the most extreme observations within $$[Q_1 - 1.5\,\mathrm{IQR},\, Q_3 + 1.5\,\mathrm{IQR}]$$.
 - Points beyond the whiskers are flagged as **potential outliers**—never delete them automatically without inspecting measurement error or domain context.
 
 ## 3. Avoiding Misleading Visuals

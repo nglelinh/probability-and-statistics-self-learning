@@ -9,13 +9,13 @@ categories:
 lesson_type: required
 ---
 
-Logistic regression models binary class probabilities $p(\mathbf{x}) = P(Y = 1 \mid \mathbf{x}) \in (0, 1)$ by passing a linear predictor through the **sigmoid** function.
+Logistic regression models binary class probabilities $$p(\mathbf{x}) = P(Y = 1 \mid \mathbf{x}) \in (0, 1)$$ by passing a linear predictor through the **sigmoid** function.
 
 ## 1. Sigmoid & Log-Odds
 
 $$p(\mathbf{x}) = \sigma(\mathbf{x}^T\boldsymbol{\beta}) = \frac{1}{1 + e^{-\mathbf{x}^T\boldsymbol{\beta}}}, \qquad \log\frac{p(\mathbf{x})}{1 - p(\mathbf{x})} = \mathbf{x}^T\boldsymbol{\beta}.$$
 
-Each unit increase in $x_j$ shifts the **log-odds** by $\beta_j$ and multiplies the **odds** by $e^{\beta_j}$.
+Each unit increase in $$x_j$$ shifts the **log-odds** by $$\beta_j$$ and multiplies the **odds** by $$e^{\beta_j}$$.
 
 ## 2. Maximum Likelihood (Binary Cross-Entropy)
 

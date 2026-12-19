@@ -9,7 +9,7 @@ categories:
 lesson_type: optional
 ---
 
-Binary logistic regression extends naturally to $K$ classes via **Softmax (Multinomial) Regression**:
+Binary logistic regression extends naturally to $$K$$ classes via **Softmax (Multinomial) Regression**:
 $$P(Y = k \mid \mathbf{x}) = \frac{e^{\mathbf{x}^T\boldsymbol{\beta}_k}}{\sum_{j=1}^K e^{\mathbf{x}^T\boldsymbol{\beta}_j}}.$$
 
 ## Practical Considerations
