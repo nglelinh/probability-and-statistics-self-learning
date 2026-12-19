@@ -2,6 +2,12 @@
 layout: default
 ---
 
+{% assign seo_bc_lang = page.lang | default: site.default_lang | default: 'vi' %}
+<nav class="seo-breadcrumb" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">{% if seo_bc_lang == 'vi' %}Trang chủ{% else %}Home{% endif %}</a>
+  <span aria-hidden="true">/</span>
+  <span>{{ page.title }}</span>
+</nav>
 <h1>{{page.chapter}}. {{page.title}}</h1>
 
 {{ content }}
