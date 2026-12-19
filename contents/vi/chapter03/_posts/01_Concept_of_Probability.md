@@ -386,7 +386,7 @@ def rare_disease_simulation(n_population=100000):
     print(f"P(Bệnh | Test +) mô phỏng: {prob_disease_given_positive:.4f}")
     print(f"P(Bệnh | Test +) lý thuyết: {prob_theoretical:.4f}")
     print()
-    print("⚠️  Mặc dù test có độ chính xác 99%, nhưng nếu test dương tính,")
+    print("⚠️  Mặc dù test có độ nhạy 99% (độ đặc hiệu 95%, accuracy tổng thể 95.04%), nhưng nếu test dương tính,")
     print(f"    xác suất thực sự mắc bệnh chỉ khoảng {prob_theoretical*100:.1f}%!")
     print("    Lý do: Bệnh quá hiếm, nên có nhiều false positives.")
 

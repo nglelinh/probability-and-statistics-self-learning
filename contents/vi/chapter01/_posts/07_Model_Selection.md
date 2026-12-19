@@ -63,9 +63,9 @@ def calculate_aic(y_true, y_pred, n_params):
     Tính AIC cho linear model
     """
     n = len(y_true)
-    mse = mean_squared_error(y_true, y_pred)
+    mse = max(mean_squared_error(y_true, y_pred), 1e-12)
     
-    # Log-likelihood (giả định Gaussian errors)
+    # Log-likelihood (giả định Gaussian errors; n_params gồm cả tham số phương sai σ²)
     log_likelihood = -n/2 * np.log(2*np.pi*mse) - n/2
     
     aic = -2 * log_likelihood + 2 * n_params
@@ -85,19 +85,21 @@ def model_selection_with_aic():
     bics = []
     
     for degree in degrees:
-        poly = PolynomialFeatures(degree)
+        poly = PolynomialFeatures(degree, include_bias=False)
         X_poly = poly.fit_transform(X)
         
         model = LinearRegression()
         model.fit(X_poly, y)
         y_pred = model.predict(X_poly)
         
-        n_params = X_poly.shape[1]
+        # Tổng tham số k = số hệ số dốc + 1 (intercept) + 1 (phương sai σ² ước lượng MLE)
+        n_params = X_poly.shape[1] + 2
         aic = calculate_aic(y, y_pred, n_params)
         
         # BIC
         n = len(y)
-        log_likelihood = -n/2 * np.log(2*np.pi*mean_squared_error(y, y_pred)) - n/2
+        mse = max(mean_squared_error(y, y_pred), 1e-12)
+        log_likelihood = -n/2 * np.log(2*np.pi*mse) - n/2
         bic = -2 * log_likelihood + n_params * np.log(n)
         
         aics.append(aic)

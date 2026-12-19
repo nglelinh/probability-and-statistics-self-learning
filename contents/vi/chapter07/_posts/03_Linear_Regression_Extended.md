@@ -282,7 +282,8 @@ def comprehensive_model_evaluation():
     axes[0, 1].grid(True, alpha=0.3)
     
     # 3. Scale-Location
-    standardized_residuals = residuals / residuals.std()
+    # Phần dư chuẩn hóa xấp xỉ (công thức chuẩn có thêm hệ số đòn bẩy √(1 - h_ii))
+    standardized_residuals = residuals / residuals.std(ddof=1)
     axes[1, 0].scatter(y_pred, np.sqrt(np.abs(standardized_residuals)), alpha=0.6, s=30)
     axes[1, 0].set_xlabel('Fitted values')
     axes[1, 0].set_ylabel('√|Standardized residuals|')

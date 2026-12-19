@@ -130,8 +130,8 @@ def demonstrate_overfitting(degree_max=15):
     test_errors = []
     
     for degree in degrees:
-        # Tạo polynomial features
-        poly = PolynomialFeatures(degree=degree)
+        # Tạo polynomial features (tắt include_bias để tránh trùng intercept của LinearRegression)
+        poly = PolynomialFeatures(degree=degree, include_bias=False)
         X_train_poly = poly.fit_transform(X_train)
         X_test_poly = poly.transform(X_test)
         
@@ -163,7 +163,7 @@ def demonstrate_overfitting(degree_max=15):
     X_plot = np.linspace(0, 1, 100).reshape(-1, 1)
     
     for degree in [1, 3, 9, 15]:
-        poly = PolynomialFeatures(degree=degree)
+        poly = PolynomialFeatures(degree=degree, include_bias=False)
         X_train_poly = poly.fit_transform(X_train)
         X_plot_poly = poly.transform(X_plot)
         
@@ -222,8 +222,8 @@ def bias_variance_decomposition(n_simulations=100):
     def true_function(x):
         return np.sin(2 * np.pi * x)
     
-    # Điểm test cố định
-    x_test = np.array([0.5])
+    # Điểm test cố định (chọn lệch tâm vì tại x=0.5 hàm sin(2πx) đối xứng làm bias bậc 1 ≈ 0)
+    x_test = np.array([0.25])
     y_true = true_function(x_test)
     
     degrees = [1, 3, 9, 15]
@@ -236,7 +236,7 @@ def bias_variance_decomposition(n_simulations=100):
         
         for degree in degrees:
             # Train model
-            poly = PolynomialFeatures(degree=degree)
+            poly = PolynomialFeatures(degree=degree, include_bias=False)
             X_train_poly = poly.fit_transform(X_train)
             x_test_poly = poly.transform(x_test.reshape(-1, 1))
             
@@ -253,8 +253,9 @@ def bias_variance_decomposition(n_simulations=100):
         mean_pred = preds.mean()
         
         results[degree]['bias'] = (mean_pred - y_true[0])**2
-        results[degree]['variance'] = preds.var()
-        results[degree]['mse'] = results[degree]['bias'] + results[degree]['variance']
+        results[degree]['variance'] = preds.var(ddof=1)
+        # Sai số có thể khử (Bias² + Variance); tổng Expected Test Error cộng thêm nhiễu σ² = 0.2² = 0.04
+        results[degree]['mse'] = results[degree]['bias'] + results[degree]['variance'] + 0.2**2
     
     # Vẽ biểu đồ
     fig, axes = plt.subplots(1, 2, figsize=(14, 5))
@@ -264,7 +265,7 @@ def bias_variance_decomposition(n_simulations=100):
     for degree in degrees:
         preds = results[degree]['predictions']
         axes[0].hist(preds, bins=20, alpha=0.5, label=f'Degree {degree}')
-    axes[0].set_xlabel('Predicted value at x=0.5')
+    axes[0].set_xlabel('Predicted value at x=0.25')
     axes[0].set_ylabel('Frequency')
     axes[0].set_title('Phân Phối Dự Đoán qua Nhiều Training Sets')
     axes[0].legend()
