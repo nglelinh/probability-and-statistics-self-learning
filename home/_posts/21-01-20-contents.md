@@ -70,6 +70,10 @@ A self-paced introduction to **probability and computational statistics** for da
 - One-way ANOVA and the logic of comparing groups
 - Optional: modern ANOVA in product experiments (A/B/n, factorial designs, mixed models)
 
+### Chapter 09: Exam Problems *(English + Vietnamese)*
+
+- Final review exams with complete step-by-step solutions linked back to course lessons
+
 ## Main textbooks
 
 - Sheldon Ross, *A First Course in Probability*, Pearson, 2012.
