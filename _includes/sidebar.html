@@ -69,14 +69,6 @@
     
     <!-- Nếu không có nội dung cho ngôn ngữ hiện tại, hiển thị thông báo -->
     {% if pages_list.size == 0 %}
-      <div class="sidebar-nav-item" style="color: #999; font-style: italic;">
-        {% if current_lang == 'vi' %}
-          Nội dung tiếng Việt đang được cập nhật...
-        {% else %}
-          Content is being updated...
-        {% endif %}
-      </div>
-      
       <!-- Hiển thị link chuyển sang ngôn ngữ có nội dung -->
       {% assign other_lang = current_lang == 'en' ? 'vi' : 'en' %}
       {% assign other_pages = site.pages | where: "lang", other_lang | sort: "chapter" %}
