@@ -1,0 +1,4 @@
+# Cloudflare Pages static redirects (served by the CDN, no Pages Function runs).
+# Old GitHub Pages address https://nglelinh.github.io/probability-and-statistics-self-learning/ -> same page at the domain root.
+/probability-and-statistics-self-learning/*  /:splat  301
+/probability-and-statistics-self-learning  /  301

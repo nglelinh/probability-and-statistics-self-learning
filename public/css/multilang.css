@@ -1,0 +1,112 @@
+/* Multi-language support styles */
+
+/* Header actions container for language toggle and GitHub link */
+.header-actions {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.language-toggle {
+  display: flex;
+  align-items: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .header-actions {
+    position: relative;
+    top: auto;
+    right: auto;
+    justify-content: center;
+    margin: 0.5rem 0;
+    gap: 1rem;
+  }
+  
+  .language-toggle {
+    display: flex;
+    align-items: center;
+  }
+  
+  .masthead-title {
+    text-align: center;
+  }
+  
+  .masthead .container {
+    position: relative;
+  }
+}
+
+/* Smooth transitions for language switching */
+.content-wrapper {
+  transition: opacity 0.3s ease;
+}
+
+.content-wrapper.switching {
+  opacity: 0.7;
+}
+
+.content.switching {
+  opacity: 0.7;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+/* Language switch notification */
+.language-switch-notification {
+  animation: slideInRight 0.3s ease-out;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Sidebar language status */
+.sidebar-nav-item.language-status {
+  font-size: 0.8em;
+  color: #999;
+  font-style: italic;
+  padding: 0.25rem 0;
+}
+
+.sidebar-nav-item.language-link {
+  color: #268bd2 !important;
+  font-weight: 500;
+}
+
+.sidebar-nav-item.language-link:hover {
+  color: #1e6ba8 !important;
+  text-decoration: underline;
+}
+
+/* Language-specific typography adjustments */
+html[lang="vi"] {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html[lang="en"] {
+  font-family: "PT Serif", Georgia, "Times New Roman", serif;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

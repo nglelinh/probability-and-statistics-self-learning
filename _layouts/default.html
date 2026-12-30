@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="{% if page.lang %}{{ page.lang }}{% else %}{{ site.default_lang }}{% endif %}">
+  {% assign current_lang = page.lang | default: site.default_lang | default: "vi" %}
+
+  {% include head.html %}
+
+  <body class="sidebar-overlay">
+
+
+    {% include sidebar.html %}
+
+    <!-- Wrap is the content to shift when toggling the sidebar. We wrap the
+         content to avoid any CSS collisions with our real content. -->
+    <div class="wrap github-md-body">
+      <div class="masthead">
+        <div class="container">
+          <h3 class="masthead-title">
+            <a href="{{ site.baseurl }}/" title="{% t home %}">{% if page.lang %}{{ site.t[page.lang].title }}{% else %}{{ site.title }}{% endif %}</a>
+            <small>{{ site.tagline }}</small>
+          </h3>
+          <!-- Header Actions: Language Toggle -->
+          <div class="header-actions">
+            <div class="language-toggle">
+              {% language_switch %}
+            </div>
+            {% include mezon-login.html %}
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="container content">
+        {{ content }}
+      </div>
+    </div>
+
+    <label for="sidebar-checkbox" class="sidebar-toggle"></label>
+
+    <script src='{{ site.baseurl }}/public/js/script.js'></script>
+    <script src='{{ site.baseurl }}/public/js/multilang.js'></script>
+    {% if site.mezon_login.enabled or site.mezon_login.navbar_login %}<script src='{{ site.baseurl }}/public/js/mezon-login.js' defer></script>{% endif %}
+    {% include course-search.html %}
+      {% if site.mezon_login.video_gate %}{% include mezon-video-gate.html %}{% endif %}
+  </body>
+</html>

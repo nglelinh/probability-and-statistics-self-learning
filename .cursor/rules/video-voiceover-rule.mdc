@@ -1,0 +1,30 @@
+---
+description: Quy trình lồng tiếng Việt bằng công cụ local (VieNeu-TTS + ambient_bg + ffmpeg) cho video bài giảng trong public/videos/reels/*.mp4
+globs: manim/**,public/videos/reels/**
+---
+
+# Quy trình lồng tiếng video bằng công cụ local
+
+## Khi nào sử dụng
+- Khi kiểm tra, tạo mới hoặc bổ sung lời dẫn tiếng Việt cho các video `public/videos/reels/*.mp4` chưa có luồng âm thanh.
+
+## 1. Kiểm tra đầu vào
+- Dùng `ffprobe` kiểm tra các file trong `public/videos/reels/*.mp4` chưa có luồng âm thanh (`ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 <video.mp4>` trả về rỗng).
+- Đối chiếu video chưa có tiếng với file kịch bản tương ứng trong `manim/reels/vo_scripts_*.py` (hoặc `manim/reels/narration_vi.py` đối với reel ngắn).
+
+## 2. Tạo giọng đọc local (VieNeu-TTS)
+- Tham khảo skill `course-manim-voice` (nếu có trong workspace) và sử dụng **VieNeu-TTS** chạy local với giọng `Hải Đăng`.
+- Đọc mốc thời gian từ `SEGMENTS` hoặc `BEATS` trong `manim/reels/vo_scripts_*.py` (hoặc `NARR` trong `narration_vi.py`).
+- Nếu một đoạn đọc hơi dài hơn khoảng trống tới mốc kế tiếp, nén nhẹ tốc độ đoạn đó bằng `atempo` (tối đa `1.20`) để giữ khớp phụ đề và tránh chồng lời.
+
+## 3. Nhạc nền, chuẩn hóa và mux bằng ffmpeg
+- Sinh nhạc nền nhẹ bằng `ambient_bg.py` (từ `manim/reels/ambient_bg.py` của repo hoặc `linear-algebra-self-learning/manim/reels/ambient_bg.py`).
+- Phối nhạc nền ở mức `volume=-14dB` và áp dụng `sidechaincompress` để tự động nén nhỏ nhạc nền dưới giọng nói.
+- Chuẩn hóa âm lượng theo chuẩn `loudnorm=I=-16:TP=-1.5:LRA=11`.
+- Xuất audio chuẩn **AAC stereo 44.1 kHz, 192 kbps** (`-c:a aac -ac 2 -ar 44100 -b:a 192k`).
+- Mux nhanh vào video bằng `-c:v copy` (tránh re-encode video trừ trường hợp đoạn lời cuối vượt quá thời lượng video gốc cần kéo dài khung cuối).
+
+## 4. Chạy theo lô, dọn dẹp và kiểm tra
+- Chạy theo từng lô **3–4 video mỗi lệnh** để tránh timeout.
+- Xóa ngay các file WAV tạm (`raw_*.wav`, `vo_full.wav`, `ambient.wav`) sau mỗi video để tiết kiệm dung lượng đĩa; không commit file tạm hay `media/`.
+- Kiểm tra lại bằng `ffprobe` xác nhận toàn bộ video mục tiêu đều đã có luồng audio AAC khớp thời lượng trước khi commit và push lên `main`.

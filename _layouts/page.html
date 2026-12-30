@@ -1,0 +1,50 @@
+---
+layout: default
+---
+
+{% assign seo_bc_lang = page.lang | default: site.default_lang | default: 'vi' %}
+<nav class="seo-breadcrumb" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">{% if seo_bc_lang == 'vi' %}Trang chủ{% else %}Home{% endif %}</a>
+  <span aria-hidden="true">/</span>
+  <span>{{ page.title }}</span>
+</nav>
+<h1>{{page.chapter}}. {{page.title}}</h1>
+
+{{ content }}
+
+{% assign full_name = page.chapter | prepend: "chapter" %}
+{% assign current_lang = page.lang | default: site.default_lang %}
+{% assign all_posts = site.categories[full_name] | sort_natural %}
+{% assign post_list = all_posts | where: "lang", current_lang %}
+
+{% if page.chapter == "26" %}
+  {% assign full_name = "reference" %}
+  {% assign all_posts = site.categories[full_name] | sort_natural %}
+  {% assign post_list = all_posts | where: "lang", current_lang %}
+{% endif %}
+
+<!-- Get first post and show it -->
+{% assign first_post = post_list | first %}
+{{first_post.content}}
+
+<!-- Remove first element from post_list which is already shown above. -->
+{% assign post_list = post_list | shift %}  
+
+<!-- List up the posts in the chapter -->
+<ul style="list-style: none;">
+{% for post in post_list %}
+  {% assign title_parts = post.title | split: " " %}
+  {% assign subchapter = title_parts | first %}
+  {% assign subchapter_level = subchapter | split: "-" %}
+  {% if subchapter_level.size < 3 %}
+    <li style="text-align:left; vertical-align: middle; margin-left: -2em; margin-top: 5px;" >
+      <a href="{{ post.url | absolute_url }}">{{post.title}}</a>
+    </li>
+  {% endif %}
+  {% if subchapter_level.size >= 3 %}
+    <li style="text-align:left; vertical-align: middle;  margin-left: 0em;" >
+      <a href="{{ post.url | absolute_url }}"> {{ post.title }}</a>
+    </li>
+  {% endif %}
+{% endfor %}
+</ul>
