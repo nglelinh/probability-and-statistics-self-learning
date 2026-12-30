@@ -15,5 +15,5 @@
   <polygon points="680,111 690,116 680,121" fill="#0F766E"/>
   <rect x="690" y="68" width="166" height="96" rx="10" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
   <text x="773" y="121" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#115E59">Ổn định khi p ≫ n</text>
-  <text x="440" y="204" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#64748B">Xác suất & Thống kê · Sơ đồ khái niệm</text>
+  <text x="440" y="204" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#64748B">Xác suất &amp; Thống kê · Sơ đồ khái niệm</text>
 </svg>
