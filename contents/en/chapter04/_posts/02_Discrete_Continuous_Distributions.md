@@ -21,6 +21,16 @@ Standard parametric distributions model recurring random mechanisms across engin
 
 ## 2. Continuous Distributions
 
+### Short Video: Maxwell–Boltzmann Distribution Experiment (Beads & Motor)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/maxwell-boltzmann-distribution.mp4"></video>
+</div>
+
+A 19-second physical experiment (source: [gao.lab](https://www.facebook.com/reel/1194890502957912)): bouncing beads colliding and trading energy like gas molecules naturally settle into the right-skewed **Maxwell–Boltzmann** continuous distribution (paired with speed-density curves at 200 K, 300 K, 500 K, and 2000 K), because vastly more microstates correspond to intermediate speeds than extreme ones.
+
+
+
 | Distribution | Support | Mean | Variance | Typical Use |
 | :--- | :--- | :--- | :--- | :--- |
 | **Uniform($$a, b$$)** | $$[a, b]$$ | $$\frac{a+b}{2}$$ | $$\frac{(b-a)^2}{12}$$ | Equal density on an interval |

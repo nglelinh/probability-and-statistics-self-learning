@@ -340,6 +340,14 @@ def visualize_continuous_distributions():
 
 Video dài khoảng 3 phút 03 giây (có nhạc nền nhẹ): giữ cố định λ = np = 4 và tăng n từ 5 đến 100, các cột PMF Nhị thức khớp khít vào các chấm hồng của phân phối Poisson(4).
 
+### Video ngắn: Thực nghiệm Phân phối Maxwell–Boltzmann từ Hạt Bi & Động cơ
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/maxwell-boltzmann-distribution.mp4"></video>
+</div>
+
+Video dài 19 giây (tiếng Anh, nguồn: [gao.lab](https://www.facebook.com/reel/1194890502957912)): mô phỏng vật lý các hạt bi va chạm liên tục như phân tử khí trao đổi năng lượng — tự nhiên hội tụ về đường cong phân phối liên tục **Maxwell–Boltzmann** lệch phải (minh họa kèm đồ thị mật độ vận tốc ở 200 K, 300 K, 500 K và 2000 K), vì số trạng thái vi mô có vận tốc trung bình lớn vượt trội so với hai cực trị.
+
 ```python
 def demonstrate_distribution_relationships():
     """
